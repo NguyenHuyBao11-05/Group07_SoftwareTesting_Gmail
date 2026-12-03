@@ -1,100 +1,111 @@
-# 📧 AUTOMATION TESTING PROJECT — GOOGLE GMAIL (GROUP 07)
+# 📧 SOFTWARE TESTING PROJECT — GOOGLE GMAIL (GROUP 07)
 
-Dự án tích hợp \& thực thi kịch bản kiểm thử tự động (Automation Test Suite) cho giao diện web **Google Gmail** (`https://mail.google.com/`), thuộc môn học **Kiểm thử Phần mềm (Software Testing)**.
+## 1. Project Overview
 
-\---
+Final Project môn **Kiểm thử Phần mềm (Software Testing)**: kiểm thử website **Google Gmail**, gồm phân tích chức năng, thiết kế Test Scenarios / Test Cases, kiểm thử thủ công, xây dựng Automation Test Scripts, ghi nhận Defects và tích hợp toàn bộ kết quả trong một repository chung.
 
-## 👥 PHÂN CÔNG NHIỆM VỤ THÀNH VIÊN
+Mọi liên kết tài liệu trực tuyến (Sheets, Slides, Drive) nằm trong [`group07.txt`](group07.txt).
 
-|STT|Thành viên|MSSV|Vai trò \& Nhóm Chức năng Phụ trách|Công cụ \& Script|
-|:-:|-|:-:|-|:-:|
-|1|Nguyễn Huy Bảo|23130022|**Tổ chức Hộp thư \& Thùng rác:** Star/Snooze, Bộ lọc tự động, Spam \& Thùng rác (CN 10, 11, 12)|Katalon Recorder (`.html`)|
-|2|Nguyễn Khoa Đăng|23130041|**Soạn thảo \& Thư nháp:** Soạn/Gửi thư, Đính kèm \& Định dạng, Thư nháp (CN 4, 5, 6)|Katalon Recorder (`.side`)|
-|3|Trương Trọng Nhân|23130217|**Phản hồi \& Tìm kiếm:** Reply/Forward, Tìm kiếm nâng cao, Quản lý Nhãn (CN 7, 8, 9)|Selenium Java (`.java`) / Katalon|
-|4|Trương Phúc Nền|23130203|**Cấu hình \& Giao diện:** Tùy chỉnh Hộp thư, Chữ ký email, Trả lời tự động (CN 1, 2, 3)|Katalon Recorder (`.side`)|
+## 2. Website được kiểm thử
 
-\---
+| Mục | Giá trị |
+|---|---|
+| Website | Google Gmail – `https://mail.google.com/` |
+| Giao diện | Tiếng Việt (script chạy được cả tiếng Anh) |
+| Trình duyệt | Google Chrome / Microsoft Edge 156 trên Windows 10 |
+| Tài khoản | Tài khoản Gmail test của từng thành viên (không dùng dữ liệu người khác) |
 
-## 📁 CẤU TRÚC REPOSITORY TÍCH HỢP
+## 3. Danh sách thành viên
 
-Repository được cấu trúc để chứa đồng thời các kịch bản kiểm thử dạng `.side` (Katalon Recorder / Selenium IDE) và các mã nguồn `.java` (Selenium WebDriver), bảo đảm các thành viên có thể phát triển độc lập và tích hợp vào một dự án chung.
+|STT|Thành viên|MSSV|GitHub|Chức năng phụ trách|Thư mục script|
+|:-:|-|:-:|-|-|-|
+|1|Nguyễn Huy Bảo (nhóm trưởng)|23130022|`NguyenHuyBao11-05`|CN10 Star/Important/Snooze & Bulk · CN11 Filters & Rules · CN12 Spam, Trash & Recovery|`test-scripts/23130022_NguyenHuyBao_TestScripts/`|
+|2|Nguyễn Khoa Đăng|23130041|`KhoaDang0702`|CN4 Soạn/Gửi thư · CN5 Đính kèm & Định dạng · CN6 Thư nháp|`test-scripts/23130041_NguyenKhoaDang_TestScripts/`|
+|3|Trương Trọng Nhân|23130217|`TrgTrongNhan`|CN7 Reply/Forward · CN8 Tìm kiếm nâng cao · CN9 Quản lý nhãn|`test-scripts/23130217_TruongTrongNhan_TestScripts/`|
+|4|Trương Phúc Nên|23130203|`0836098040`|CN1 Tùy chỉnh Hộp thư · CN2 Chữ ký · CN3 Trả lời tự động & Mẫu thư|`test-scripts/23130203_TruongPhucNen_TestScripts/`|
+
+## 4. Công nghệ và công cụ
+
+| Công cụ | Dùng cho |
+|---|---|
+| **Katalon Recorder** (Chrome/Edge extension) | Toàn bộ Automation Test Scripts (Selenese – `.html` test suite / `.side`) |
+| Google Sheets | Test Cases, Task & Progress, Defect List (`Group07_Defects`) |
+| Google Drive | Test Reports, Screenshots, Logs, Evidence |
+| Google Slides / PowerPoint | Final Presentation |
+| Git + GitHub | Quản lý script, branch riêng từng thành viên, Pull Request về `dev` |
+
+## 5. Cấu trúc thư mục
 
 ```text
 Group07_SoftwareTesting_Gmail/
-├── README.md                           # Tài liệu hướng dẫn cài đặt & chạy project
-├── Group07_GmailProject.xlsx           # File Excel tổng hợp toàn bộ Test Case của nhóm
-├── pom.xml                             # Cấu hình Maven (dành cho Selenium Java)
+├── group07.txt                 # Link repo, Sheets, Slides, Drive, website, thành viên
+├── README.md
+├── .gitignore
 │
-├── Automation Testing Project - Group 07/                            # Thư mục chứa toàn bộ Automation Scripts
-│   ├── katalon_side/           # Chứa các file kịch bản .side / .json
-│   │   ├── MemberX_Feature.side	# Thành viên trong nhóm_Chức năng test
-│   │   ├── MemberX_Feature.side
-│   │   └── MemberX_Feature.side
-│   │
-│   └── java_selenium/          # Chứa mã nguồn Selenium Java (.java)
-│       └── MemberX_Feature.java   
+├── test-scripts/               # Mỗi thành viên 1 thư mục MaSV_HoTen_TestScripts
+│   ├── 23130022_NguyenHuyBao_TestScripts/
+│   │   ├── CN10_StarSnoozeBulk/   23130022_NguyenHuyBao_ChucNang10_KatalonRecorder.html
+│   │   ├── CN11_Filters/          23130022_NguyenHuyBao_ChucNang11_KatalonRecorder.html
+│   │   ├── CN12_SpamTrash/        23130022_NguyenHuyBao_ChucNang12_KatalonRecorder.html
+│   │   └── README.md              # Điều kiện chạy, bước làm tay, kỹ thuật locator
+│   ├── 23130041_NguyenKhoaDang_TestScripts/   CN4/ CN5/ CN6/
+│   ├── 23130217_TruongTrongNhan_TestScripts/  CN7/ CN8/ CN9/
+│   └── 23130203_TruongPhucNen_TestScripts/    CN1/ CN2/ CN3/
 │
-├── Test Report - Group 07/                            # Thư mục lưu báo cáo kết quả kiểm thử
-│   ├── test-report.html     # Báo cáo kết quả tổng hợp Test Suite
-│   └── test-execution-log.txt          # File Log thực thi
-│
-└── Envidence - Group 07/                        # Ảnh chụp màn hình minh chứng thực thi
-    ├── execution_katalon.png
-    └── execution_java.png
+├── test-data/<MaSV_HoTen>/     # Biến cần sửa, dữ liệu chuẩn bị, giá trị nhập
+├── reports/<MaSV_HoTen>/       # Test Report xuất từ Katalon Recorder (.html) + tổng hợp
+├── screenshots/<MaSV_HoTen>/   # Ảnh minh chứng TC / Defect
+├── docs/                       # Automation Test Plan, Defect Analysis, Test Execution Report
+└── individual_docs/            # File Test Case Excel của từng thành viên (ASM7)
 ```
 
-\---
+> **Đang chuyển đổi:** các thư mục cũ `Automation Testing Project - Group 07/`, `Test Report - Group 07/`, `Envidence - Group 07/` (theo ASM8) sẽ được từng thành viên tự chuyển sang cấu trúc trên trong branch của mình.
 
-## 🛠️ YÊU CẦU MÔI TRƯỜNG \& PHẦN MỀM
+## 6. Cài đặt và cấu hình
 
-1. **Trình duyệt Web:** Google Chrome (phiên bản mới nhất).
-2. **Katalon Recorder Extension:** Cài đặt trên Chrome Web Store (dùng cho các file `.side`).
-3. **Môi trường Java (cho Selenium Java):**
+1. Cài **Google Chrome** (hoặc Edge) bản mới nhất.
+2. Cài extension **Katalon Recorder** từ Chrome Web Store.
+3. Đăng nhập sẵn **tài khoản Gmail test** trên trình duyệt (script không tự đăng nhập, không lưu mật khẩu).
+4. Đọc `test-data/<MaSV_HoTen>/` của thành viên tương ứng và:
+   - sửa biến `MY_EMAIL` (và các biến khác nếu có) trong lệnh `store` đầu script;
+   - tạo trước dữ liệu cần thiết (nhãn, thư mẫu…).
+5. Katalon Recorder → *Settings*: nên tăng *default timeout* lên 30 giây do Gmail tải chậm.
 
-   * JDK 17 trở lên.
-   * Apache Maven 3.x.
-   * IDE: VS Code / Eclipse / IntelliJ IDEA.
+## 7. Chạy Test Scripts của từng thành viên
 
-\---
+1. Mở Katalon Recorder → **Open test suite** (biểu tượng thư mục).
+2. Chọn file script trong `test-scripts/<MaSV_HoTen>_TestScripts/<Chức năng>/`.
+3. Chọn suite → **Play suite**. Chạy một TC: chọn TC → **Play**.
+4. Bước làm tay (nếu có) được in ra bằng lệnh `echo` khi script tạm dừng; xem README trong thư mục script của từng thành viên.
 
-## 🚀 HƯỚNG DẪN CHẠY TEST SUITE
+| Thành viên | Ghi chú riêng |
+|---|---|
+| Bảo | CN12 chạy đúng thứ tự (SETUP tạo 11 thư `KR12-*`); 4 TC cuối **xóa vĩnh viễn** Spam/Trash – chỉ chạy trên tài khoản test |
+| Đăng | *(Đăng bổ sung)* |
+| Nhân | *(Nhân bổ sung)* |
+| Nên | *(Nên bổ sung)* |
 
-### Cách 1: Chạy kịch bản `.side` bằng Katalon Recorder (Khuyên dùng)
+## 8. Chạy toàn bộ Test Suite
 
-1. Mở trình duyệt Google Chrome và khởi động tiện ích **Katalon Recorder**.
-2. Đăng nhập sẵn tài khoản Gmail kiểm thử trên trình duyệt.
-3. Trong giao diện Katalon Recorder, chọn **Open Test Suite / Open Project** $\\rightarrow$ Trỏ tới thư mục `Automation Testing Project - Group 07/katalon_side/` và chọn file `.side` hoặc test suite `.html` cần chạy.
-4. Chọn Test Suite tổng và nhấn **Play Test Suite**.
+1. Mở lần lượt tất cả file suite của 4 thành viên trong cùng một Katalon Recorder (mỗi file hiện thành một suite ở cột trái).
+2. Bấm **Play all** để chạy tuần tự toàn bộ suite.
+3. Thứ tự khuyến nghị: CN1–3 → CN4–6 → CN7–9 → CN10–12 (CN12 cuối cùng vì có bước xóa vĩnh viễn).
+4. Sau khi chạy: *Logs* → **Export logs** → lưu vào `reports/<MaSV_HoTen>/` với tên `Test Report - TenNguoiChay - (ngày).html`.
 
-### Cách 2: Chạy kịch bản Selenium Java (`.java`)
+## 9. Xem Test Reports và Screenshots
 
-1. Mở dự án trong IDE (VS Code / IntelliJ).
-2. Tải các thư viện phụ thuộc bằng Maven:
+| Nội dung | Vị trí |
+|---|---|
+| Report Katalon Recorder (.html) | `reports/<MaSV_HoTen>/` – mở bằng trình duyệt |
+| Bảng tổng hợp Pass/Fail từng thành viên | `reports/<MaSV_HoTen>/…TongHop.md` |
+| Test Execution Report & Defect Analysis của nhóm | `docs/` |
+| Ảnh minh chứng | `screenshots/<MaSV_HoTen>/` (tên ảnh = mã TC hoặc mã Defect) |
+| Defect List | Google Sheets `Group07_Defects` (link trong `group07.txt`) |
+| Bản sao Evidence trực tuyến | Google Drive `Group07_Evidence` |
 
-```bash
-   mvn clean install
-   ```
+## 10. Quy định Git Workflow
 
-3. Mở file test (ví dụ: `MemberX_Feature.java`) trong thư mục `Automation Testing Project - Group 07/java_selenium/` và chọn **Run Test** (hoặc dùng JUnit / TestNG Runner).
-
-\---
-
-## 📊 BÁO CÁO KẾT QUẢ KIỂM THỬ (TEST REPORT)
-
-Sau khi hoàn tất thực thi toàn bộ Test Suite, báo cáo kết quả tổng hợp sẽ được xuất và lưu trữ tại thư mục `Test Report - Group 07/` theo quy chuẩn đặt tên:
-
-* **Tên file báo cáo chung:** `Test Report - Tên người làm - (ngày test).html`
-* **Cách xuất báo cáo từ Katalon Recorder:**
-
-  1. Sau khi chạy xong Test Suite, chuyển sang tab **Log / Test Execution Summary**.
-  2. Chọn **Export Logs** $\\rightarrow$ **Export HTML Report**.
-  3. Đổi tên file thành `Test Report - Tên người làm - (ngày test).html` và lưu vào thư mục `Test Report - Group 07/`.
-
-\---
-
-## 📝 QUY ĐỊNH COMMIT \& TÍCH HỢP CODE (GIT WORKFLOW)
-
-1. Mỗi thành viên làm việc trên branch cá nhân (`feature/member-name`).
-2. Đưa file script cá nhân vào đúng thư mục (`katalon_side/` hoặc `java_selenium/`).
-3. Tạo Pull Request (PR) về branch `dev` và thông báo cho trưởng nhóm review trước khi Merge.
-
+1. Mỗi thành viên làm trên branch riêng `feature/<MaSV>_<HoTen>`.
+2. Chỉ commit vào thư mục của mình trong `test-scripts/`, `test-data/`, `reports/`, `screenshots/`.
+3. Tạo Pull Request về `dev`, nhóm trưởng review rồi merge; `dev` ổn định thì merge vào `main`.
+4. Không commit mật khẩu, cookie hay dữ liệu tài khoản (xem `.gitignore`).

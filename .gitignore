@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Office lock / temp files
+~$*
+*.tmp
+
+# Java / Maven (Selenium)
+target/
+*.class
+*.log
+
+# Node / Python helpers
+node_modules/
+__pycache__/
+*.pyc
+
+# Local secrets – never commit account data
+.env
+*.credentials
+credentials*.json
