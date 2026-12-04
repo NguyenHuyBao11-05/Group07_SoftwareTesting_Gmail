@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Trộn email đúng và sai – không gửi. Java Selenium via Groovy.</description>
+ <name>CN4_TC15</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>f0a5aa79-7f93-44f0-8537-2f542eed084f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Double-click Send – kiểm tra thư trùng. Java Selenium via Groovy.</description>
+ <name>CN4_TC16</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>9bc6103e-eb9a-40c3-afd4-33e803962988</testCaseGuid>
+</TestCaseEntity>

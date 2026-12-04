@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Cảnh báo thiếu tiêu đề – Cancel. Java Selenium via Groovy.</description>
+ <name>CN4_TC13</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>dc07d7a7-48f1-4090-9abf-38be11a4a144</testCaseGuid>
+</TestCaseEntity>

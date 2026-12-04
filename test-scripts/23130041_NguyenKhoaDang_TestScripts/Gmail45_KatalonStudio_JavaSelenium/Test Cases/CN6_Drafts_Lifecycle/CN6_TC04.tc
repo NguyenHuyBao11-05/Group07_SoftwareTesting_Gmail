@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Sửa nháp – refresh không mất mới. Java Selenium via Groovy.</description>
+ <name>CN6_TC04</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>8c052951-ba11-4c98-9f70-bce731fb915d</testCaseGuid>
+</TestCaseEntity>
