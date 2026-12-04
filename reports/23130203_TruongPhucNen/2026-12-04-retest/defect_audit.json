@@ -9,8 +9,8 @@
     "status": "Deferred",
     "retest": "Against existing expected rejection: First Dec10, Last selected Dec9; UI automatically adjusted both to Dec9, no warning. Product oracle for rejecting rather than normalizing not established.",
     "evidence": [
-      "CN3_VIS02_first_day_selected.png",
-      "DEF01_CN3_VAL01_last_before_first_result.png"
+      "CN3_VIS02_first_day_selected.jpg",
+      "DEF01_CN3_VAL01_last_before_first_result.jpg"
     ]
   },
   {
@@ -34,8 +34,8 @@
     "status": "Deferred",
     "retest": "Off changed to On upon checking Last day, before Save. Reproduced again. Auto-enable during edit may be intentional; requirement absent.",
     "evidence": [
-      "DEF03_off_before_checkbox.png",
-      "DEF03_after_checkbox_before_save.png"
+      "DEF03_off_before_checkbox.jpg",
+      "DEF03_after_checkbox_before_save.jpg"
     ]
   },
   {
@@ -59,8 +59,8 @@
     "status": "Deferred",
     "retest": "Reproduced with ASM7_Template: Ctrl+Z removes inserted body but retains template subject and pre-existing signature.",
     "evidence": [
-      "CN3_FUN05_template_inserted_fullscreen.png",
-      "DEF05_undo_template_body_subject.png"
+      "CN3_FUN05_template_inserted_fullscreen.jpg",
+      "DEF05_undo_template_body_subject.jpg"
     ]
   },
   {
@@ -73,8 +73,8 @@
     "status": "Deferred",
     "retest": "Repeated Important first: Inbox unread 572 to 56; Default restored to 572. No mailbox deletion observed. Official help says Important first splits Important and Everything else; invariant that sidebar must retain identical scope not established.",
     "evidence": [
-      "DEF06_important_first_counter_retest.png",
-      "CN1_VAL04_reading_pane_available.png"
+      "DEF06_important_first_counter_retest.jpg",
+      "CN1_VAL04_reading_pane_available.jpg"
     ],
     "source": "https://support.google.com/mail/answer/18522?hl=en"
   },
@@ -99,9 +99,9 @@
     "status": "Deferred",
     "retest": "https:// accepted in edit popup before Save; after Save new Compose signature remained bold/red but Go to link target was blank, so original claim https:// persists is not established.",
     "evidence": [
-      "DEF08_invalid_link_before_apply.png",
-      "DEF08_invalid_link_popup_before_save.png",
-      "DEF08_after_save_new_compose_no_link.png"
+      "DEF08_invalid_link_before_apply.jpg",
+      "DEF08_invalid_link_popup_before_save.jpg",
+      "DEF08_after_save_new_compose_no_link.jpg"
     ]
   },
   {
@@ -114,8 +114,8 @@
     "status": "Deferred",
     "retest": "Reproduced: LAB9-EMPTY-RETEST-1204 absent after saving and reopening; filled LAB9-RETEST-B-1204 retained.",
     "evidence": [
-      "DEF09_empty_and_filled_before_save.png",
-      "DEF09_DEF10_B_after_reload.png"
+      "DEF09_empty_and_filled_before_save.jpg",
+      "DEF09_DEF10_B_after_reload.jpg"
     ]
   },
   {
@@ -128,11 +128,11 @@
     "status": "New",
     "retest": "Reproduced again with isolated fixtures: tab B saved LAB9-RETEST-B-1204 with nonempty body and reopened to confirm persistence. Stale tab A changed only ASM7_Test body and saved. Reload B: new B signature missing; original LAB9-CONCURRENT-A2 preserved. No conflict warning observed.",
     "evidence": [
-      "DEF10_B_before_save.png",
-      "DEF09_DEF10_B_after_reload.png",
-      "DEF10_A_stale_before_save.png",
-      "DEF10_A_edited_stale.png",
-      "DEF10_B_after_A_save_reload.png"
+      "DEF10_B_before_save.jpg",
+      "DEF09_DEF10_B_after_reload.jpg",
+      "DEF10_A_stale_before_save.jpg",
+      "DEF10_A_edited_stale.jpg",
+      "DEF10_B_after_A_save_reload.jpg"
     ]
   }
 ]

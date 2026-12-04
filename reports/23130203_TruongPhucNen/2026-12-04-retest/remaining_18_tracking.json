@@ -5,8 +5,8 @@
     "precondition": "Quick settings khả dụng.",
     "status": "Pass",
     "evidence": [
-      "CN1_VAL03_fixed_inbox_type_options.png",
-      "CN1_VAL04_reading_pane_available.png"
+      "CN1_VAL03_fixed_inbox_type_options.jpg",
+      "CN1_VAL04_reading_pane_available.jpg"
     ],
     "reason": "Inbox type exposes six radio options, no editable free-text input; selected Important first and restored Default."
   },
@@ -16,7 +16,7 @@
     "precondition": "Tài khoản/giao diện không hiển thị Reading pane.",
     "status": "Blocked",
     "evidence": [
-      "CN1_VAL04_reading_pane_available.png"
+      "CN1_VAL04_reading_pane_available.jpg"
     ],
     "reason": "Required environment without Reading pane is unavailable: this account exposes No split / Right / Below. This is unmet precondition, not product failure."
   },
@@ -26,8 +26,8 @@
     "precondition": "Đang ở Settings > tab General. Đã có 1 chữ ký để chỉnh sửa.",
     "status": "Fail",
     "evidence": [
-      "CN2_VAL01_10500_before_save.png",
-      "CN2_VAL01_10500_persisted.png"
+      "CN2_VAL01_10500_before_save.jpg",
+      "CN2_VAL01_10500_persisted.jpg"
     ],
     "reason": "10500 ASCII characters persisted; exceeds documented 10000. Lower boundaries not yet executed."
   },
@@ -45,8 +45,8 @@
     "precondition": "Có ít nhất 2 chữ ký.",
     "status": "Pass",
     "evidence": [
-      "CN2_FUN05_before_switch.png",
-      "CN2_FUN05_switched_no_duplicate.png"
+      "CN2_FUN05_before_switch.jpg",
+      "CN2_FUN05_switched_no_duplicate.jpg"
     ],
     "reason": "Switch from ASM7_Test to LAB9-CONCURRENT-A2 replaced old signature with LAB9 body A2, no duplicate."
   },
@@ -61,10 +61,10 @@
   {
     "id": "TC_GMAIL_02_FUN_07",
     "title": "Kiểm tra chèn hình ảnh vào chữ ký",
-    "precondition": "Đã có chữ ký 'ASM7_Test'; máy có file logo.png nhỏ.",
+    "precondition": "Đã có chữ ký 'ASM7_Test'; máy có file logo.jpg nhỏ.",
     "status": "Blocked",
     "evidence": [
-      "CN2_FUN07_native_picker_blocked.png"
+      "CN2_FUN07_native_picker_blocked.jpg"
     ],
     "reason": "Upload picker opened, but Windows Open dialog was not targetable by Computer Use. File-name entry had no effect; tool reported non-target window. Upload and saved-image verification not completed."
   },
@@ -74,7 +74,7 @@
     "precondition": "Đang ở Hộp thư đến.",
     "status": "Pass",
     "evidence": [
-      "CN2_NAV03_manage_keeps_draft.png"
+      "CN2_NAV03_manage_keeps_draft.jpg"
     ],
     "reason": "Compose > Insert signature > Manage signatures opened General while keeping draft and body."
   },
@@ -92,8 +92,8 @@
     "precondition": "Đang ở Settings > tab General. Đã chọn 'Vacation responder on'.",
     "status": "Pass",
     "evidence": [
-      "CN3_VIS02_first_day_calendar.png",
-      "CN3_VIS02_first_day_selected.png"
+      "CN3_VIS02_first_day_calendar.jpg",
+      "CN3_VIS02_first_day_selected.jpg"
     ],
     "reason": "Calendar displayed December 2026 with day 4 highlighted; selecting day 10 updated First day."
   },
@@ -103,8 +103,8 @@
     "precondition": "Đang ở Settings > tab General. Đã chọn 'Vacation responder on'.",
     "status": "Fail",
     "evidence": [
-      "CN3_VIS02_first_day_selected.png",
-      "DEF01_CN3_VAL01_last_before_first_result.png"
+      "CN3_VIS02_first_day_selected.jpg",
+      "DEF01_CN3_VAL01_last_before_first_result.jpg"
     ],
     "reason": "Against existing expected rejection: First Dec10, Last selected Dec9; UI automatically adjusted both to Dec9, no warning. Product oracle for rejecting rather than normalizing not established."
   },
@@ -114,8 +114,8 @@
     "precondition": "Đang ở Settings > tab General. Đã chọn 'Vacation responder on'.",
     "status": "Fail",
     "evidence": [
-      "CN3_VAL03_empty_message_before_save.png",
-      "CN3_VAL03_empty_message_persisted.png"
+      "CN3_VAL03_empty_message_before_save.jpg",
+      "CN3_VAL03_empty_message_persisted.jpg"
     ],
     "reason": "Against existing expected rejection: responder On with future Dec9 and empty Message saved and retained. Mandatory Message requirement not established; not a confirmed product bug."
   },
@@ -125,8 +125,8 @@
     "precondition": "Đang ở Settings > tab General. Đã chọn 'Vacation responder on'.",
     "status": "Pass",
     "evidence": [
-      "CN3_VAL04_invalid_date_input.png",
-      "CN3_VAL04_invalid_date_after_blur.png"
+      "CN3_VAL04_invalid_date_input.jpg",
+      "CN3_VAL04_invalid_date_after_blur.jpg"
     ],
     "reason": "invalid-date reverted to previous valid December 9, 2026 on blur; invalid value not retained."
   },
@@ -160,8 +160,8 @@
     "precondition": "Templates đã Enable.",
     "status": "Pass",
     "evidence": [
-      "CN3_VIS05_NAV04_templates_menu_fullscreen.png",
-      "CN3_FUN05_template_inserted_fullscreen.png"
+      "CN3_VIS05_NAV04_templates_menu_fullscreen.jpg",
+      "CN3_FUN05_template_inserted_fullscreen.jpg"
     ],
     "reason": "Manual retest: template inserted successfully in full screen compose."
   },

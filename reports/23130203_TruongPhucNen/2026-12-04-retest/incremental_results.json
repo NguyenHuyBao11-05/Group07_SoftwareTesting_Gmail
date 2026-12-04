@@ -27,15 +27,15 @@
       "id": "TC_GMAIL_03_FUN_05",
       "status": "Pass",
       "actual": "Saved ASM7_Template inserted body ASM7 template body; blank subject filled as ASM7_Template; existing default signature retained.",
-      "evidence": "CN3_FUN05_template_inserted_fullscreen.png"
+      "evidence": "CN3_FUN05_template_inserted_fullscreen.jpg"
     },
     {
       "id": "TC_GMAIL_03_FUN_10",
       "status": "Pass",
       "actual": "Saved named template and successfully inserted into another compose.",
       "evidence": [
-        "CN3_FUN10_template_name_before_save.png",
-        "CN3_FUN05_template_inserted_fullscreen.png"
+        "CN3_FUN10_template_name_before_save.jpg",
+        "CN3_FUN05_template_inserted_fullscreen.jpg"
       ]
     },
     {
@@ -43,8 +43,8 @@
       "status": "Pass",
       "actual": "Templates submenu and saved template usable in full screen compose.",
       "evidence": [
-        "CN3_VIS05_NAV04_templates_menu_fullscreen.png",
-        "CN3_FUN05_template_inserted_fullscreen.png"
+        "CN3_VIS05_NAV04_templates_menu_fullscreen.jpg",
+        "CN3_FUN05_template_inserted_fullscreen.jpg"
       ]
     },
     {
@@ -52,8 +52,8 @@
       "status": "Pass",
       "actual": "Native input Nguyễn Văn A | Công ty ABC & Co. saved; reopening General retained exact text.",
       "evidence": [
-        "CN2_VAL05_unicode_input.png",
-        "CN2_VAL05_unicode_persisted.png"
+        "CN2_VAL05_unicode_input.jpg",
+        "CN2_VAL05_unicode_persisted.jpg"
       ]
     },
     {
@@ -61,8 +61,8 @@
       "status": "Pass",
       "actual": "Reopening General retained new-mail default ASM7_Test; reply default remained No signature.",
       "evidence": [
-        "CN2_NAV04_default_persisted.png",
-        "CN2_VAL05_unicode_persisted.png"
+        "CN2_NAV04_default_persisted.jpg",
+        "CN2_VAL05_unicode_persisted.jpg"
       ]
     },
     {
@@ -77,8 +77,8 @@
         10000
       ],
       "evidence": [
-        "CN2_VAL01_10500_before_save.png",
-        "CN2_VAL01_10500_persisted.png"
+        "CN2_VAL01_10500_before_save.jpg",
+        "CN2_VAL01_10500_persisted.jpg"
       ],
       "source": "https://support.google.com/mail/answer/8395?hl=en"
     },
@@ -87,8 +87,8 @@
       "status": "Pass",
       "actual": "Calendar displayed December 2026 with day 4 highlighted; selecting day 10 updated First day.",
       "evidence": [
-        "CN3_VIS02_first_day_calendar.png",
-        "CN3_VIS02_first_day_selected.png"
+        "CN3_VIS02_first_day_calendar.jpg",
+        "CN3_VIS02_first_day_selected.jpg"
       ]
     },
     {
@@ -96,8 +96,8 @@
       "status": "Fail",
       "actual": "Against existing expected rejection: First Dec10, Last selected Dec9; UI automatically adjusted both to Dec9, no warning. Product oracle for rejecting rather than normalizing not established.",
       "evidence": [
-        "CN3_VIS02_first_day_selected.png",
-        "DEF01_CN3_VAL01_last_before_first_result.png"
+        "CN3_VIS02_first_day_selected.jpg",
+        "DEF01_CN3_VAL01_last_before_first_result.jpg"
       ]
     },
     {
@@ -105,8 +105,8 @@
       "status": "Pass",
       "actual": "invalid-date reverted to previous valid December 9, 2026 on blur; invalid value not retained.",
       "evidence": [
-        "CN3_VAL04_invalid_date_input.png",
-        "CN3_VAL04_invalid_date_after_blur.png"
+        "CN3_VAL04_invalid_date_input.jpg",
+        "CN3_VAL04_invalid_date_after_blur.jpg"
       ]
     },
     {
@@ -114,8 +114,8 @@
       "status": "Fail",
       "actual": "Against existing expected rejection: responder On with future Dec9 and empty Message saved and retained. Mandatory Message requirement not established; not a confirmed product bug.",
       "evidence": [
-        "CN3_VAL03_empty_message_before_save.png",
-        "CN3_VAL03_empty_message_persisted.png"
+        "CN3_VAL03_empty_message_before_save.jpg",
+        "CN3_VAL03_empty_message_persisted.jpg"
       ]
     },
     {
@@ -123,8 +123,8 @@
       "status": "Pass",
       "actual": "Switch from ASM7_Test to LAB9-CONCURRENT-A2 replaced old signature with LAB9 body A2, no duplicate.",
       "evidence": [
-        "CN2_FUN05_before_switch.png",
-        "CN2_FUN05_switched_no_duplicate.png"
+        "CN2_FUN05_before_switch.jpg",
+        "CN2_FUN05_switched_no_duplicate.jpg"
       ]
     },
     {
@@ -132,7 +132,7 @@
       "status": "Pass",
       "actual": "Compose > Insert signature > Manage signatures opened General while keeping draft and body.",
       "evidence": [
-        "CN2_NAV03_manage_keeps_draft.png"
+        "CN2_NAV03_manage_keeps_draft.jpg"
       ]
     },
     {
@@ -140,8 +140,8 @@
       "status": "Pass",
       "actual": "Inbox type exposes six radio options, no editable free-text input; selected Important first and restored Default.",
       "evidence": [
-        "CN1_VAL03_fixed_inbox_type_options.png",
-        "CN1_VAL04_reading_pane_available.png"
+        "CN1_VAL03_fixed_inbox_type_options.jpg",
+        "CN1_VAL04_reading_pane_available.jpg"
       ]
     },
     {
@@ -149,7 +149,7 @@
       "status": "Blocked",
       "actual": "Required environment without Reading pane is unavailable: this account exposes No split / Right / Below. This is unmet precondition, not product failure.",
       "evidence": [
-        "CN1_VAL04_reading_pane_available.png"
+        "CN1_VAL04_reading_pane_available.jpg"
       ]
     },
     {
@@ -157,8 +157,8 @@
       "status": "Pass",
       "actual": "Created ASM7_Test with nonempty signature body, saved and reopened successfully.",
       "evidence": [
-        "CN2_signature_created_before_save.png",
-        "CN2_signature_persisted_after_reload.png"
+        "CN2_signature_created_before_save.jpg",
+        "CN2_signature_persisted_after_reload.jpg"
       ]
     },
     {
@@ -166,8 +166,8 @@
       "status": "Pass",
       "actual": "Native keyboard editing enabled Save Changes and persisted ASM7 edited signature into a new Compose.",
       "evidence": [
-        "CN2_FUN02_native_edit_before_save.png",
-        "CN2_FUN02_FUN03_VIS02_signature_in_new_compose.png"
+        "CN2_FUN02_native_edit_before_save.jpg",
+        "CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg"
       ]
     },
     {
@@ -175,7 +175,7 @@
       "status": "Pass",
       "actual": "ASM7_Test selected for new emails; saved signature inserted into new Compose.",
       "evidence": [
-        "CN2_FUN02_FUN03_VIS02_signature_in_new_compose.png"
+        "CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg"
       ]
     },
     {
@@ -183,7 +183,7 @@
       "status": "Pass",
       "actual": "New Compose displayed the configured default signature.",
       "evidence": [
-        "CN2_FUN02_FUN03_VIS02_signature_in_new_compose.png"
+        "CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg"
       ]
     },
     {
@@ -191,8 +191,8 @@
       "status": "Pass",
       "actual": "Templates submenu and saved template visible in full-screen Compose.",
       "evidence": [
-        "CN3_VIS05_NAV04_templates_menu_fullscreen.png",
-        "CN3_FUN05_template_inserted_fullscreen.png"
+        "CN3_VIS05_NAV04_templates_menu_fullscreen.jpg",
+        "CN3_FUN05_template_inserted_fullscreen.jpg"
       ]
     }
   ],
@@ -204,8 +204,8 @@
       "actual": "Ctrl+Z with body focused removes inserted template body, retains subject ASM7_Template and pre-existing signature.",
       "reason": "Observed per-field undo; requirement for undoing both subject and body together not established.",
       "evidence": [
-        "CN3_FUN05_template_inserted_fullscreen.png",
-        "DEF05_undo_template_body_subject.png"
+        "CN3_FUN05_template_inserted_fullscreen.jpg",
+        "DEF05_undo_template_body_subject.jpg"
       ]
     },
     {
@@ -217,8 +217,8 @@
       "actual": "10500 ASCII A persisted after save and reopen.",
       "repeatCount": 1,
       "evidence": [
-        "CN2_VAL01_10500_before_save.png",
-        "CN2_VAL01_10500_persisted.png"
+        "CN2_VAL01_10500_before_save.jpg",
+        "CN2_VAL01_10500_persisted.jpg"
       ],
       "oracle": "https://support.google.com/mail/answer/8395?hl=en"
     }
