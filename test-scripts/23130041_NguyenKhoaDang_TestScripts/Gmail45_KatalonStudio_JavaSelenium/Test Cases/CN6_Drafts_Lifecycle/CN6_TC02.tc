@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Đóng lưu và mở lại nháp. Java Selenium via Groovy.</description>
+ <name>CN6_TC02</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>39f9b2c5-d0f8-472d-ad71-1cbb4d6c2658</testCaseGuid>
+</TestCaseEntity>

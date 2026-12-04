@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-2]: Tạo nhãn mới với tên hợp lệ (DuAn_2026)</description>
+   <name>ManageLabels_02_CreateValidLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0eaceab6-2312-47c6-8e6a-e4881afe9f0e</testCaseGuid>
+</TestCaseEntity>

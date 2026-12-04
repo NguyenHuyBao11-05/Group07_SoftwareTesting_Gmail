@@ -1,0 +1,47 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Office lock / temp files
+~$*
+*.tmp
+
+# Java / Maven (Selenium)
+target/
+*.class
+*.log
+
+# Node / Python helpers
+node_modules/
+__pycache__/
+*.pyc
+
+# Local secrets – never commit account data
+.env
+*.credentials
+credentials*.json
+
+# Katalon Studio – file tu sinh khi mo/chay project (khong commit)
+# Chi bo qua Reports/ BEN TRONG project Katalon; thu muc reports/ o goc repo van duoc commit
+# (Windows khong phan biet hoa/thuong nen khong dung mau "Reports/" tran).
+test-scripts/**/Reports/
+Automation Testing Project - Group 07/**/Reports/
+bin/
+Libs/
+.cache/
+.settings/
+settings/internal/
+console.properties
+.classpath
+.project
+test-scripts/**/Screenshots/
+Automation Testing Project - Group 07/**/Screenshots/
+.chrome_profile/
+*.chrome_profile/
+
+# File test lon tao lai bang script (xem test-data/23130041_NguyenKhoaDang/HUONG_DAN_CHAY_TAOFILELON.md)
+*.bin

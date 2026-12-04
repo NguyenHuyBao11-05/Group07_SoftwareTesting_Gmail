@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-26]: Tìm kiếm email theo cú pháp toán tử nhãn (label:)</description>
+   <name>ManageLabels_26_SearchByLabelOperator</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3912fdb8-170c-4fd0-b89c-e00e8ba373ac</testCaseGuid>
+</TestCaseEntity>

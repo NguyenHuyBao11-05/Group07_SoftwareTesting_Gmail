@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-13]: Gỡ bỏ nhãn đã gán khỏi email</description>
+   <name>ManageLabels_13_RemoveLabelFromEmail</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e558bf46-2b8e-46cd-be6c-c967a4e5c478</testCaseGuid>
+</TestCaseEntity>

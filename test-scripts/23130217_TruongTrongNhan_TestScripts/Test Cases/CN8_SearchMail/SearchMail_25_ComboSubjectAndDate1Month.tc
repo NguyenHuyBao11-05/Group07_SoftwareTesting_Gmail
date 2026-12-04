@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-25]: Lọc kết hợp [Tiêu đề] + [Ngày trong khoảng] 1 tháng</description>
+   <name>SearchMail_25_ComboSubjectAndDate1Month</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d0feda7c-130c-4d79-a407-e507c56fc502</testCaseGuid>
+</TestCaseEntity>

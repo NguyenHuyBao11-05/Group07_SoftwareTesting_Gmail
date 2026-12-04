@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Forward-7]: Chuyển tiếp thư có thêm người nhận CC và BCC</description>
+   <name>Forward_07_ForwardWithCcBcc</name>
+   <tag>CN7,Forward</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d10ef371-5572-476a-b0a2-c3112f75fd75</testCaseGuid>
+</TestCaseEntity>

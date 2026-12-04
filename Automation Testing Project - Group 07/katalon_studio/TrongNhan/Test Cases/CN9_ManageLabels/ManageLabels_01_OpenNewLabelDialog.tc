@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-1]: Kiểm tra hiển thị hộp thoại tạo [Nhãn mới]</description>
+   <name>ManageLabels_01_OpenNewLabelDialog</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7d89c508-dd32-4548-a6ef-ebf9e4d364ae</testCaseGuid>
+</TestCaseEntity>

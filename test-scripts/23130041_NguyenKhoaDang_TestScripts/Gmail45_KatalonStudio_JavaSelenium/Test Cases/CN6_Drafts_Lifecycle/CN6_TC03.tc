@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Nháp chỉ có tiêu đề. Java Selenium via Groovy.</description>
+ <name>CN6_TC03</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>e6d097af-aac9-4f22-9c3c-616349820a4d</testCaseGuid>
+</TestCaseEntity>

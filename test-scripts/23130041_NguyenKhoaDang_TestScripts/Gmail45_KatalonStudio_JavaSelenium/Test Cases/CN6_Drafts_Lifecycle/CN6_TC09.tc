@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Hủy nháp và refresh không tái xuất hiện. Java Selenium via Groovy.</description>
+ <name>CN6_TC09</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>e86fb1fb-2046-471e-956e-796c9df584e7</testCaseGuid>
+</TestCaseEntity>

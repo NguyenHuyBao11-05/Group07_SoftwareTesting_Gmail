@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-15]: Xóa một nhãn đang tồn tại</description>
+   <name>ManageLabels_15_DeleteExistingLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>15205a25-8cc5-4d24-9279-40461988f434</testCaseGuid>
+</TestCaseEntity>

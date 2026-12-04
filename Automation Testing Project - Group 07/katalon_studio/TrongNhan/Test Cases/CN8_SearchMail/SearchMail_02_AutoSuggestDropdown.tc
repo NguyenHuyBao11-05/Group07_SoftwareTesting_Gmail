@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-2]: Kiểm tra danh sách gợi ý khi gõ từ khóa</description>
+   <name>SearchMail_02_AutoSuggestDropdown</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>98af92ac-0b64-49f2-ba4e-d02b461fe8d1</testCaseGuid>
+</TestCaseEntity>

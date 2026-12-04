@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ReplyAll-5]: Gỡ một người nhận khỏi mục [Cc] trước khi gửi Trả lời tất cả</description>
+   <name>ReplyAll_05_RemoveOneCcRecipient</name>
+   <tag>CN7,ReplyAll</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5bb8aadd-b226-4e7c-9356-d20106390301</testCaseGuid>
+</TestCaseEntity>

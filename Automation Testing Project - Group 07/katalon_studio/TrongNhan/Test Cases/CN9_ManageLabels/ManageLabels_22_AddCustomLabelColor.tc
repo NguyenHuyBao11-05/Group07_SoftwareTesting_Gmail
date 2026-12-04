@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-22]: Đổi màu nhãn bằng cách tùy chỉnh màu (Add custom color)</description>
+   <name>ManageLabels_22_AddCustomLabelColor</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>299a9090-12ce-4b9e-9126-47ec85a81c24</testCaseGuid>
+</TestCaseEntity>

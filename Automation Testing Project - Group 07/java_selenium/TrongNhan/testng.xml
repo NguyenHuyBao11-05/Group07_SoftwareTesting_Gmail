@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Group07_Gmail_23130217_Suite" verbose="1">
+    <test name="CN7_Reply_ReplyAll_Forward">
+        <classes>
+            <class name="com.group07.gmail.tests.CN7_ReplyForwardTest"/>
+        </classes>
+    </test>
+
+    <test name="CN8_Search_Mail">
+        <classes>
+            <class name="com.group07.gmail.tests.CN8_SearchMailTest"/>
+        </classes>
+    </test>
+
+    <test name="CN9_Manage_Labels">
+        <classes>
+            <class name="com.group07.gmail.tests.CN9_ManageLabelsTest"/>
+        </classes>
+    </test>
+</suite>

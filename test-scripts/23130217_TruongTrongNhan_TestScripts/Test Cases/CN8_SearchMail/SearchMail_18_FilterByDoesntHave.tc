@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-18]: Lọc loại trừ bằng trường [Không có] (Doesn&apos;t have)</description>
+   <name>SearchMail_18_FilterByDoesntHave</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>da88a7da-43a0-4b76-b56f-e2c242e62c99</testCaseGuid>
+</TestCaseEntity>

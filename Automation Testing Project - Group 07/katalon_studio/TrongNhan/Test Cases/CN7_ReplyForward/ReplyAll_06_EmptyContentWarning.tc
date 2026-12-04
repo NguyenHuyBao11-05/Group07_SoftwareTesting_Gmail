@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ReplyAll-6]: Gửi Trả lời tất cả khi để trống nội dung</description>
+   <name>ReplyAll_06_EmptyContentWarning</name>
+   <tag>CN7,ReplyAll</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>92d9d9e2-acba-46ed-b4d9-91c111022544</testCaseGuid>
+</TestCaseEntity>

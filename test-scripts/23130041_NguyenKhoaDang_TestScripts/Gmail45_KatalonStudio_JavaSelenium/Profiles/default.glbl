@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+  <description>Default profile. Test config in Keywords/gmail/GmailConfig.groovy</description>
+  <name>default</name><tag></tag><defaultProfile>true</defaultProfile>
+</GlobalVariableEntities>

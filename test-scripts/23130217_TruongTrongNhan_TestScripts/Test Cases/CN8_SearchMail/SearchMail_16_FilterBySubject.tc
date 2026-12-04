@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-16]: Lọc theo trường [Tiêu đề] (Subject)</description>
+   <name>SearchMail_16_FilterBySubject</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>00aa540b-ce8e-496e-ae61-2891862abcbc</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Forward-4]: Chuyển tiếp thư với địa chỉ email sai định dạng</description>
+   <name>Forward_04_InvalidEmailFormat</name>
+   <tag>CN7,Forward</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0580ef0e-9f7e-4334-b8c5-99fa6bc2b843</testCaseGuid>
+</TestCaseEntity>

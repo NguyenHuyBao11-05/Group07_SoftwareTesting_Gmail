@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-27]: Kiểm tra chuỗi toán tử tự động sinh trên thanh tìm kiếm</description>
+   <name>SearchMail_27_VerifyGeneratedOperators</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8e6e46f5-cf93-4962-9031-76a2e37510de</testCaseGuid>
+</TestCaseEntity>

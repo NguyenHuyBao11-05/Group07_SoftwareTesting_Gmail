@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Tệp 17 MiB: ngưỡng dưới giới hạn. Java Selenium via Groovy.</description>
+ <name>CN5_TC09</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>5d49f86c-8325-4e51-a889-1c462eecc4f9</testCaseGuid>
+</TestCaseEntity>

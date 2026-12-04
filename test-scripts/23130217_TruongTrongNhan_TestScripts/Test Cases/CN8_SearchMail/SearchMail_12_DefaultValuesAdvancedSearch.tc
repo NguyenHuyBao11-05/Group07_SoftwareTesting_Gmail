@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-12]: Kiểm tra giá trị mặc định trong Tìm kiếm nâng cao</description>
+   <name>SearchMail_12_DefaultValuesAdvancedSearch</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>034d9259-8da7-41ca-8fc4-3afb0694a3f9</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-8]: Đổi màu sắc nhận diện cho nhãn</description>
+   <name>ManageLabels_08_ChangeLabelColor</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>28840873-918d-432b-9683-3f31b6ea1774</testCaseGuid>
+</TestCaseEntity>

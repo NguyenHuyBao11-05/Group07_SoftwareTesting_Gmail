@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-21]: Lọc theo [Ngày trong khoảng] 1 tuần</description>
+   <name>SearchMail_21_FilterByDateWithin1Week</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>83a2c5ee-08fd-47d0-b42b-f898d49aa5d8</testCaseGuid>
+</TestCaseEntity>

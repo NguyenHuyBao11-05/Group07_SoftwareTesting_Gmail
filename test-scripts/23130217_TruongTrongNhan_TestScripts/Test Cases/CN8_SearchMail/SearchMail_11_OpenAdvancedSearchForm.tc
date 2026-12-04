@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-11]: Mở biểu mẫu Tìm kiếm nâng cao</description>
+   <name>SearchMail_11_OpenAdvancedSearchForm</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1e2781e3-01b2-4d75-8833-6bc44435e654</testCaseGuid>
+</TestCaseEntity>

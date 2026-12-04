@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Forward-2]: Chuyển tiếp thư đến 1 người nhận hợp lệ</description>
+   <name>Forward_02_ForwardToOneRecipient</name>
+   <tag>CN7,Forward</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9931cb9a-6a38-4f63-8216-d9f8f11ea598</testCaseGuid>
+</TestCaseEntity>

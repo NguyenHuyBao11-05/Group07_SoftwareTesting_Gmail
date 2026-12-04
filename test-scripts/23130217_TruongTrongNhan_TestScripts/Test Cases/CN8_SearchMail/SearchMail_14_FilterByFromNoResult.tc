@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-14]: Lọc theo trường [Từ] với email không có thư</description>
+   <name>SearchMail_14_FilterByFromNoResult</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b2bd58b1-f97b-410f-a65c-3f683e8e06de</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-10]: Xóa nhanh từ khóa tìm kiếm bằng nút [X]</description>
+   <name>SearchMail_10_ClearSearchButton</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>15bc3c05-73d0-4a42-bfd0-05ca5e5496b7</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Gửi thư cơ bản tới tài khoản thử. Java Selenium via Groovy.</description>
+ <name>CN4_TC04</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>8312e336-c202-4a35-84e1-f69bb14004c1</testCaseGuid>
+</TestCaseEntity>

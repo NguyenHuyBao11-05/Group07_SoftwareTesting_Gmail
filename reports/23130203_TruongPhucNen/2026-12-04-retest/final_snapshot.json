@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "Pass": 61,
+    "Blocked": 9,
+    "Fail": 5
+  },
+  "not_run": 0,
+  "skipped_ids": [
+    "TC_GMAIL_02_FUN_04",
+    "TC_GMAIL_02_FUN_06",
+    "TC_GMAIL_02_EXC_01",
+    "TC_GMAIL_03_FUN_02",
+    "TC_GMAIL_03_FUN_03",
+    "TC_GMAIL_03_FUN_04",
+    "TC_GMAIL_03_EXC_01"
+  ],
+  "executed": 66,
+  "designed": 75,
+  "reason": "Skipped theo yêu cầu chốt hồ sơ: công cụ điều khiển Edge mất ổn định khi đặt focus và tự dừng vì không xác định chắc URL; chưa có kết quả hoàn chỉnh để kết luận Pass/Fail."
+}

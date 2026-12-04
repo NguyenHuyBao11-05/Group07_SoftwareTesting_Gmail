@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Chặn Bcc không hợp lệ. Java Selenium via Groovy.</description>
+ <name>CN4_TC12</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>02f2fa95-9ef1-4c7d-bb1c-f1c6fe78a8cd</testCaseGuid>
+</TestCaseEntity>

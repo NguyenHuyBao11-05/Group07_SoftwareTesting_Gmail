@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-27]: Xóa nhãn cha đang chứa nhãn con bên trong (Kiểm chứng DEF_23130217_09)</description>
+   <name>ManageLabels_27_DeleteParentLabelKeepsChild</name>
+   <tag>CN9,ManageLabels,Defect</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c4bd1515-f381-466e-ac6a-2bfe301ae9f3</testCaseGuid>
+</TestCaseEntity>

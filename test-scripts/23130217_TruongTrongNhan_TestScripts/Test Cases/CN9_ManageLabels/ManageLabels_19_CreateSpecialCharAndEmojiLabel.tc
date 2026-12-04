@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-19]: Tạo nhãn chứa ký tự đặc biệt hợp lệ và emoji</description>
+   <name>ManageLabels_19_CreateSpecialCharAndEmojiLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eed29579-07b9-46be-b989-1d582cb64681</testCaseGuid>
+</TestCaseEntity>

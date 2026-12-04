@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Định dạng kết hợp giữ khi lưu nháp. Java Selenium via Groovy.</description>
+ <name>CN5_TC14</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>c6227b6b-a154-4dd4-855d-d76fa1a8a122</testCaseGuid>
+</TestCaseEntity>

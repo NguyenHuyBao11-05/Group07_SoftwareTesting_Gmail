@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-28]: Nhấn [Tìm kiếm] khi để trống toàn bộ biểu mẫu</description>
+   <name>SearchMail_28_EmptyAdvancedSearch</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b0e6a7f7-8e07-4351-bc0b-b2632845ae0e</testCaseGuid>
+</TestCaseEntity>
