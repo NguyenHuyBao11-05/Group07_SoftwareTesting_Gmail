@@ -113,4 +113,3 @@ Group07_SoftwareTesting_Gmail/
 ## Kết quả chốt CN1–3 — 23130203
 
 75 TC: **61 Pass, 5 Fail, 9 Blocked/Skipped, 0 Not Run**. Bảy ca chưa hoàn tất được bỏ qua theo yêu cầu, có ghi lý do. [Report chốt](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04-retest/FINAL_SUMMARY.md) · [Defect Expected/Actual và ảnh](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04-retest/Defects_Concise.md).
-
