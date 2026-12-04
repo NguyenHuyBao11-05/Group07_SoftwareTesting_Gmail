@@ -35,3 +35,8 @@ Không chuyển lỗi timeout/locator/assertion thành lỗi sản phẩm khi ch
 ## Lab 9 và giới hạn
 
 [10 báo cáo / 27 ảnh trước–sau](DefectEvidence.md), gồm 5 New và 5 Deferred. New đang chờ triage; Deferred có kỳ vọng UX/business rule chưa được đặc tả chứng minh. Không kết luận có 10 lỗi Gmail đã xác nhận. Các quan sát manual tháng 12 độc lập với run automation tháng 11. Chưa chạy lại suite đóng gói, chưa xác nhận sửa lỗi và chưa chạy suite của toàn nhóm.
+
+
+## Cập nhật run 04/12/2026
+
+Suite CN1–3 đã chạy lại: **57 ca, 43 Pass, 14 Fail; 18/75 Not Run**. Các phát biểu “chưa chạy lại” ở phần đóng gói bên trên mô tả thời điểm trước run này. Report 06/11 giữ làm lịch sử. [Report mới](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04/README.md) · [Ảnh kết quả](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/tree/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04). Chưa kết luận các automation Fail là lỗi Gmail; chưa chạy tích hợp toàn nhóm.

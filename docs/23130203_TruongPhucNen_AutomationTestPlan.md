@@ -38,3 +38,8 @@ Nên chịu trách nhiệm CN1–3; trưởng nhóm review PR vào dev và tích
 ## Baseline hiện có và rủi ro
 
 Run lịch sử 06/11/2026: 57 đã chạy, 50 Pass, 7 Fail; 18/75 chưa chạy. Đợt đóng gói này chỉ kiểm tra tĩnh, **chưa chạy lại** suite, chưa retest lỗi và chưa chạy toàn nhóm. Gmail có thể đổi DOM/nhãn theo tài khoản, ngôn ngữ và rollout; các locator XPath và pause cố định dễ gây timeout. Chuỗi trạng thái giữa case, template/chữ ký trùng tên và hai tab đồng thời có thể làm kết quả nhiễu. Cần kiểm tra trên tài khoản thử và phân biệt lỗi automation với lỗi sản phẩm. 10 báo cáo manual gồm 5 New chờ triage và 5 Deferred chưa xác nhận oracle.
+
+
+## Cập nhật run 04/12/2026
+
+Suite CN1–3 đã chạy lại: **57 ca, 43 Pass, 14 Fail; 18/75 Not Run**. Các phát biểu “chưa chạy lại” ở phần đóng gói bên trên mô tả thời điểm trước run này. Report 06/11 giữ làm lịch sử. [Report mới](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04/README.md) · [Ảnh kết quả](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/tree/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04). Chưa kết luận các automation Fail là lỗi Gmail; chưa chạy tích hợp toàn nhóm.
