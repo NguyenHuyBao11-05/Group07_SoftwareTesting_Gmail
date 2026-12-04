@@ -5,10 +5,10 @@ GitHub repository  : https://github.com/NguyenHuyBao11-05/Group07_SoftwareTestin
 Main / dev branch  : main (release), dev (integration)
 
 ONLINE DOCUMENTS
-1. Test Cases (Analysis, Scenarios, Test Cases) : <link Google Sheets 1 - Group07_TestCases>
-2. Task Assignment & Progress                  : <link Google Sheets 2 - Group07_TaskProgress>
+1. Test Cases (Analysis, Scenarios, Test Cases) : https://docs.google.com/spreadsheets/d/1pM-0IZnca__uhKEb8nrjPIXkC_q_9t1VSebCcljOaYY
+2. Task Assignment & Progress                  : https://docs.google.com/spreadsheets/d/1ed1MG6_--MUsovviUByx4OHmY0zFPSaAp9Zsn1yvEAo
 3. Defect List                                 : https://docs.google.com/spreadsheets/d/1wmWB8tYODP51e1WdpFdwN6TeZJd7z30eOemS1JLfMDI
-4. Presentation (Google Slides)                : <link Google Slides - Group07_FinalPresentation>
+4. Presentation (Google Slides)                : https://docs.google.com/presentation/d/1F9jnPhM2nq99Q5G8oRTdVEhkm5vy0l3Em3mZy3iF_t0
 5. Evidence (Google Drive)                     : https://drive.google.com/drive/folders/1BuKbuCOMBJVwb_SPHsa8eaiWwUdTrTAP
 
 MEMBERS
