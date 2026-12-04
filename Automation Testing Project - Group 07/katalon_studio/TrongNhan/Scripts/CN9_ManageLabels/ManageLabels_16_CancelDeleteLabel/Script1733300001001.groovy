@@ -1,0 +1,6 @@
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import internal.GlobalVariable as GlobalVariable
+
+// [ManageLabels-16]: Hủy thao tác xóa nhãn
+CustomKeywords.'com.group07.gmail.GmailKeywords.cancelDeleteLabel'('Nhan_A')

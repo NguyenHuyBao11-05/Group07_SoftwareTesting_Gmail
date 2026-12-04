@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Tải tệp DOCX từ máy tính. Java Selenium via Groovy.</description>
+ <name>CN5_TC03</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>4d20ca0b-fdf5-4325-850c-dbcc73cb1aba</testCaseGuid>
+</TestCaseEntity>

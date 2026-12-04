@@ -1,0 +1,8 @@
+DU LIEU THU CHO ASSIGNMENT 9 - GMAIL CN5
+
+1. Giai nen thu muc GmailTesting vao C:\GmailTesting\
+2. Co san: test_a.txt; test_b.pdf; test_c.docx; test_photo.png; tệp_thử_nghiệm.txt.
+3. De kiem thu 25 MB: mo PowerShell tai C:\GmailTesting, chay script .\TaoFileLon.ps1
+   Script tao file_17MiB.bin va file_11MiB.bin, tong 28 MiB.
+4. Neu bo vao Documents thay vi C:\, sua cac gia tri FILE_* o dau moi case trong file .side (Katalon Recorder).
+5. Tat ca file deu du lieu thu, khong nen gui cho nguoi ngoai nhom.

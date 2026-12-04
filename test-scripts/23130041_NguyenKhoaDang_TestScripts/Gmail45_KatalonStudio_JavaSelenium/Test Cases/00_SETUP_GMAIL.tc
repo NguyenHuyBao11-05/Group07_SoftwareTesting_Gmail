@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Ket noi Gmail qua Chrome 9222; khong gui thu. Java Selenium via Groovy.</description>
+ <name>00_SETUP_GMAIL</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>c92652b7-6073-40ae-9867-b1ba2e1092dd</testCaseGuid>
+</TestCaseEntity>

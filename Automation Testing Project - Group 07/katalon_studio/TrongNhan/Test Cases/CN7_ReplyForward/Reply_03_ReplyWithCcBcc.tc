@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Reply-3]: Gửi thư trả lời có thêm người nhận CC và BCC</description>
+   <name>Reply_03_ReplyWithCcBcc</name>
+   <tag>CN7,Reply</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d41c64af-e8b4-47c2-8d8c-0e8abeb8daea</testCaseGuid>
+</TestCaseEntity>

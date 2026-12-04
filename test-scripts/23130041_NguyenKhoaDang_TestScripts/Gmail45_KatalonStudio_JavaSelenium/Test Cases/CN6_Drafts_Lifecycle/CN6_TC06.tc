@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Gửi thư từ Drafts. Java Selenium via Groovy.</description>
+ <name>CN6_TC06</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>f4fa618e-ab5c-4afb-a046-e558add48edc</testCaseGuid>
+</TestCaseEntity>

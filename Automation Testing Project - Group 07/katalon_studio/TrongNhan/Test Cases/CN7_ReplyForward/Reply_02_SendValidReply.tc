@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Reply-2]: Gửi thư trả lời với nội dung hợp lệ</description>
+   <name>Reply_02_SendValidReply</name>
+   <tag>CN7,Reply</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1b8ec367-e832-462e-b4f0-86551424e0fa</testCaseGuid>
+</TestCaseEntity>

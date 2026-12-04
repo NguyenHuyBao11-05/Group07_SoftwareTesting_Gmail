@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-9]: Tìm kiếm với chuỗi ký tự đặc biệt</description>
+   <name>SearchMail_09_SpecialCharactersSearch</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5e6933b8-8cb0-45a6-841e-3fd48f7087ba</testCaseGuid>
+</TestCaseEntity>

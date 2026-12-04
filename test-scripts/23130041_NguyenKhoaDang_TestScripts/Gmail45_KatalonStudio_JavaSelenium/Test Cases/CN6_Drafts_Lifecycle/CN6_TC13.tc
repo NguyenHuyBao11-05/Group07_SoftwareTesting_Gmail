@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Nháp vẫn giữ tệp TXT. Java Selenium via Groovy.</description>
+ <name>CN6_TC13</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>4bc27284-80ee-407c-9cda-1d7dfdb6123a</testCaseGuid>
+</TestCaseEntity>

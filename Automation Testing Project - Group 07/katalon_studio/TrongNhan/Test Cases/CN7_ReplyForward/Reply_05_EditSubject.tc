@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Reply-5]: Chỉnh sửa Tiêu đề thư khi trả lời (Edit subject)</description>
+   <name>Reply_05_EditSubject</name>
+   <tag>CN7,Reply</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a08943c1-cea5-46fb-aa48-79544de76707</testCaseGuid>
+</TestCaseEntity>

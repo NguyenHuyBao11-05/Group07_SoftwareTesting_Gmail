@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Gỡ đúng một tệp, giữ tệp còn lại. Java Selenium via Groovy.</description>
+ <name>CN5_TC06</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>47ad4ce4-d7a5-4e3b-851a-6b0b04ee0b8c</testCaseGuid>
+</TestCaseEntity>

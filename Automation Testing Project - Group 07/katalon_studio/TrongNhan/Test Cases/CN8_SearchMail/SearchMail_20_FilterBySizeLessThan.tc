@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-20]: Lọc theo [Kích thước] nhỏ hơn 1 MB</description>
+   <name>SearchMail_20_FilterBySizeLessThan</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e8dede1b-75e9-4bf3-afeb-11c6bfc51613</testCaseGuid>
+</TestCaseEntity>

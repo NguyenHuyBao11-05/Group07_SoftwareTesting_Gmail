@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Reply-8]: Gửi thư trả lời với nội dung rất dài (5000 ký tự)</description>
+   <name>Reply_08_ReplyWithLongText</name>
+   <tag>CN7,Reply</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>74300a2b-6836-4cdd-82d0-3d51ba5292a6</testCaseGuid>
+</TestCaseEntity>

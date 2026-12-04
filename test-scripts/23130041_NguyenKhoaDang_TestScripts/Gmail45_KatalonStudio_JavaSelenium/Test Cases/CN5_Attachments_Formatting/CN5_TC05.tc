@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Tải nhiều tệp không mất tệp. Java Selenium via Groovy.</description>
+ <name>CN5_TC05</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>921c63a1-cb68-464a-a9b6-a7bf16ae0672</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,30 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_CN6,Chrome 158.0.0.0,TS_CN6 - Run Sequential; browser reuse,,03-12-2026 22:59:45,03-12-2026 23:16:16,16m - 30.580s,PASSED
+,,,,,,,
+Test Cases/00_SETUP_GMAIL,Chrome 158.0.0.0,Ket noi Gmail qua Chrome 9222; khong gui thu. Java Selenium via Groovy.,,03-12-2026 22:59:45,03-12-2026 23:00:08,22.664s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC01,Chrome 158.0.0.0,Tự động lưu bản nháp. Java Selenium via Groovy.,,03-12-2026 23:00:08,03-12-2026 23:01:21,1m - 13.317s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC02,Chrome 158.0.0.0,Đóng lưu và mở lại nháp. Java Selenium via Groovy.,,03-12-2026 23:01:21,03-12-2026 23:02:48,1m - 26.939s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC03,Chrome 158.0.0.0,Nháp chỉ có tiêu đề. Java Selenium via Groovy.,,03-12-2026 23:02:48,03-12-2026 23:04:00,1m - 12.087s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC04,Chrome 158.0.0.0,Sửa nháp – refresh không mất mới. Java Selenium via Groovy.,,03-12-2026 23:04:00,03-12-2026 23:05:46,1m - 45.779s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC05,Chrome 158.0.0.0,Hai nháp độc lập không ghi đè. Java Selenium via Groovy.,,03-12-2026 23:05:46,03-12-2026 23:08:03,2m - 16.872s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC06,Chrome 158.0.0.0,Gửi thư từ Drafts. Java Selenium via Groovy.,,03-12-2026 23:08:03,03-12-2026 23:09:09,1m - 5.977s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC07,Chrome 158.0.0.0,Draft đã gửi không nằm ở Drafts. Java Selenium via Groovy.,,03-12-2026 23:09:09,03-12-2026 23:10:16,1m - 7.263s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC08,Chrome 158.0.0.0,Xóa nháp không còn trong Drafts. Java Selenium via Groovy.,,03-12-2026 23:10:16,03-12-2026 23:10:34,17.577s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC09,Chrome 158.0.0.0,Hủy nháp và refresh không tái xuất hiện. Java Selenium via Groovy.,,03-12-2026 23:10:34,03-12-2026 23:11:27,53.423s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC10,Chrome 158.0.0.0,Nháp được giữ sau Refresh. Java Selenium via Groovy.,,03-12-2026 23:11:27,03-12-2026 23:12:57,1m - 30.173s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC11,Chrome 158.0.0.0,Đóng khung rỗng không tạo nháp. Java Selenium via Groovy.,,03-12-2026 23:12:57,03-12-2026 23:13:37,39.902s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC12,Chrome 158.0.0.0,Thu nhỏ không mất trạng thái nháp. Java Selenium via Groovy.,,03-12-2026 23:13:37,03-12-2026 23:15:00,1m - 22.393s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC13,Chrome 158.0.0.0,Nháp vẫn giữ tệp TXT. Java Selenium via Groovy.,,03-12-2026 23:15:00,03-12-2026 23:16:16,1m - 15.963s,PASSED
