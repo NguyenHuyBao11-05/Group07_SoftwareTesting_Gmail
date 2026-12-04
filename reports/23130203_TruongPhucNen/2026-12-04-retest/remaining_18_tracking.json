@@ -35,9 +35,10 @@
     "id": "TC_GMAIL_02_FUN_04",
     "title": "Kiểm tra dùng chữ ký riêng cho thư trả lời/chuyển tiếp",
     "precondition": "Có 2 chữ ký; Inbox có 1 email để trả lời.",
-    "status": "Pending",
+    "status": "Blocked",
     "evidence": [],
-    "reason": ""
+    "reason": "Skipped theo yêu cầu chốt hồ sơ: công cụ điều khiển Edge mất ổn định khi đặt focus và tự dừng vì không xác định chắc URL; chưa có kết quả hoàn chỉnh để kết luận Pass/Fail.",
+    "disposition": "Skipped by user; not a completed execution"
   },
   {
     "id": "TC_GMAIL_02_FUN_05",
@@ -54,9 +55,10 @@
     "id": "TC_GMAIL_02_FUN_06",
     "title": "Kiểm tra định dạng chữ ký (đậm, màu chữ, hyperlink)",
     "precondition": "Đã có chữ ký 'ASM7_Test'.",
-    "status": "Pending",
+    "status": "Blocked",
     "evidence": [],
-    "reason": ""
+    "reason": "Skipped theo yêu cầu chốt hồ sơ: công cụ điều khiển Edge mất ổn định khi đặt focus và tự dừng vì không xác định chắc URL; chưa có kết quả hoàn chỉnh để kết luận Pass/Fail.",
+    "disposition": "Skipped by user; not a completed execution"
   },
   {
     "id": "TC_GMAIL_02_FUN_07",
@@ -82,9 +84,10 @@
     "id": "TC_GMAIL_02_EXC_01",
     "title": "Kiểm tra ngoại lệ: mất kết nối mạng khi bấm Save Changes",
     "precondition": "Đã sửa nội dung chữ ký nhưng chưa lưu.",
-    "status": "Pending",
+    "status": "Blocked",
     "evidence": [],
-    "reason": ""
+    "reason": "Skipped theo yêu cầu chốt hồ sơ: công cụ điều khiển Edge mất ổn định khi đặt focus và tự dừng vì không xác định chắc URL; chưa có kết quả hoàn chỉnh để kết luận Pass/Fail.",
+    "disposition": "Skipped by user; not a completed execution"
   },
   {
     "id": "TC_GMAIL_03_VIS_02",
@@ -134,25 +137,28 @@
     "id": "TC_GMAIL_03_FUN_02",
     "title": "Kiểm tra tự động trả lời người gửi lần đầu",
     "precondition": "Responder đang on; có tài khoản B chưa gửi thư cho A trong 4 ngày qua.",
-    "status": "Pending",
+    "status": "Blocked",
     "evidence": [],
-    "reason": ""
+    "reason": "Skipped theo yêu cầu chốt hồ sơ: công cụ điều khiển Edge mất ổn định khi đặt focus và tự dừng vì không xác định chắc URL; chưa có kết quả hoàn chỉnh để kết luận Pass/Fail.",
+    "disposition": "Skipped by user; not a completed execution"
   },
   {
     "id": "TC_GMAIL_03_FUN_03",
     "title": "Kiểm tra không trả lời lặp lại cho cùng người gửi",
     "precondition": "Tài khoản B đã nhận auto-reply từ A.",
-    "status": "Pending",
+    "status": "Blocked",
     "evidence": [],
-    "reason": ""
+    "reason": "Skipped theo yêu cầu chốt hồ sơ: công cụ điều khiển Edge mất ổn định khi đặt focus và tự dừng vì không xác định chắc URL; chưa có kết quả hoàn chỉnh để kết luận Pass/Fail.",
+    "disposition": "Skipped by user; not a completed execution"
   },
   {
     "id": "TC_GMAIL_03_FUN_04",
     "title": "Kiểm tra chỉ trả lời người có trong Danh bạ (Contacts)",
     "precondition": "C có trong Contacts của A, D không có; responder đang on.",
-    "status": "Pending",
+    "status": "Blocked",
     "evidence": [],
-    "reason": ""
+    "reason": "Skipped theo yêu cầu chốt hồ sơ: công cụ điều khiển Edge mất ổn định khi đặt focus và tự dừng vì không xác định chắc URL; chưa có kết quả hoàn chỉnh để kết luận Pass/Fail.",
+    "disposition": "Skipped by user; not a completed execution"
   },
   {
     "id": "TC_GMAIL_03_NAV_04",
@@ -169,8 +175,9 @@
     "id": "TC_GMAIL_03_EXC_01",
     "title": "Kiểm tra ngoại lệ: mất kết nối mạng khi lưu Vacation responder",
     "precondition": "Đã nhập Subject và Message nhưng chưa lưu.",
-    "status": "Pending",
+    "status": "Blocked",
     "evidence": [],
-    "reason": ""
+    "reason": "Skipped theo yêu cầu chốt hồ sơ: công cụ điều khiển Edge mất ổn định khi đặt focus và tự dừng vì không xác định chắc URL; chưa có kết quả hoàn chỉnh để kết luận Pass/Fail.",
+    "disposition": "Skipped by user; not a completed execution"
   }
 ]

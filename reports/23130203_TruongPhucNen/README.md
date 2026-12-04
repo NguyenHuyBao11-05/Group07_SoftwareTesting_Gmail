@@ -45,3 +45,8 @@ Suite CN1–3 đã chạy lại: **57 ca, 43 Pass, 14 Fail; 18/75 Not Run**. Cá
 ## Retest incremental 04/12/2026
 
 [Report retest và ảnh mới](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04-retest/README.md). Pass: 61, Blocked: 2, Fail: 5, Not Run: 7. Manual và automation được phân biệt; 10 báo cáo Lab 9 được đánh giá lại thành 1 New/9 Deferred; thêm 1 phát hiện về giới hạn chữ ký. Công việc còn thiếu ghi trong report.
+
+
+## Chốt hồ sơ
+
+**75 TC: 61 Pass, 5 Fail, 9 Blocked/Skipped, 0 Not Run.** Bảy ca chưa hoàn tất được bỏ qua theo yêu cầu, không nhận là đã thực thi. [Kết quả chốt](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04-retest/FINAL_SUMMARY.md). Các số 2 Blocked/7 Not Run phía trên là snapshot trước khi chốt.

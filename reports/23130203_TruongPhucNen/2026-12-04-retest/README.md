@@ -2,7 +2,7 @@
 
 Trương Phúc Nên (23130203). Incremental retest, không phải một lần chạy lại toàn bộ suite.
 
-**Snapshot mới nhất của 75 TC:** Pass: 61, Blocked: 2, Fail: 5, Not Run: 7.
+**Snapshot chốt của 75 TC:** Pass: 61, Fail: 5, Blocked/Skipped: 9, Not Run: 0.
 
 Report Recorder gốc 06:59–07:38 PST vẫn là **43 Pass / 14 Fail trên 57 ca**. Snapshot này giữ các kết quả chưa được retest và thay riêng các ca có quan sát mới. `Fail` theo test case không mặc nhiên là lỗi sản phẩm.
 
@@ -345,3 +345,8 @@ Yêu cầu nguồn: [Google Gmail Help — giới hạn 10.000 ký tự](https:/
 - https://support.google.com/mail/answer/8395?hl=en
 - https://support.google.com/mail/answer/25922?hl=en
 - https://support.google.com/mail/answer/18522?hl=en
+
+
+## Chốt hồ sơ
+
+**75 TC: 61 Pass, 5 Fail, 9 Blocked/Skipped, 0 Not Run.** Bảy ca chưa hoàn tất được bỏ qua theo yêu cầu, không nhận là đã thực thi. [Kết quả chốt](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04-retest/FINAL_SUMMARY.md). Các số 2 Blocked/7 Not Run phía trên là snapshot trước khi chốt.
