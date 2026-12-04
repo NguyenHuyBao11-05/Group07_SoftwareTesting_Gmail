@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-25]: Chuyển email vào Nhãn bằng nút [Di chuyển tới] (Move to)</description>
+   <name>ManageLabels_25_MoveEmailToLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>470cfaca-0675-4386-a913-a0db30aa1cf0</testCaseGuid>
+</TestCaseEntity>

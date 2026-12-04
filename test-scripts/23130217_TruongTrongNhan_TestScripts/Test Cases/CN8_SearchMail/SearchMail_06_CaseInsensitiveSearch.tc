@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-6]: Tìm kiếm không phân biệt chữ HOA - thường</description>
+   <name>SearchMail_06_CaseInsensitiveSearch</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>829286bf-4676-4963-a389-a1388cec289a</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-16]: Hủy thao tác xóa nhãn</description>
+   <name>ManageLabels_16_CancelDeleteLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>575cb42a-74b1-437d-af47-4afafe444344</testCaseGuid>
+</TestCaseEntity>

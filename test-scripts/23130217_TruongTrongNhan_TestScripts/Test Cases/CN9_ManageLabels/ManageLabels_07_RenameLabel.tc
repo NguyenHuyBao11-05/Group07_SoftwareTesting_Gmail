@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-7]: Đổi tên một nhãn đang tồn tại -&gt; DuAn_CapNhat</description>
+   <name>ManageLabels_07_RenameLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f8870972-7009-4751-91ce-c97a07323956</testCaseGuid>
+</TestCaseEntity>

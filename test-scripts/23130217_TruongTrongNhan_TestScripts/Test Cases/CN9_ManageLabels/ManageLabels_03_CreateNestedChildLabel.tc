@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-3]: Tạo nhãn con lồng bên dưới nhãn cha (GiaiDoan_1)</description>
+   <name>ManageLabels_03_CreateNestedChildLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>87e71735-eb71-4e58-b998-c6fc1253d842</testCaseGuid>
+</TestCaseEntity>

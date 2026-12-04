@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-30]: Lọc kết hợp [Có các từ] + [Không có]</description>
+   <name>SearchMail_30_ComboHasWordsAndDoesntHave</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4893926e-04c6-462c-b4f7-6a27b76bb5a7</testCaseGuid>
+</TestCaseEntity>

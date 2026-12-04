@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-7]: Tìm kiếm từ khóa có khoảng trắng ở đầu và cuối</description>
+   <name>SearchMail_07_LeadingTrailingSpaces</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>83595dde-197e-4730-89e4-043496496d26</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Reply-4]: Gửi thư trả lời có đính kèm tệp từ máy tính (tailieu.pdf)</description>
+   <name>Reply_04_ReplyWithAttachment</name>
+   <tag>CN7,Reply</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3af867f8-efb6-4160-8fc7-759582925f73</testCaseGuid>
+</TestCaseEntity>
