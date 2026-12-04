@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Chặn Cc không hợp lệ. Java Selenium via Groovy.</description>
+ <name>CN4_TC11</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>0a393365-67e2-4333-b354-b4400f547aa7</testCaseGuid>
+</TestCaseEntity>

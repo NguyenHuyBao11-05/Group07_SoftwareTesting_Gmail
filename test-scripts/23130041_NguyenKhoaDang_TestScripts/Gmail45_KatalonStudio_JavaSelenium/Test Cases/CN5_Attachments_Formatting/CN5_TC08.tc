@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Gửi thư đính kèm TXT. Java Selenium via Groovy.</description>
+ <name>CN5_TC08</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>b9e0524c-6d30-400e-b19b-4569a3ff1dc8</testCaseGuid>
+</TestCaseEntity>

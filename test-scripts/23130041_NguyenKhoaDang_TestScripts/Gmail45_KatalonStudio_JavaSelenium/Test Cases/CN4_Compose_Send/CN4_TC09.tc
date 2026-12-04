@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Để trống người nhận không gửi. Java Selenium via Groovy.</description>
+ <name>CN4_TC09</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>11b9b42e-eeb2-476b-ac89-1f3c3a5203e1</testCaseGuid>
+</TestCaseEntity>

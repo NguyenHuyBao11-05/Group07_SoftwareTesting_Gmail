@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Draft đã gửi không nằm ở Drafts. Java Selenium via Groovy.</description>
+ <name>CN6_TC07</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>ec3cf139-1268-4eda-9499-0dd03bda9f8f</testCaseGuid>
+</TestCaseEntity>

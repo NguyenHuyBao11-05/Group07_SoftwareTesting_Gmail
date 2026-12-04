@@ -1,0 +1,55 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_CN4,Chrome 158.0.0.0,TS_CN4 - Run Sequential; browser reuse,,03-12-2026 20:33:17,03-12-2026 20:47:20,14m - 2.643s,PASSED
+,,,,,,,
+Test Cases/00_SETUP_GMAIL,Chrome 158.0.0.0,Ket noi Gmail qua Chrome 9222; khong gui thu. Java Selenium via Groovy.,,03-12-2026 20:33:18,03-12-2026 20:33:40,22.953s,PASSED
+driver = GmailUi.ready(),Chrome 158.0.0.0,,,03-12-2026 20:33:18,03-12-2026 20:33:29,11.618s,WARNING
+"println(""PASS - 00_SETUP_GMAIL: "" + driver.getCurrentUrl())",Chrome 158.0.0.0,,,03-12-2026 20:33:29,03-12-2026 20:33:29,0.010s,PASSED
+GmailUi.screenshot(),Chrome 158.0.0.0,,,03-12-2026 20:33:29,03-12-2026 20:33:40,10.975s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC01,Chrome 158.0.0.0,Mở khung soạn đầy đủ. Java Selenium via Groovy.,,03-12-2026 20:33:40,03-12-2026 20:34:32,51.325s,PASSED
+"GmailCases().execute(""CN4_TC01"")",Chrome 158.0.0.0,,,03-12-2026 20:33:40,03-12-2026 20:34:32,51.292s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC02,Chrome 158.0.0.0,Thu nhỏ/phục hồi giữ dữ liệu. Java Selenium via Groovy.,,03-12-2026 20:34:32,03-12-2026 20:35:32,1m - 0.562s,PASSED
+"GmailCases().execute(""CN4_TC02"")",Chrome 158.0.0.0,,,03-12-2026 20:34:32,03-12-2026 20:35:32,1m - 0.531s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC03,Chrome 158.0.0.0,Phóng to/thu về giữ Subject. Java Selenium via Groovy.,,03-12-2026 20:35:32,03-12-2026 20:36:32,1m - 0.114s,PASSED
+"GmailCases().execute(""CN4_TC03"")",Chrome 158.0.0.0,,,03-12-2026 20:35:32,03-12-2026 20:36:32,1m - 0.089s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC04,Chrome 158.0.0.0,Gửi thư cơ bản tới tài khoản thử. Java Selenium via Groovy.,,03-12-2026 20:36:32,03-12-2026 20:37:06,33.876s,PASSED
+"GmailCases().execute(""CN4_TC04"")",Chrome 158.0.0.0,,,03-12-2026 20:36:33,03-12-2026 20:37:06,33.842s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC05,Chrome 158.0.0.0,Gửi thư với Cc. Java Selenium via Groovy.,,03-12-2026 20:37:06,03-12-2026 20:37:45,38.493s,PASSED
+"GmailCases().execute(""CN4_TC05"")",Chrome 158.0.0.0,,,03-12-2026 20:37:06,03-12-2026 20:37:45,38.463s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC06,Chrome 158.0.0.0,"Gửi Bcc, đối chiếu quyền riêng tư. Java Selenium via Groovy.",,03-12-2026 20:37:45,03-12-2026 20:38:23,38.034s,PASSED
+"GmailCases().execute(""CN4_TC06"")",Chrome 158.0.0.0,,,03-12-2026 20:37:45,03-12-2026 20:38:23,38.008s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC07,Chrome 158.0.0.0,"Gửi đủ To, Cc và Bcc. Java Selenium via Groovy.",,03-12-2026 20:38:23,03-12-2026 20:39:06,42.832s,PASSED
+"GmailCases().execute(""CN4_TC07"")",Chrome 158.0.0.0,,,03-12-2026 20:38:23,03-12-2026 20:39:06,42.805s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC08,Chrome 158.0.0.0,Nhiều người nhận To. Java Selenium via Groovy.,,03-12-2026 20:39:06,03-12-2026 20:39:51,45.597s,PASSED
+"GmailCases().execute(""CN4_TC08"")",Chrome 158.0.0.0,,,03-12-2026 20:39:06,03-12-2026 20:39:51,45.569s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC09,Chrome 158.0.0.0,Để trống người nhận không gửi. Java Selenium via Groovy.,,03-12-2026 20:39:51,03-12-2026 20:40:47,55.476s,PASSED
+"GmailCases().execute(""CN4_TC09"")",Chrome 158.0.0.0,,,03-12-2026 20:39:51,03-12-2026 20:40:47,55.441s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC10,Chrome 158.0.0.0,Chặn To không hợp lệ. Java Selenium via Groovy.,,03-12-2026 20:40:47,03-12-2026 20:41:57,1m - 9.983s,PASSED
+"GmailCases().execute(""CN4_TC10"")",Chrome 158.0.0.0,,,03-12-2026 20:40:47,03-12-2026 20:41:57,1m - 9.955s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC11,Chrome 158.0.0.0,Chặn Cc không hợp lệ. Java Selenium via Groovy.,,03-12-2026 20:41:57,03-12-2026 20:43:12,1m - 14.927s,PASSED
+"GmailCases().execute(""CN4_TC11"")",Chrome 158.0.0.0,,,03-12-2026 20:41:57,03-12-2026 20:43:12,1m - 14.899s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC12,Chrome 158.0.0.0,Chặn Bcc không hợp lệ. Java Selenium via Groovy.,,03-12-2026 20:43:12,03-12-2026 20:44:26,1m - 14.719s,PASSED
+"GmailCases().execute(""CN4_TC12"")",Chrome 158.0.0.0,,,03-12-2026 20:43:12,03-12-2026 20:44:26,1m - 14.695s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC13,Chrome 158.0.0.0,Cảnh báo thiếu tiêu đề – Cancel. Java Selenium via Groovy.,,03-12-2026 20:44:26,03-12-2026 20:44:54,27.559s,PASSED
+"GmailCases().execute(""CN4_TC13"")",Chrome 158.0.0.0,,,03-12-2026 20:44:26,03-12-2026 20:44:54,27.527s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC14,Chrome 158.0.0.0,Cảnh báo email trống – Cancel. Java Selenium via Groovy.,,03-12-2026 20:44:54,03-12-2026 20:45:24,30.154s,PASSED
+"GmailCases().execute(""CN4_TC14"")",Chrome 158.0.0.0,,,03-12-2026 20:44:54,03-12-2026 20:45:24,30.126s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC15,Chrome 158.0.0.0,Trộn email đúng và sai – không gửi. Java Selenium via Groovy.,,03-12-2026 20:45:24,03-12-2026 20:46:46,1m - 22.209s,PASSED
+"GmailCases().execute(""CN4_TC15"")",Chrome 158.0.0.0,,,03-12-2026 20:45:24,03-12-2026 20:46:46,1m - 22.188s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC16,Chrome 158.0.0.0,Double-click Send – kiểm tra thư trùng. Java Selenium via Groovy.,,03-12-2026 20:46:46,03-12-2026 20:47:20,33.566s,PASSED
+"GmailCases().execute(""CN4_TC16"")",Chrome 158.0.0.0,,,03-12-2026 20:46:46,03-12-2026 20:47:20,33.543s,PASSED

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Phóng to/thu về giữ Subject. Java Selenium via Groovy.</description>
+ <name>CN4_TC03</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>78bb99ac-a6a6-48b8-bf5a-47ff3ce05b31</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Gạch chân văn bản. Java Selenium via Groovy.</description>
+ <name>CN5_TC13</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>37786482-3387-4697-8fc7-cf030c3e816f</testCaseGuid>
+</TestCaseEntity>
