@@ -411,3 +411,11 @@ Recorder ghi `Test case passed`.
 ## Tồn đọng
 
 18 ca chưa chạy; cần xử lý fixture/locator và kiểm tra oracle của 14 Fail rồi retest có run ID khác. Chưa chạy tích hợp CN1–12. Kết quả Lab 9 5 New/5 Deferred giữ nguyên, chưa xác nhận thêm lỗi sản phẩm. Run kết thúc bằng ca tắt Vacation responder; việc phục hồi toàn bộ baseline cần kiểm tra độc lập sau run.
+
+## Hậu kiểm và cleanup
+
+Đã đọc lại General: 50 thư/trang, Undo Send 30 giây; chữ ký LAB9-CONCURRENT-A2 vẫn có body LAB9 body A2; mặc định thư mới và trả lời đều No signature. Đã phục hồi Subject Vacation thành ASM7 date test, đặt Vacation responder off, Save Changes rồi mở lại General để kiểm tra. Ảnh dưới đây xác nhận radio off, Subject cũ và nút Save Changes đã vô hiệu hóa sau reload.
+
+Trong lúc sửa Subject để phục hồi baseline, giao diện hiển thị responder on. Quan sát này xảy ra sau khi sửa trường nên chưa đủ căn cứ kết luận ca automation cuối đã lưu sai, vì sửa Subject có thể ảnh hưởng trạng thái biểu mẫu. Giữ nguyên 43 Pass/14 Fail theo report gốc; cần kiểm tra riêng persistence của responder nếu retest.
+
+[Ảnh cleanup sau reload](../../../screenshots/23130203_TruongPhucNen/2026-12-04/Cleanup_Vacation_off_after_reload.png). Đây là ảnh thứ 6 trong thư mục, bổ sung sau 5 ảnh kết quả run; chưa khẳng định đã phục hồi mọi tùy chọn ngoài những mục đã kiểm tra ở trên.
