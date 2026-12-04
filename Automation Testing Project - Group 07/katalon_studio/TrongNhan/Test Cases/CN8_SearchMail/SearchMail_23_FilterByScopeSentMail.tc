@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-23]: Lọc theo phạm vi thư mục [Thư đã gửi]</description>
+   <name>SearchMail_23_FilterByScopeSentMail</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2e8f3aaa-e81b-40b4-a460-e9307d73d197</testCaseGuid>
+</TestCaseEntity>

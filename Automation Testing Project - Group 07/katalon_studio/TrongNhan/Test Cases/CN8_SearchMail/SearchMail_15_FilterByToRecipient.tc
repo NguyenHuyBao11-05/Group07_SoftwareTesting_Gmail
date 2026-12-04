@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-15]: Lọc theo trường [Đến] với email người nhận</description>
+   <name>SearchMail_15_FilterByToRecipient</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ef9ea74a-032a-43e6-9bdd-9139a96379a7</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-24]: Gán nhãn bằng thao tác Kéo - Thả (Drag and Drop)</description>
+   <name>ManageLabels_24_DragAndDropEmailToLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>516c3811-5b54-4673-a49a-ca66da7de60c</testCaseGuid>
+</TestCaseEntity>

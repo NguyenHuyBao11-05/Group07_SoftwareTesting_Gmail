@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-26]: Lọc kết hợp với điều kiện mâu thuẫn nhau</description>
+   <name>SearchMail_26_ContradictoryConditions</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>af92bda2-cfd9-47bc-b846-6ac1680facd1</testCaseGuid>
+</TestCaseEntity>

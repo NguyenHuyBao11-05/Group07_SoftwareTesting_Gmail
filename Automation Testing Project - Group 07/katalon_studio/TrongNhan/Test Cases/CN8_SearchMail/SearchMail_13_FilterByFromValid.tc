@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-13]: Lọc theo trường [Từ] với email hợp lệ</description>
+   <name>SearchMail_13_FilterByFromValid</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>12474396-dba7-4fcc-8356-3c10f936e889</testCaseGuid>
+</TestCaseEntity>

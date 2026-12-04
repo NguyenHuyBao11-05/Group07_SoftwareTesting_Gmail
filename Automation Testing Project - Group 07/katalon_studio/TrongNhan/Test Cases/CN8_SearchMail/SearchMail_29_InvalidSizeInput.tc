@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-29]: Lọc theo [Kích thước] khi nhập chữ không hợp lệ</description>
+   <name>SearchMail_29_InvalidSizeInput</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8b543a8c-a202-4158-b80b-e48385dd2e01</testCaseGuid>
+</TestCaseEntity>

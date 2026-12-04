@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-22]: Lọc theo tùy chọn [Có tệp đính kèm]</description>
+   <name>SearchMail_22_FilterHasAttachment</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6cd51130-6043-45bc-a147-af3e69fe216d</testCaseGuid>
+</TestCaseEntity>

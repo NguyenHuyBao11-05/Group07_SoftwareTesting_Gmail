@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Forward-1]: Kiểm tra hiển thị khung Chuyển tiếp (Forward)</description>
+   <name>Forward_01_DisplayForwardBox</name>
+   <tag>CN7,Forward</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0dee1d73-9dfc-4552-91bf-8f9bc45631aa</testCaseGuid>
+</TestCaseEntity>
