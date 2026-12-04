@@ -1,0 +1,93 @@
+{
+  "source": "Original_ASM7.html",
+  "parameterized": false,
+  "commands_with_literal_inputs": {
+    "TC_GMAIL_02_FUN_01": [
+      [
+        "type",
+        "xpath=(//*[contains(text(),'Name new signature')]/following::input)[1]",
+        "ASM7_Test"
+      ]
+    ],
+    "TC_GMAIL_02_FUN_03": [
+      [
+        "select",
+        "xpath=(//select[option[contains(translate(normalize-space(.),'NOSIGATURE','nosigature'),'no signature')]])[1]",
+        "label=ASM7_Test"
+      ]
+    ],
+    "TC_GMAIL_02_FUN_08": [
+      [
+        "select",
+        "xpath=//select[option[contains(.,'100')] and option[contains(.,'25')] and option[contains(.,'15')]]",
+        "index=3"
+      ],
+      [
+        "select",
+        "xpath=//select[option[contains(.,'100')] and option[contains(.,'25')] and option[contains(.,'15')]]",
+        "index=4"
+      ]
+    ],
+    "TC_GMAIL_02_FUN_09": [
+      [
+        "select",
+        "xpath=//select[option[contains(.,'30')] and option[contains(.,'20')] and not(option[contains(.,'100')])]",
+        "index=3"
+      ]
+    ],
+    "TC_GMAIL_03_FUN_01": [
+      [
+        "type",
+        "xpath=(//*[normalize-space(text())='Subject:']/following::input)[1]",
+        "ASM7 Out of office"
+      ]
+    ],
+    "TC_GMAIL_03_VAL_02": [
+      [
+        "type",
+        "xpath=(//*[normalize-space(text())='Subject:']/following::input)[1]",
+        "ASM7 Out of office"
+      ]
+    ],
+    "TC_GMAIL_03_VAL_05": [
+      [
+        "type",
+        "xpath=(//*[normalize-space(text())='Subject:']/following::input)[1]",
+        "Tôi đang nghỉ phép ✈"
+      ]
+    ],
+    "TC_GMAIL_03_FUN_08": [
+      [
+        "type",
+        "xpath=(//*[normalize-space(text())='Subject:']/following::input)[1]",
+        "ASM7 Out of office updated"
+      ]
+    ],
+    "TC_GMAIL_03_FUN_10": [
+      [
+        "type",
+        "xpath=//input[@name='subjectbox']",
+        "ASM7 Template Subject"
+      ],
+      [
+        "type",
+        "xpath=(//div[@role='alertdialog' or @role='dialog']//input[not(@type) or @type='text'])[last()]",
+        "ASM7_Template"
+      ]
+    ],
+    "TC_GMAIL_03_FUN_07": [
+      [
+        "type",
+        "xpath=(//*[normalize-space(text())='Subject:']/following::input)[1]",
+        "ASM7 Out of office"
+      ]
+    ],
+    "TC_GMAIL_03_FUN_06": [
+      [
+        "type",
+        "xpath=(//*[normalize-space(text())='Subject:']/following::input)[1]",
+        "ASM7 Out of office"
+      ]
+    ]
+  }
+}

@@ -83,7 +83,7 @@ Group07_SoftwareTesting_Gmail/
 | Bảo | CN12 chạy đúng thứ tự (SETUP tạo 11 thư `KR12-*`); 4 TC cuối **xóa vĩnh viễn** Spam/Trash – chỉ chạy trên tài khoản test |
 | Đăng | *(Đăng bổ sung)* |
 | Nhân | *(Nhân bổ sung)* |
-| Nên | *(Nên bổ sung)* |
+| Nên | Katalon Recorder HTML; CN1 → CN2 → CN3, chạy All hoặc ba suite riêng. Đọc [hướng dẫn CN1–3](test-scripts/23130203_TruongPhucNen_TestScripts/README.md) trước khi chạy. |
 
 ## 8. Chạy toàn bộ Test Suite
 
@@ -109,3 +109,19 @@ Group07_SoftwareTesting_Gmail/
 2. Chỉ commit vào thư mục của mình trong `test-scripts/`, `test-data/`, `reports/`, `screenshots/`.
 3. Tạo Pull Request về `dev`, nhóm trưởng review rồi merge; `dev` ổn định thì merge vào `main`.
 4. Không commit mật khẩu, cookie hay dữ liệu tài khoản (xem `.gitignore`).
+
+## ASM10 — Trương Phúc Nên (23130203)
+
+CN1 Inbox/Density/Reading pane; CN2 Signature/General; CN3 Vacation/Templates.
+
+- [Script Katalon Recorder HTML](test-scripts/23130203_TruongPhucNen_TestScripts/README.md)
+- [Test data, 75 test case và 17 kịch bản](test-data/23130203_TruongPhucNen/README.md)
+- [Report và ảnh minh chứng](reports/23130203_TruongPhucNen/README.md)
+- [Automation Test Plan](docs/23130203_TruongPhucNen_AutomationTestPlan.md)
+
+Run 06/11/2026: 57 ca chạy, 50 Pass, 7 Fail; 18 ca Not Run. Suite đóng gói chưa được chạy lại. 10 báo cáo Lab 9 gồm 5 New chờ triage và 5 Deferred, không phải 10 lỗi Gmail đã xác nhận. Các thư mục tài sản cũ được giữ nguyên.
+
+
+## Cập nhật run 04/12/2026
+
+Suite CN1–3 đã chạy lại: **57 ca, 43 Pass, 14 Fail; 18/75 Not Run**. Các phát biểu “chưa chạy lại” ở phần đóng gói bên trên mô tả thời điểm trước run này. Report 06/11 giữ làm lịch sử. [Report mới](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04/README.md) · [Ảnh kết quả](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/tree/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04). Chưa kết luận các automation Fail là lỗi Gmail; chưa chạy tích hợp toàn nhóm.
