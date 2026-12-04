@@ -2,14 +2,15 @@
 
 | File (Test Suite) | Chức năng | Số TC | Kết quả |
 |---|---|:-:|:-:|
-| `23130022_NguyenHuyBao_ChucNang10_KatalonRecorder.html` | CN10 – Star, Important, Snooze & Bulk Actions | 25 | 23 Pass / 2 Fail |
-| `23130022_NguyenHuyBao_ChucNang11_KatalonRecorder.html` | CN11 – Filters & Rules | 25 | 22 Pass / 3 Fail |
-| `23130022_NguyenHuyBao_ChucNang12_KatalonRecorder.html` | CN12 – Spam, Trash & Recovery (+1 TC SETUP tạo dữ liệu) | 26 | 24 Pass / 2 Fail |
+| `CN10_StarSnoozeBulk/23130022_NguyenHuyBao_ChucNang10_KatalonRecorder.html` | CN10 – Star, Important, Snooze & Bulk Actions | 25 | 23 Pass / 2 Fail |
+| `CN11_Filters/23130022_NguyenHuyBao_ChucNang11_KatalonRecorder.html` | CN11 – Filters & Rules | 25 | 22 Pass / 3 Fail |
+| `CN12_SpamTrash/23130022_NguyenHuyBao_ChucNang12_KatalonRecorder.html` | CN12 – Spam, Trash & Recovery (+1 TC SETUP tạo dữ liệu) | 26 | 24 Pass / 2 Fail |
 
+Dữ liệu test: `test-data/23130022_NguyenHuyBao/test-data.md`.
 Định dạng: Katalon Recorder Test Suite (Selenese HTML). Mỗi suite chạy độc lập được.
 Test Case chi tiết: `individual_docs/Group07_23130022_NguyenHuyBao.xlsx`.
-Log/Report: `Test Report - Group 07/Test Report - NguyenHuyBao - CNxx - (ngày).html`.
-Ảnh minh chứng: `Envidence - Group 07/HuyBao/`.
+Log/Report: `reports/23130022_NguyenHuyBao/Test Report - NguyenHuyBao - CNxx - (ngày).html`.
+Ảnh minh chứng: `screenshots/23130022_NguyenHuyBao/`.
 
 ## Chuẩn bị trước khi chạy
 1. Chrome + extension **Katalon Recorder**; đăng nhập sẵn Gmail (giao diện tiếng Việt hoặc tiếng Anh).

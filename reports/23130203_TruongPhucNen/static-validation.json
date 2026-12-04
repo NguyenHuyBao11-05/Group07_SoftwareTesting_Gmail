@@ -1,6 +1,6 @@
 {
   "validated_on": "2026-12-04",
-  "source_ref": "origin/dev @ 41a6d38c7b07a731d11937c6fbf70ca43b951547",
+  "source_ref": "origin/dev @ f3f9829b3be72dcbdca8156c2ace28fdc13fdc86",
   "suite_checks": {
     "All_CN123.html": {
       "cases": 57,
@@ -40,5 +40,6 @@
   "broken_local_markdown_links": [],
   "live_rerun_performed": false,
   "original_report_bytes_preserved": true,
-  "historic_screenshot_bytes_preserved": true
+  "historic_screenshot_bytes_preserved": true,
+  "source_equivalence_rechecked_after_dev_merge": true
 }
