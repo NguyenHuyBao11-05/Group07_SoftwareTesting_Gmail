@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ReplyAll-2]: Gửi phản hồi bằng chức năng Trả lời tất cả</description>
+   <name>ReplyAll_02_SendReplyAll</name>
+   <tag>CN7,ReplyAll</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>522c7c9a-039a-4dd5-a05c-54fdb0e4fab5</testCaseGuid>
+</TestCaseEntity>

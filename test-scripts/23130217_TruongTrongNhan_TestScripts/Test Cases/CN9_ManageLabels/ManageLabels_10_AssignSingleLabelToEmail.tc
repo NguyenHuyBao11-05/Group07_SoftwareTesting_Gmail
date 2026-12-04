@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-10]: Gán 1 nhãn cho email đơn lẻ</description>
+   <name>ManageLabels_10_AssignSingleLabelToEmail</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>087e9928-1586-4c01-91e9-aa6f4b3467e0</testCaseGuid>
+</TestCaseEntity>

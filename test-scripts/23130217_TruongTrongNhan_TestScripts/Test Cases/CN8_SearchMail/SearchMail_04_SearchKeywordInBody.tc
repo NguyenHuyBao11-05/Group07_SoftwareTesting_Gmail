@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-4]: Tìm kiếm với từ khóa hợp lệ trong Nội dung</description>
+   <name>SearchMail_04_SearchKeywordInBody</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>25c42433-f82c-43f9-9df0-3b4ab553de26</testCaseGuid>
+</TestCaseEntity>

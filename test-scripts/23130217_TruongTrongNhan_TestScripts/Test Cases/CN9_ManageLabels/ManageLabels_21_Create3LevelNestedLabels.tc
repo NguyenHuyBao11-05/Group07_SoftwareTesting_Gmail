@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-21]: Tạo cấu trúc nhãn con lồng 3 cấp (Cha / Con / Cháu)</description>
+   <name>ManageLabels_21_Create3LevelNestedLabels</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b9b08b50-ac05-4544-bb60-5bc7989c9909</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Reply-1]: Kiểm tra hiển thị khung Trả lời (Reply)</description>
+   <name>Reply_01_DisplayReplyBox</name>
+   <tag>CN7,Reply</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>19b84987-b67a-4964-83ca-fe7c30824312</testCaseGuid>
+</TestCaseEntity>

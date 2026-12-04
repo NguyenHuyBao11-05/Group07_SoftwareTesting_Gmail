@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-17]: Tạo nhãn mới trực tiếp từ thanh công cụ khi đang xem email</description>
+   <name>ManageLabels_17_CreateLabelFromToolbar</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>312579a9-48b3-4087-becd-89787bbb2a2f</testCaseGuid>
+</TestCaseEntity>

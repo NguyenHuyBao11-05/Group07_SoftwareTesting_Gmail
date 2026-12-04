@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-1]: Kiểm tra hiển thị thanh tìm kiếm và nút tùy chọn</description>
+   <name>SearchMail_01_DisplaySearchBarAndOptions</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e898f8f4-8549-4faa-beee-882ec85cdf6f</testCaseGuid>
+</TestCaseEntity>

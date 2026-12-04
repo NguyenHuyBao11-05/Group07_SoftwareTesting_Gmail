@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-9]: Ẩn nhãn khỏi danh sách menu bên trái</description>
+   <name>ManageLabels_09_HideLabelInList</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>73267a43-6f00-4958-9f16-2655f2e2083c</testCaseGuid>
+</TestCaseEntity>
