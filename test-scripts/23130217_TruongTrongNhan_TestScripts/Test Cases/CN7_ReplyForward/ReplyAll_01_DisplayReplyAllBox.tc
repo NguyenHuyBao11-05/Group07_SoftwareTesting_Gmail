@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ReplyAll-1]: Kiểm tra hiển thị khung Trả lời tất cả (Reply All)</description>
+   <name>ReplyAll_01_DisplayReplyAllBox</name>
+   <tag>CN7,ReplyAll</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8848c5c6-e409-44fd-8bc9-2b59916971e8</testCaseGuid>
+</TestCaseEntity>

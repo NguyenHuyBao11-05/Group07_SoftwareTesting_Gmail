@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-14]: Lọc danh sách thư theo Nhãn ở menu trái</description>
+   <name>ManageLabels_14_FilterByClickingLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eaf74396-5293-4b6a-8eab-96d24c12dff7</testCaseGuid>
+</TestCaseEntity>

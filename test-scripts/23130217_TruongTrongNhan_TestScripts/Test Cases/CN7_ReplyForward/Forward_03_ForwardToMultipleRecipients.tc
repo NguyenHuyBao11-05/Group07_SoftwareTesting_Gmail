@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Forward-3]: Chuyển tiếp thư đến nhiều người nhận cùng lúc</description>
+   <name>Forward_03_ForwardToMultipleRecipients</name>
+   <tag>CN7,Forward</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>50d09235-3b67-45e7-8ecb-3f3e433da7d8</testCaseGuid>
+</TestCaseEntity>

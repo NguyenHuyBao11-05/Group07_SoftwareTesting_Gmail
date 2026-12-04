@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-20]: Kiểm tra giới hạn độ dài tên nhãn (&gt; 225 ký tự)</description>
+   <name>ManageLabels_20_LabelNameLengthBoundary</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f04eeaf1-e483-4a64-8170-16d92ab842df</testCaseGuid>
+</TestCaseEntity>

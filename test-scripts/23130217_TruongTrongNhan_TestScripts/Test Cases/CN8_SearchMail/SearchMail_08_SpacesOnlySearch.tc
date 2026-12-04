@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-8]: Tìm kiếm khi chỉ nhập khoảng trắng (Space)</description>
+   <name>SearchMail_08_SpacesOnlySearch</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ad1a41a4-fb94-4d45-a720-64ba342e4534</testCaseGuid>
+</TestCaseEntity>

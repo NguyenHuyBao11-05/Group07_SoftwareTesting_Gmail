@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-4]: Tạo nhãn mới khi để trống tên nhãn</description>
+   <name>ManageLabels_04_EmptyLabelNameDisabled</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cbcd9bd6-b6b2-44ca-af40-8ceb57ea1c38</testCaseGuid>
+</TestCaseEntity>

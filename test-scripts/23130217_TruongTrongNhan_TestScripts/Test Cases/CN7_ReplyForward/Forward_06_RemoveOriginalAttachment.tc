@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Forward-6]: Xóa tệp đính kèm gốc trước khi Chuyển tiếp</description>
+   <name>Forward_06_RemoveOriginalAttachment</name>
+   <tag>CN7,Forward</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c6b279a9-8c20-470e-a93a-bdafe78f0263</testCaseGuid>
+</TestCaseEntity>

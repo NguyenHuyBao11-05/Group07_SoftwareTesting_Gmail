@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ReplyAll-3]: Trả lời tất cả có thêm người nhận Bcc</description>
+   <name>ReplyAll_03_ReplyAllWithBcc</name>
+   <tag>CN7,ReplyAll</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9c819de5-d53b-4ffb-af2c-09f77a02b28b</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Reply-9]: Gửi thư trả lời có chèn liên kết (Insert link)</description>
+   <name>Reply_09_ReplyInsertLink</name>
+   <tag>CN7,Reply</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>37b40e5b-0247-48a7-9442-1e6eb998dbd6</testCaseGuid>
+</TestCaseEntity>

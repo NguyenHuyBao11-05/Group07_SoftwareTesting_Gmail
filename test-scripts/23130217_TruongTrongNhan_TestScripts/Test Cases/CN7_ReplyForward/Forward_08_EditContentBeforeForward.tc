@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Forward-8]: Chỉnh sửa nội dung trước khi chuyển tiếp thư</description>
+   <name>Forward_08_EditContentBeforeForward</name>
+   <tag>CN7,Forward</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6aa4aaed-e31f-414c-82f6-26ee25e822cd</testCaseGuid>
+</TestCaseEntity>

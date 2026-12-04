@@ -1,53 +1,111 @@
-# 📧 BÀI TẬP LỚN: PHÂN TÍCH & THIẾT KẾ TEST CASE TỰ ĐỘNG GMAIL (GROUP 07)
+# 📧 SOFTWARE TESTING PROJECT — GOOGLE GMAIL (GROUP 07)
 
-## 📌 GIỚI THIỆU DỰ ÁN
-* **Môn học:** Kiểm thử Phần mềm (Software Testing)
-* **Đối tượng kiểm thử:** Hệ thống Google Gmail (`https://mail.google.com/`)
-* **Phạm vi:** Phân tích, thiết kế Test Case và Lập kế hoạch Automation Test cho 12 chức năng cơ bản của Gmail.
+## 1. Project Overview
 
----
+Final Project môn **Kiểm thử Phần mềm (Software Testing)**: kiểm thử website **Google Gmail**, gồm phân tích chức năng, thiết kế Test Scenarios / Test Cases, kiểm thử thủ công, xây dựng Automation Test Scripts, ghi nhận Defects và tích hợp toàn bộ kết quả trong một repository chung.
 
-## 👥 PHÂN CÔNG NHIỆM VỤ THÀNH VIÊN
+Mọi liên kết tài liệu trực tuyến (Sheets, Slides, Drive) nằm trong [`group07.txt`](group07.txt).
 
-### 👤 Thành viên 1: Cá nhân hóa Giao diện & Cấu hình Hệ thống (Settings)
-*(Chuyên sâu vào phần Cài đặt của Gmail — hoàn toàn không đụng chạm tới đăng nhập/đăng xuất)*
-* **Chức năng 1:** Tùy chỉnh Bố cục Hộp thư & Khung đọc thư (Inbox Layout, Density & Reading Pane)
-* **Chức năng 2:** Quản lý Chữ ký email & Cài đặt chung (Signatures & General Settings)
-* **Chức năng 3:** Thiết lập Trả lời tự động & Mẫu thư có sẵn (Vacation Responder & Templates)
+## 2. Website được kiểm thử
 
----
+| Mục | Giá trị |
+|---|---|
+| Website | Google Gmail – `https://mail.google.com/` |
+| Giao diện | Tiếng Việt (script chạy được cả tiếng Anh) |
+| Trình duyệt | Google Chrome / Microsoft Edge 156 trên Windows 10 |
+| Tài khoản | Tài khoản Gmail test của từng thành viên (không dùng dữ liệu người khác) |
 
-### 👤 Thành viên 2: Soạn thảo, Đính kèm cục bộ & Quản lý Thư nháp
-*(Kiểm soát toàn bộ vòng đời tạo mới một email)*
-* **Chức năng 4:** Soạn và Gửi thư đa luồng (Compose & Send Email)
-* **Chức năng 5:** Đính kèm tệp từ máy tính & Định dạng văn bản (Local Attachments & Formatting)
-* **Chức năng 6:** Quản lý Thư nháp tự động (Drafts Lifecycle)
+## 3. Danh sách thành viên
 
----
+|STT|Thành viên|MSSV|GitHub|Chức năng phụ trách|Thư mục script|
+|:-:|-|:-:|-|-|-|
+|1|Nguyễn Huy Bảo (nhóm trưởng)|23130022|`NguyenHuyBao11-05`|CN10 Star/Important/Snooze & Bulk · CN11 Filters & Rules · CN12 Spam, Trash & Recovery|`test-scripts/23130022_NguyenHuyBao_TestScripts/`|
+|2|Nguyễn Khoa Đăng|23130041|`KhoaDang0702`|CN4 Soạn/Gửi thư · CN5 Đính kèm & Định dạng · CN6 Thư nháp|`test-scripts/23130041_NguyenKhoaDang_TestScripts/`|
+|3|Trương Trọng Nhân|23130217|`TrgTrongNhan`|CN7 Reply/Forward · CN8 Tìm kiếm nâng cao · CN9 Quản lý nhãn|`test-scripts/23130217_TruongTrongNhan_TestScripts/`|
+|4|Trương Phúc Nên|23130203|`0836098040`|CN1 Tùy chỉnh Hộp thư · CN2 Chữ ký · CN3 Trả lời tự động & Mẫu thư|`test-scripts/23130203_TruongPhucNen_TestScripts/`|
 
-### 👤 Thành viên 3: Phản hồi thư, Tìm kiếm & Quản lý Nhãn (Labels)
-*(Tập trung vào luồng xử lý, truy xuất và phân loại thư)*
-* **Chức năng 7:** Trả lời, Trả lời tất cả & Chuyển tiếp (Reply, Reply All & Forward)
-* **Chức năng 8:** Tìm kiếm cơ bản & Bộ lọc Tìm kiếm nâng cao (Basic & Advanced Search)
-* **Chức năng 9:** Quản lý Nhãn cá nhân & Phân loại thư (Labels Management)
+## 4. Công nghệ và công cụ
 
----
+| Công cụ | Dùng cho |
+|---|---|
+| **Katalon Recorder** (Chrome/Edge extension) | Toàn bộ Automation Test Scripts (Selenese – `.html` test suite / `.side`) |
+| Google Sheets | Test Cases, Task & Progress, Defect List (`Group07_Defects`) |
+| Google Drive | Test Reports, Screenshots, Logs, Evidence |
+| Google Slides / PowerPoint | Final Presentation |
+| Git + GitHub | Quản lý script, branch riêng từng thành viên, Pull Request về `dev` |
 
-### 👤 Thành viên 4: Tổ chức Hộp thư, Bộ lọc tự động & Thùng rác
-*(Tập trung vào các thao tác hàng loạt và tự động hóa quy tắc hộp thư)*
-* **Chức năng 10:** Đánh dấu ưu tiên, Tạm ẩn & Thao tác hàng loạt (Star, Snooze & Bulk Actions)
-* **Chức năng 11:** Quản lý Bộ lọc thư tự động (Filters & Rules)
-* **Chức năng 12:** Xử lý Thư rác, Thùng rác & Khôi phục dữ liệu (Spam, Trash & Recovery)
+## 5. Cấu trúc thư mục
 
----
-
-## 📂 CẤU TRÚC REPOSITORY
 ```text
 Group07_SoftwareTesting_Gmail/
-├── README.md                          # Tài liệu giới thiệu & Phân công dự án
-├── Group07_GmailProject.xlsx          # Tài liệu Test Case tổng hợp của cả nhóm
-└── individual_docs/                   # Bài nộp cá nhân theo tuần
-    ├── Group07_MaSV1_HoTen1.xlsx
-    ├── Group07_MaSV2_HoTen2.xlsx      # (Chức năng 4, 5, 6)
-    ├── Group07_MaSV3_HoTen3.xlsx
-    └── Group07_MaSV4_HoTen4.xlsx
+├── group07.txt                 # Link repo, Sheets, Slides, Drive, website, thành viên
+├── README.md
+├── .gitignore
+│
+├── test-scripts/               # Mỗi thành viên 1 thư mục MaSV_HoTen_TestScripts
+│   ├── 23130022_NguyenHuyBao_TestScripts/
+│   │   ├── CN10_StarSnoozeBulk/   23130022_NguyenHuyBao_ChucNang10_KatalonRecorder.html
+│   │   ├── CN11_Filters/          23130022_NguyenHuyBao_ChucNang11_KatalonRecorder.html
+│   │   ├── CN12_SpamTrash/        23130022_NguyenHuyBao_ChucNang12_KatalonRecorder.html
+│   │   └── README.md              # Điều kiện chạy, bước làm tay, kỹ thuật locator
+│   ├── 23130041_NguyenKhoaDang_TestScripts/   CN4/ CN5/ CN6/
+│   ├── 23130217_TruongTrongNhan_TestScripts/  CN7/ CN8/ CN9/
+│   └── 23130203_TruongPhucNen_TestScripts/    CN1/ CN2/ CN3/
+│
+├── test-data/<MaSV_HoTen>/     # Biến cần sửa, dữ liệu chuẩn bị, giá trị nhập
+├── reports/<MaSV_HoTen>/       # Test Report xuất từ Katalon Recorder (.html) + tổng hợp
+├── screenshots/<MaSV_HoTen>/   # Ảnh minh chứng TC / Defect
+├── docs/                       # Automation Test Plan, Defect Analysis, Test Execution Report
+└── individual_docs/            # File Test Case Excel của từng thành viên (ASM7)
+```
+
+> **Đang chuyển đổi:** các thư mục cũ `Automation Testing Project - Group 07/`, `Test Report - Group 07/`, `Envidence - Group 07/` (theo ASM8) sẽ được từng thành viên tự chuyển sang cấu trúc trên trong branch của mình.
+
+## 6. Cài đặt và cấu hình
+
+1. Cài **Google Chrome** (hoặc Edge) bản mới nhất.
+2. Cài extension **Katalon Recorder** từ Chrome Web Store.
+3. Đăng nhập sẵn **tài khoản Gmail test** trên trình duyệt (script không tự đăng nhập, không lưu mật khẩu).
+4. Đọc `test-data/<MaSV_HoTen>/` của thành viên tương ứng và:
+   - sửa biến `MY_EMAIL` (và các biến khác nếu có) trong lệnh `store` đầu script;
+   - tạo trước dữ liệu cần thiết (nhãn, thư mẫu…).
+5. Katalon Recorder → *Settings*: nên tăng *default timeout* lên 30 giây do Gmail tải chậm.
+
+## 7. Chạy Test Scripts của từng thành viên
+
+1. Mở Katalon Recorder → **Open test suite** (biểu tượng thư mục).
+2. Chọn file script trong `test-scripts/<MaSV_HoTen>_TestScripts/<Chức năng>/`.
+3. Chọn suite → **Play suite**. Chạy một TC: chọn TC → **Play**.
+4. Bước làm tay (nếu có) được in ra bằng lệnh `echo` khi script tạm dừng; xem README trong thư mục script của từng thành viên.
+
+| Thành viên | Ghi chú riêng |
+|---|---|
+| Bảo | CN12 chạy đúng thứ tự (SETUP tạo 11 thư `KR12-*`); 4 TC cuối **xóa vĩnh viễn** Spam/Trash – chỉ chạy trên tài khoản test |
+| Đăng | *(Đăng bổ sung)* |
+| Nhân | Chạy `start-chrome-gmail.bat` trước (Chrome cổng `9222` đã đăng nhập Gmail), chạy Katalon Studio (`TS_CN7`–`TS_CN9`) hoặc `java_selenium/run-tests.bat` — Kết quả: **79/80 Pass, 1 Fail** (`ManageLabels_27` bắt lỗi `DEF_23130217_09`) |
+| Nên | *(Nên bổ sung)* |
+
+## 8. Chạy toàn bộ Test Suite
+
+1. Mở lần lượt tất cả file suite của 4 thành viên trong cùng một Katalon Recorder (mỗi file hiện thành một suite ở cột trái).
+2. Bấm **Play all** để chạy tuần tự toàn bộ suite.
+3. Thứ tự khuyến nghị: CN1–3 → CN4–6 → CN7–9 → CN10–12 (CN12 cuối cùng vì có bước xóa vĩnh viễn).
+4. Sau khi chạy: *Logs* → **Export logs** → lưu vào `reports/<MaSV_HoTen>/` với tên `Test Report - TenNguoiChay - (ngày).html`.
+
+## 9. Xem Test Reports và Screenshots
+
+| Nội dung | Vị trí |
+|---|---|
+| Report Katalon Recorder (.html) | `reports/<MaSV_HoTen>/` – mở bằng trình duyệt |
+| Bảng tổng hợp Pass/Fail từng thành viên | `reports/<MaSV_HoTen>/…TongHop.md` |
+| Test Execution Report & Defect Analysis của nhóm | `docs/` |
+| Ảnh minh chứng | `screenshots/<MaSV_HoTen>/` (tên ảnh = mã TC hoặc mã Defect) |
+| Defect List | Google Sheets `Group07_Defects` (link trong `group07.txt`) |
+| Bản sao Evidence trực tuyến | Google Drive `Group07_Evidence` |
+
+## 10. Quy định Git Workflow
+
+1. Mỗi thành viên làm trên branch riêng `feature/<MaSV>_<HoTen>`.
+2. Chỉ commit vào thư mục của mình trong `test-scripts/`, `test-data/`, `reports/`, `screenshots/`.
+3. Tạo Pull Request về `dev`, nhóm trưởng review rồi merge; `dev` ổn định thì merge vào `main`.
+4. Không commit mật khẩu, cookie hay dữ liệu tài khoản (xem `.gitignore`).
