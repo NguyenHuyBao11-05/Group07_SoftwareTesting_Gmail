@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-18]: Tạo nhãn với tên chứa ký tự tiếng Việt có dấu</description>
+   <name>ManageLabels_18_CreateVietnameseLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dc99e181-aa9c-494f-9ffa-5670b2ca0b0e</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description>Cau hinh dung chung cho du an Gmail Group 07 - Truong Trong Nhan (23130217)</description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description>URL mac dinh hop thu den Gmail</description>
+      <initValue>'https://mail.google.com/mail/u/0/#inbox'</initValue>
+      <name>BASE_URL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Email chinh dung de test (co the doi sang tai khoan Gmail cua may khac)</description>
+      <initValue>'nahnnhan04@gmail.com'</initValue>
+      <name>PRIMARY_EMAIL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Email phu dung cho CC, BCC, Forward</description>
+      <initValue>'23130217@st.hcmuaf.edu.vn'</initValue>
+      <name>SECONDARY_EMAIL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Cong Chrome Remote Debugging (uu tien ket noi neu dang mo start-chrome-gmail.bat)</description>
+      <initValue>9222</initValue>
+      <name>CHROME_DEBUG_PORT</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

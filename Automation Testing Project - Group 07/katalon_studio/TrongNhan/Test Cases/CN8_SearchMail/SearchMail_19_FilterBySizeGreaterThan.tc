@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-19]: Lọc theo [Kích thước] lớn hơn 2 MB</description>
+   <name>SearchMail_19_FilterBySizeGreaterThan</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2a5bbb53-7bb0-48f9-b774-35de07646234</testCaseGuid>
+</TestCaseEntity>
