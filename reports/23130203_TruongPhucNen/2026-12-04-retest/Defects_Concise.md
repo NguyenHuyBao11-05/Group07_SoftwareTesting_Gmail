@@ -10,7 +10,7 @@ Trương Phúc Nên (23130203). Giữ đúng phạm vi quan sát trước/sau l�
 
 **Actual:** Kiểm tra lại 04/12: First day = 10/12/2026; chọn Last day = 09/12/2026 khiến cả hai ngày thành 09/12/2026, không hiện cảnh báo. Cặp ngày này còn sau lưu và mở lại.
 
-**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_selected.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF01_CN3_VAL01_last_before_first_result.jpg
+**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_selected.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF01_CN3_VAL01_last_before_first_result.jpg
 
 ## DEF_23130203_02 — Gmail chấp nhận tên chữ ký chỉ chứa ký tự vô hình
 
@@ -30,7 +30,7 @@ Trương Phúc Nên (23130203). Giữ đúng phạm vi quan sát trước/sau l�
 
 **Actual:** Kiểm tra lại 04/12: đang Off, tích Last day làm On tự được chọn và điền 11/12/2026. Đây là quan sát trước Save Changes.
 
-**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF03_off_before_checkbox.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF03_after_checkbox_before_save.jpg
+**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF03_off_before_checkbox.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF03_after_checkbox_before_save.jpg
 
 ## DEF_23130203_04 — Hai tên chữ ký tương đương Unicode được tạo thành hai mục
 
@@ -50,7 +50,7 @@ Trương Phúc Nên (23130203). Giữ đúng phạm vi quan sát trước/sau l�
 
 **Actual:** Kiểm tra lại 04/12: sau chèn ASM7_Template, Ctrl+Z ở thân thư bỏ nội dung mẫu, giữ Subject ASM7_Template và chữ ký đã có trước đó.
 
-**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF05_undo_template_body_subject.jpg
+**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF05_undo_template_body_subject.jpg
 
 ## DEF_23130203_06 — Bộ đếm Inbox đổi phạm vi khi chọn Important first
 
@@ -60,7 +60,7 @@ Trương Phúc Nên (23130203). Giữ đúng phạm vi quan sát trước/sau l�
 
 **Actual:** Kiểm tra lại 04/12: Inbox 572 → 56 khi chọn Important first, rồi trở về 572 khi chọn Default. Chưa thấy mất thư.
 
-**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF06_important_first_counter_retest.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL04_reading_pane_available.jpg
+**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF06_important_first_counter_retest.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL04_reading_pane_available.jpg
 
 ## DEF_23130203_07 — Bật lại khung đọc làm mất thư đang xem
 
@@ -80,7 +80,7 @@ Trương Phúc Nên (23130203). Giữ đúng phạm vi quan sát trước/sau l�
 
 **Actual:** Kiểm tra lại 04/12: trước lưu popup nhận https://. Sau lưu, thư mới có chữ ký nhưng Go to link hiển thị đích trống; chưa chứng minh https:// còn nguyên sau lưu.
 
-**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_invalid_link_before_apply.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_invalid_link_popup_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_after_save_new_compose_no_link.jpg
+**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_invalid_link_before_apply.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_invalid_link_popup_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_after_save_new_compose_no_link.jpg
 
 ## DEF_23130203_09 — Chữ ký có tên nhưng nội dung rỗng biến mất sau Save Changes
 
@@ -90,7 +90,7 @@ Trương Phúc Nên (23130203). Giữ đúng phạm vi quan sát trước/sau l�
 
 **Actual:** Kiểm tra lại 04/12: LAB9-EMPTY-RETEST-1204 rỗng biến mất sau Save Changes và mở lại. LAB9-RETEST-B-1204 có nội dung vẫn tồn tại ở bước đối chứng.
 
-**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_empty_and_filled_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_DEF10_B_after_reload.jpg
+**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_empty_and_filled_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_DEF10_B_after_reload.jpg
 
 ## DEF_23130203_10 — Lưu General từ tab cũ làm mất chữ ký đã lưu ở tab khác
 
@@ -100,7 +100,7 @@ Trương Phúc Nên (23130203). Giữ đúng phạm vi quan sát trước/sau l�
 
 **Actual:** Kiểm tra lại 04/12: tab B tạo LAB9-RETEST-B-1204 có nội dung, lưu và mở lại còn nguyên. Tab A đã mở từ trước chỉ sửa ASM7_Test rồi lưu. Tải lại B: chữ ký mới B biến mất; chữ ký gốc LAB9-CONCURRENT-A2 vẫn còn. Không thấy cảnh báo xung đột.
 
-**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_B_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_DEF10_B_after_reload.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_A_stale_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_A_edited_stale.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_B_after_A_save_reload.jpg
+**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_B_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_DEF10_B_after_reload.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_A_stale_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_A_edited_stale.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_B_after_A_save_reload.jpg
 
 ## Phát hiện bổ sung: DEF_23130203_11
 
@@ -108,6 +108,6 @@ Trương Phúc Nên (23130203). Giữ đúng phạm vi quan sát trước/sau l�
 
 **Actual:** Lưu thành công; Signature Value sau mở lại có độ dài 10.500 ký tự.
 
-**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_persisted.jpg
+**Minh chứng:** https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_before_save.jpg | https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_persisted.jpg
 
 Nguồn giới hạn: https://support.google.com/mail/answer/8395?hl=en

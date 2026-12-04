@@ -20,7 +20,7 @@ Report Recorder gốc 06:59–07:38 PST vẫn là **43 Pass / 14 Fail trên 57 c
 
 Bốn ca CN1 giữ nguyên assertion đã Pass ở viewport rộng: VIS_05, FUN_08, FUN_09, NAV_04. Diagnostic editor là ca riêng và Fail; không cộng vào mẫu 75 TC.
 
-[Ảnh 4 Pass và 1 diagnostic Fail](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/Retest_CN1_4Pass_EditorDiag_1Fail.jpg) · [TrustedHTML error](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DIAG_EditContent_TrustedHTML_failure.jpg)
+[Ảnh 4 Pass và 1 diagnostic Fail](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/Retest_CN1_4Pass_EditorDiag_1Fail.jpg) · [TrustedHTML error](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DIAG_EditContent_TrustedHTML_failure.jpg)
 
 ## Kết quả từng ca có cập nhật
 
@@ -62,7 +62,7 @@ Unchanged assertion at wide viewport
 
 Saved ASM7_Template inserted body ASM7 template body; blank subject filled as ASM7_Template; existing default signature retained.
 
-[CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg)
+[CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg)
 
 ### tc-gmail-03-fun-10
 
@@ -70,7 +70,7 @@ Saved ASM7_Template inserted body ASM7 template body; blank subject filled as AS
 
 Saved named template and successfully inserted into another compose.
 
-[CN3_FUN10_template_name_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN10_template_name_before_save.jpg) | [CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg)
+[CN3_FUN10_template_name_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN10_template_name_before_save.jpg) | [CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg)
 
 ### tc-gmail-03-nav-04
 
@@ -78,7 +78,7 @@ Saved named template and successfully inserted into another compose.
 
 Manual retest: template inserted successfully in full screen compose.
 
-[CN3_VIS05_NAV04_templates_menu_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS05_NAV04_templates_menu_fullscreen.jpg) | [CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg)
+[CN3_VIS05_NAV04_templates_menu_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS05_NAV04_templates_menu_fullscreen.jpg) | [CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg)
 
 ### tc-gmail-02-val-05
 
@@ -86,7 +86,7 @@ Manual retest: template inserted successfully in full screen compose.
 
 Native input Nguyễn Văn A | Công ty ABC & Co. saved; reopening General retained exact text.
 
-[CN2_VAL05_unicode_input.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL05_unicode_input.jpg) | [CN2_VAL05_unicode_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL05_unicode_persisted.jpg)
+[CN2_VAL05_unicode_input.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL05_unicode_input.jpg) | [CN2_VAL05_unicode_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL05_unicode_persisted.jpg)
 
 ### tc-gmail-02-nav-04
 
@@ -94,7 +94,7 @@ Native input Nguyễn Văn A | Công ty ABC & Co. saved; reopening General retai
 
 Reopening General retained new-mail default ASM7_Test; reply default remained No signature.
 
-[CN2_NAV04_default_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_NAV04_default_persisted.jpg) | [CN2_VAL05_unicode_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL05_unicode_persisted.jpg)
+[CN2_NAV04_default_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_NAV04_default_persisted.jpg) | [CN2_VAL05_unicode_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL05_unicode_persisted.jpg)
 
 ### tc-gmail-02-val-01
 
@@ -102,7 +102,7 @@ Reopening General retained new-mail default ASM7_Test; reply default remained No
 
 10500 ASCII characters persisted; exceeds documented 10000. Lower boundaries not yet executed.
 
-[CN2_VAL01_10500_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_before_save.jpg) | [CN2_VAL01_10500_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_persisted.jpg)
+[CN2_VAL01_10500_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_before_save.jpg) | [CN2_VAL01_10500_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_persisted.jpg)
 
 ### tc-gmail-03-vis-02
 
@@ -110,7 +110,7 @@ Reopening General retained new-mail default ASM7_Test; reply default remained No
 
 Calendar displayed December 2026 with day 4 highlighted; selecting day 10 updated First day.
 
-[CN3_VIS02_first_day_calendar.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_calendar.jpg) | [CN3_VIS02_first_day_selected.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_selected.jpg)
+[CN3_VIS02_first_day_calendar.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_calendar.jpg) | [CN3_VIS02_first_day_selected.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_selected.jpg)
 
 ### tc-gmail-03-val-01
 
@@ -118,7 +118,7 @@ Calendar displayed December 2026 with day 4 highlighted; selecting day 10 update
 
 Against existing expected rejection: First Dec10, Last selected Dec9; UI automatically adjusted both to Dec9, no warning. Product oracle for rejecting rather than normalizing not established.
 
-[CN3_VIS02_first_day_selected.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_selected.jpg) | [DEF01_CN3_VAL01_last_before_first_result.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF01_CN3_VAL01_last_before_first_result.jpg)
+[CN3_VIS02_first_day_selected.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_selected.jpg) | [DEF01_CN3_VAL01_last_before_first_result.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF01_CN3_VAL01_last_before_first_result.jpg)
 
 ### tc-gmail-03-val-04
 
@@ -126,7 +126,7 @@ Against existing expected rejection: First Dec10, Last selected Dec9; UI automat
 
 invalid-date reverted to previous valid December 9, 2026 on blur; invalid value not retained.
 
-[CN3_VAL04_invalid_date_input.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VAL04_invalid_date_input.jpg) | [CN3_VAL04_invalid_date_after_blur.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VAL04_invalid_date_after_blur.jpg)
+[CN3_VAL04_invalid_date_input.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VAL04_invalid_date_input.jpg) | [CN3_VAL04_invalid_date_after_blur.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VAL04_invalid_date_after_blur.jpg)
 
 ### tc-gmail-03-val-03
 
@@ -134,7 +134,7 @@ invalid-date reverted to previous valid December 9, 2026 on blur; invalid value 
 
 Against existing expected rejection: responder On with future Dec9 and empty Message saved and retained. Mandatory Message requirement not established; not a confirmed product bug.
 
-[CN3_VAL03_empty_message_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VAL03_empty_message_before_save.jpg) | [CN3_VAL03_empty_message_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VAL03_empty_message_persisted.jpg)
+[CN3_VAL03_empty_message_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VAL03_empty_message_before_save.jpg) | [CN3_VAL03_empty_message_persisted.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VAL03_empty_message_persisted.jpg)
 
 ### tc-gmail-02-fun-05
 
@@ -142,7 +142,7 @@ Against existing expected rejection: responder On with future Dec9 and empty Mes
 
 Switch from ASM7_Test to LAB9-CONCURRENT-A2 replaced old signature with LAB9 body A2, no duplicate.
 
-[CN2_FUN05_before_switch.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN05_before_switch.jpg) | [CN2_FUN05_switched_no_duplicate.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN05_switched_no_duplicate.jpg)
+[CN2_FUN05_before_switch.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN05_before_switch.jpg) | [CN2_FUN05_switched_no_duplicate.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN05_switched_no_duplicate.jpg)
 
 ### tc-gmail-02-nav-03
 
@@ -150,7 +150,7 @@ Switch from ASM7_Test to LAB9-CONCURRENT-A2 replaced old signature with LAB9 bod
 
 Compose > Insert signature > Manage signatures opened General while keeping draft and body.
 
-[CN2_NAV03_manage_keeps_draft.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_NAV03_manage_keeps_draft.jpg)
+[CN2_NAV03_manage_keeps_draft.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_NAV03_manage_keeps_draft.jpg)
 
 ### tc-gmail-01-val-03
 
@@ -158,7 +158,7 @@ Compose > Insert signature > Manage signatures opened General while keeping draf
 
 Inbox type exposes six radio options, no editable free-text input; selected Important first and restored Default.
 
-[CN1_VAL03_fixed_inbox_type_options.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL03_fixed_inbox_type_options.jpg) | [CN1_VAL04_reading_pane_available.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL04_reading_pane_available.jpg)
+[CN1_VAL03_fixed_inbox_type_options.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL03_fixed_inbox_type_options.jpg) | [CN1_VAL04_reading_pane_available.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL04_reading_pane_available.jpg)
 
 ### tc-gmail-01-val-04
 
@@ -166,7 +166,7 @@ Inbox type exposes six radio options, no editable free-text input; selected Impo
 
 Required environment without Reading pane is unavailable: this account exposes No split / Right / Below. This is unmet precondition, not product failure.
 
-[CN1_VAL04_reading_pane_available.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL04_reading_pane_available.jpg)
+[CN1_VAL04_reading_pane_available.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL04_reading_pane_available.jpg)
 
 ### tc-gmail-02-fun-01
 
@@ -174,7 +174,7 @@ Required environment without Reading pane is unavailable: this account exposes N
 
 Created ASM7_Test with nonempty signature body, saved and reopened successfully.
 
-[CN2_signature_created_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_signature_created_before_save.jpg) | [CN2_signature_persisted_after_reload.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_signature_persisted_after_reload.jpg)
+[CN2_signature_created_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_signature_created_before_save.jpg) | [CN2_signature_persisted_after_reload.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_signature_persisted_after_reload.jpg)
 
 ### tc-gmail-02-fun-02
 
@@ -182,7 +182,7 @@ Created ASM7_Test with nonempty signature body, saved and reopened successfully.
 
 Native keyboard editing enabled Save Changes and persisted ASM7 edited signature into a new Compose.
 
-[CN2_FUN02_native_edit_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN02_native_edit_before_save.jpg) | [CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg)
+[CN2_FUN02_native_edit_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN02_native_edit_before_save.jpg) | [CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg)
 
 ### tc-gmail-02-fun-03
 
@@ -190,7 +190,7 @@ Native keyboard editing enabled Save Changes and persisted ASM7 edited signature
 
 ASM7_Test selected for new emails; saved signature inserted into new Compose.
 
-[CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg)
+[CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg)
 
 ### tc-gmail-02-vis-02
 
@@ -198,7 +198,7 @@ ASM7_Test selected for new emails; saved signature inserted into new Compose.
 
 New Compose displayed the configured default signature.
 
-[CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg)
+[CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN02_FUN03_VIS02_signature_in_new_compose.jpg)
 
 ### tc-gmail-03-vis-05
 
@@ -206,7 +206,7 @@ New Compose displayed the configured default signature.
 
 Templates submenu and saved template visible in full-screen Compose.
 
-[CN3_VIS05_NAV04_templates_menu_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS05_NAV04_templates_menu_fullscreen.jpg) | [CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg)
+[CN3_VIS05_NAV04_templates_menu_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS05_NAV04_templates_menu_fullscreen.jpg) | [CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg)
 
 ### tc-gmail-02-fun-07
 
@@ -214,7 +214,7 @@ Templates submenu and saved template visible in full-screen Compose.
 
 Upload picker opened, but Windows Open dialog was not targetable by Computer Use. File-name entry had no effect; tool reported non-target window. Upload and saved-image verification not completed.
 
-[CN2_FUN07_native_picker_blocked.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN07_native_picker_blocked.jpg)
+[CN2_FUN07_native_picker_blocked.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_FUN07_native_picker_blocked.jpg)
 
 ## Rà soát 10 báo cáo Lab 9
 
@@ -228,7 +228,7 @@ Against existing expected rejection: First Dec10, Last selected Dec9; UI automat
 
 Oracle: Requires product specification or repeatable data-loss invariant; do not count as confirmed merely because expected differs from actual.
 
-[CN3_VIS02_first_day_selected.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_selected.jpg) | [DEF01_CN3_VAL01_last_before_first_result.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF01_CN3_VAL01_last_before_first_result.jpg)
+[CN3_VIS02_first_day_selected.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_VIS02_first_day_selected.jpg) | [DEF01_CN3_VAL01_last_before_first_result.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF01_CN3_VAL01_last_before_first_result.jpg)
 
 ### DEF_23130203_02
 
@@ -248,7 +248,7 @@ Off changed to On upon checking Last day, before Save. Reproduced again. Auto-en
 
 Oracle: Requires product specification or repeatable data-loss invariant; do not count as confirmed merely because expected differs from actual.
 
-[DEF03_off_before_checkbox.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF03_off_before_checkbox.jpg) | [DEF03_after_checkbox_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF03_after_checkbox_before_save.jpg)
+[DEF03_off_before_checkbox.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF03_off_before_checkbox.jpg) | [DEF03_after_checkbox_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF03_after_checkbox_before_save.jpg)
 
 ### DEF_23130203_04
 
@@ -268,7 +268,7 @@ Reproduced with ASM7_Template: Ctrl+Z removes inserted body but retains template
 
 Oracle: Per-field undo behavior; requirement for transaction-wide subject/body undo not established.
 
-[CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg) | [DEF05_undo_template_body_subject.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF05_undo_template_body_subject.jpg)
+[CN3_FUN05_template_inserted_fullscreen.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN3_FUN05_template_inserted_fullscreen.jpg) | [DEF05_undo_template_body_subject.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF05_undo_template_body_subject.jpg)
 
 ### DEF_23130203_06
 
@@ -278,7 +278,7 @@ Repeated Important first: Inbox unread 572 to 56; Default restored to 572. No ma
 
 Oracle: Requires product specification or repeatable data-loss invariant; do not count as confirmed merely because expected differs from actual.
 
-[DEF06_important_first_counter_retest.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF06_important_first_counter_retest.jpg) | [CN1_VAL04_reading_pane_available.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL04_reading_pane_available.jpg)
+[DEF06_important_first_counter_retest.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF06_important_first_counter_retest.jpg) | [CN1_VAL04_reading_pane_available.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN1_VAL04_reading_pane_available.jpg)
 
 ### DEF_23130203_07
 
@@ -298,7 +298,7 @@ https:// accepted in edit popup before Save; after Save new Compose signature re
 
 Oracle: Pre-save acceptance reproduced; persisted target differs. Need valid-URL requirement and precise post-save anchor handling; do not report persisted https:// as confirmed.
 
-[DEF08_invalid_link_before_apply.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_invalid_link_before_apply.jpg) | [DEF08_invalid_link_popup_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_invalid_link_popup_before_save.jpg) | [DEF08_after_save_new_compose_no_link.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_after_save_new_compose_no_link.jpg)
+[DEF08_invalid_link_before_apply.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_invalid_link_before_apply.jpg) | [DEF08_invalid_link_popup_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_invalid_link_popup_before_save.jpg) | [DEF08_after_save_new_compose_no_link.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF08_after_save_new_compose_no_link.jpg)
 
 ### DEF_23130203_09
 
@@ -308,7 +308,7 @@ Reproduced: LAB9-EMPTY-RETEST-1204 absent after saving and reopening; filled LAB
 
 Oracle: Named empty signature persistence is not specified in primary help; distinguish cleanup behavior from lost nonempty data.
 
-[DEF09_empty_and_filled_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_empty_and_filled_before_save.jpg) | [DEF09_DEF10_B_after_reload.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_DEF10_B_after_reload.jpg)
+[DEF09_empty_and_filled_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_empty_and_filled_before_save.jpg) | [DEF09_DEF10_B_after_reload.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_DEF10_B_after_reload.jpg)
 
 ### DEF_23130203_10
 
@@ -318,7 +318,7 @@ Reproduced again with isolated fixtures: tab B saved LAB9-RETEST-B-1204 with non
 
 Oracle: Nonempty, already-saved signature lost through independent edit in stale tab; observable lost-update defect. Server implementation cause not established.
 
-[DEF10_B_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_B_before_save.jpg) | [DEF09_DEF10_B_after_reload.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_DEF10_B_after_reload.jpg) | [DEF10_A_stale_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_A_stale_before_save.jpg) | [DEF10_A_edited_stale.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_A_edited_stale.jpg) | [DEF10_B_after_A_save_reload.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_B_after_A_save_reload.jpg)
+[DEF10_B_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_B_before_save.jpg) | [DEF09_DEF10_B_after_reload.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF09_DEF10_B_after_reload.jpg) | [DEF10_A_stale_before_save.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_A_stale_before_save.jpg) | [DEF10_A_edited_stale.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_A_edited_stale.jpg) | [DEF10_B_after_A_save_reload.jpg](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/DEF10_B_after_A_save_reload.jpg)
 
 ## Phát hiện bổ sung — DEF_23130203_11
 
@@ -326,7 +326,7 @@ Oracle: Nonempty, already-saved signature lost through independent edit in stale
 
 Yêu cầu nguồn: [Google Gmail Help — giới hạn 10.000 ký tự](https://support.google.com/mail/answer/8395?hl=en).
 
-[Trước lưu](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_before_save.jpg) · [Sau mở lại](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_persisted.jpg)
+[Trước lưu](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_before_save.jpg) · [Sau mở lại](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/screenshots/23130203_TruongPhucNen/2026-12-04-retest/CN2_VAL01_10500_persisted.jpg)
 
 ## Ca còn thiếu / bị chặn
 
@@ -349,4 +349,4 @@ Yêu cầu nguồn: [Google Gmail Help — giới hạn 10.000 ký tự](https:/
 
 ## Chốt hồ sơ
 
-**75 TC: 61 Pass, 5 Fail, 9 Blocked/Skipped, 0 Not Run.** Bảy ca chưa hoàn tất được bỏ qua theo yêu cầu, không nhận là đã thực thi. [Kết quả chốt](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04-retest/FINAL_SUMMARY.md). Các số 2 Blocked/7 Not Run phía trên là snapshot trước khi chốt.
+**75 TC: 61 Pass, 5 Fail, 9 Blocked/Skipped, 0 Not Run.** Bảy ca chưa hoàn tất được bỏ qua theo yêu cầu, không nhận là đã thực thi. [Kết quả chốt](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/reports/23130203_TruongPhucNen/2026-12-04-retest/FINAL_SUMMARY.md). Các số 2 Blocked/7 Not Run phía trên là snapshot trước khi chốt.
