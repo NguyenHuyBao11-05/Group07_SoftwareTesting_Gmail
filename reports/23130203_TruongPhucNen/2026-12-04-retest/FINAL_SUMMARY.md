@@ -29,7 +29,7 @@ Hai ca Blocked đã có: tài khoản không đáp ứng điều kiện “khôn
 - [Chi tiết retest và ảnh](README.md)
 - [10 báo cáo defect dạng ngắn](Defects_Concise.md)
 - [75 test case](../../../test-data/23130203_TruongPhucNen/TestCases_2026-12-04_retest.csv)
-- [PR bổ sung #23](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/pull/23)
+- [PR bổ sung #23](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/pull/26)
 
 PR #19 đã merge trước đợt bổ sung. PR bổ sung không được tự merge. Demo và tích hợp toàn nhóm do nhóm chốt sau.
 
