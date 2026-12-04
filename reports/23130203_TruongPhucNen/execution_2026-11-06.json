@@ -1,0 +1,381 @@
+{
+  "source": "2026-11-06_original.html",
+  "historical": true,
+  "new_run_performed": false,
+  "results": [
+    {
+      "id": "TC_GMAIL_01_VIS_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 12.75
+    },
+    {
+      "id": "TC_GMAIL_01_VIS_02",
+      "status": "Pass",
+      "errors": [],
+      "duration": 7.979
+    },
+    {
+      "id": "TC_GMAIL_01_VIS_03",
+      "status": "Pass",
+      "errors": [],
+      "duration": 8.765
+    },
+    {
+      "id": "TC_GMAIL_01_VIS_04",
+      "status": "Pass",
+      "errors": [],
+      "duration": 25.384
+    },
+    {
+      "id": "TC_GMAIL_01_VIS_05",
+      "status": "Pass",
+      "errors": [],
+      "duration": 35.532
+    },
+    {
+      "id": "TC_GMAIL_01_VAL_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 47.334
+    },
+    {
+      "id": "TC_GMAIL_01_VAL_02",
+      "status": "Pass",
+      "errors": [],
+      "duration": 48.929
+    },
+    {
+      "id": "TC_GMAIL_01_VAL_05",
+      "status": "Pass",
+      "errors": [],
+      "duration": 46.526
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 25.964
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_02",
+      "status": "Pass",
+      "errors": [],
+      "duration": 35.435
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_03",
+      "status": "Pass",
+      "errors": [],
+      "duration": 37.286
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_04",
+      "status": "Pass",
+      "errors": [],
+      "duration": 22.839
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_05",
+      "status": "Pass",
+      "errors": [],
+      "duration": 22.81
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_06",
+      "status": "Pass",
+      "errors": [],
+      "duration": 22.478
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_07",
+      "status": "Pass",
+      "errors": [],
+      "duration": 25.548
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_08",
+      "status": "Pass",
+      "errors": [],
+      "duration": 26.438
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_09",
+      "status": "Pass",
+      "errors": [],
+      "duration": 37.638
+    },
+    {
+      "id": "TC_GMAIL_01_FUN_10",
+      "status": "Pass",
+      "errors": [],
+      "duration": 25.436
+    },
+    {
+      "id": "TC_GMAIL_01_NAV_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 24.909
+    },
+    {
+      "id": "TC_GMAIL_01_NAV_02",
+      "status": "Pass",
+      "errors": [],
+      "duration": 27.06
+    },
+    {
+      "id": "TC_GMAIL_01_NAV_03",
+      "status": "Pass",
+      "errors": [],
+      "duration": 24.367
+    },
+    {
+      "id": "TC_GMAIL_01_NAV_04",
+      "status": "Pass",
+      "errors": [],
+      "duration": 30.906
+    },
+    {
+      "id": "TC_GMAIL_01_EXC_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 64.887
+    },
+    {
+      "id": "TC_GMAIL_02_VIS_03",
+      "status": "Pass",
+      "errors": [],
+      "duration": 6.491
+    },
+    {
+      "id": "TC_GMAIL_02_VIS_04",
+      "status": "Pass",
+      "errors": [],
+      "duration": 8.052
+    },
+    {
+      "id": "TC_GMAIL_02_VIS_05",
+      "status": "Pass",
+      "errors": [],
+      "duration": 7.564
+    },
+    {
+      "id": "TC_GMAIL_02_VAL_02",
+      "status": "Pass",
+      "errors": [],
+      "duration": 10.457
+    },
+    {
+      "id": "TC_GMAIL_02_VAL_03",
+      "status": "Pass",
+      "errors": [],
+      "duration": 8.332
+    },
+    {
+      "id": "TC_GMAIL_02_VAL_04",
+      "status": "Pass",
+      "errors": [],
+      "duration": 7.823
+    },
+    {
+      "id": "TC_GMAIL_02_FUN_01",
+      "status": "Fail",
+      "errors": [
+        "[error] Timed out after 30000ms",
+        "[error] did not match"
+      ],
+      "duration": null
+    },
+    {
+      "id": "TC_GMAIL_02_VIS_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 10.699
+    },
+    {
+      "id": "TC_GMAIL_02_FUN_02",
+      "status": "Fail",
+      "errors": [
+        "[error] did not match"
+      ],
+      "duration": null
+    },
+    {
+      "id": "TC_GMAIL_02_FUN_03",
+      "status": "Pass",
+      "errors": [],
+      "duration": 20.955
+    },
+    {
+      "id": "TC_GMAIL_02_VIS_02",
+      "status": "Pass",
+      "errors": [],
+      "duration": 9.239
+    },
+    {
+      "id": "TC_GMAIL_02_VAL_05",
+      "status": "Fail",
+      "errors": [
+        "[error] did not match",
+        "[error] did not match"
+      ],
+      "duration": null
+    },
+    {
+      "id": "TC_GMAIL_02_NAV_04",
+      "status": "Pass",
+      "errors": [],
+      "duration": 8.021
+    },
+    {
+      "id": "TC_GMAIL_02_NAV_02",
+      "status": "Pass",
+      "errors": [],
+      "duration": 21.66
+    },
+    {
+      "id": "TC_GMAIL_02_FUN_08",
+      "status": "Pass",
+      "errors": [],
+      "duration": 29.644
+    },
+    {
+      "id": "TC_GMAIL_02_FUN_09",
+      "status": "Pass",
+      "errors": [],
+      "duration": 16.765
+    },
+    {
+      "id": "TC_GMAIL_02_NAV_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 3.835
+    },
+    {
+      "id": "TC_GMAIL_02_FUN_10",
+      "status": "Fail",
+      "errors": [
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[@aria-label='Delete' or @data-tooltip='Delete' or @title='Delete' or @alt='Delete' or (normalize-space(text())='Delete' and not(self::button) and not(self::option))])[1] not found",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//button[normalize-space(.)='Delete' or normalize-space(.)='OK'])[last()] not found",
+        "[error] did not match"
+      ],
+      "duration": null
+    },
+    {
+      "id": "TC_GMAIL_03_VIS_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 8.951
+    },
+    {
+      "id": "TC_GMAIL_03_VIS_04",
+      "status": "Pass",
+      "errors": [],
+      "duration": 5.901
+    },
+    {
+      "id": "TC_GMAIL_03_FUN_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 18.39
+    },
+    {
+      "id": "TC_GMAIL_03_VIS_03",
+      "status": "Pass",
+      "errors": [],
+      "duration": 5.782
+    },
+    {
+      "id": "TC_GMAIL_03_VAL_02",
+      "status": "Pass",
+      "errors": [],
+      "duration": 15.149
+    },
+    {
+      "id": "TC_GMAIL_03_VAL_05",
+      "status": "Pass",
+      "errors": [],
+      "duration": 16.513
+    },
+    {
+      "id": "TC_GMAIL_03_FUN_08",
+      "status": "Pass",
+      "errors": [],
+      "duration": 18.476
+    },
+    {
+      "id": "TC_GMAIL_03_NAV_02",
+      "status": "Pass",
+      "errors": [],
+      "duration": 8.125
+    },
+    {
+      "id": "TC_GMAIL_03_NAV_01",
+      "status": "Pass",
+      "errors": [],
+      "duration": 6.794
+    },
+    {
+      "id": "TC_GMAIL_03_FUN_09",
+      "status": "Pass",
+      "errors": [],
+      "duration": 19.704
+    },
+    {
+      "id": "TC_GMAIL_03_FUN_10",
+      "status": "Fail",
+      "errors": [
+        "[error] Timed out after 30000ms",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[@role='menuitem'][contains(.,'Save as new template')] | //*[contains(normalize-space(.),'Save as new template') and not(*[contains(normalize-space(.),'Save as new template')])])[1] not found",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//button[normalize-space(.)='Save'])[last()] not found"
+      ],
+      "duration": null
+    },
+    {
+      "id": "TC_GMAIL_03_VIS_05",
+      "status": "Fail",
+      "errors": [
+        "[error] did not match"
+      ],
+      "duration": null
+    },
+    {
+      "id": "TC_GMAIL_03_FUN_05",
+      "status": "Fail",
+      "errors": [
+        "[error] Timed out after 30000ms",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[@role='menuitem'][contains(.,'Insert template')] | //*[contains(normalize-space(.),'Insert template') and not(*[contains(normalize-space(.),'Insert template')])])[1] not found",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[@role='menuitem'][contains(.,'Insert template')] | //*[contains(normalize-space(.),'Insert template') and not(*[contains(normalize-space(.),'Insert template')])])[1] not found",
+        "[error] Timed out after 30000ms",
+        "[error] Cannot find element",
+        "[error] Element xpath=//*[@role='menuitem'][contains(.,'ASM7_Template')] not found",
+        "[error] did not match"
+      ],
+      "duration": null
+    },
+    {
+      "id": "TC_GMAIL_03_NAV_03",
+      "status": "Pass",
+      "errors": [],
+      "duration": 41.906
+    },
+    {
+      "id": "TC_GMAIL_03_FUN_07",
+      "status": "Pass",
+      "errors": [],
+      "duration": 22.118
+    },
+    {
+      "id": "TC_GMAIL_03_FUN_06",
+      "status": "Pass",
+      "errors": [],
+      "duration": 28.236
+    }
+  ]
+}

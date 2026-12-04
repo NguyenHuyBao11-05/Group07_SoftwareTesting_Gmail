@@ -98,3 +98,15 @@ Sau khi hoàn tất thực thi toàn bộ Test Suite, báo cáo kết quả tổ
 2. Đưa file script cá nhân vào đúng thư mục (`katalon_side/` hoặc `java_selenium/`).
 3. Tạo Pull Request (PR) về branch `dev` và thông báo cho trưởng nhóm review trước khi Merge.
 
+
+
+## ASM10 — Trương Phúc Nên (23130203)
+
+CN1 Inbox/Density/Reading pane; CN2 Signature/General; CN3 Vacation/Templates.
+
+- [Script Katalon Recorder HTML](test-scripts/23130203_TruongPhucNen_TestScripts/README.md)
+- [Test data, 75 test case và 17 kịch bản](test-data/23130203_TruongPhucNen/README.md)
+- [Report và ảnh minh chứng](reports/23130203_TruongPhucNen/README.md)
+- [Automation Test Plan](docs/23130203_TruongPhucNen_AutomationTestPlan.md)
+
+Run 06/11/2026: 57 ca chạy, 50 Pass, 7 Fail; 18 ca Not Run. Suite đóng gói chưa được chạy lại. 10 báo cáo Lab 9 gồm 5 New chờ triage và 5 Deferred, không phải 10 lỗi Gmail đã xác nhận. Các thư mục tài sản cũ được giữ nguyên.
