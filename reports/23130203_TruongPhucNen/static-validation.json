@@ -1,0 +1,45 @@
+{
+  "validated_on": "2026-12-04",
+  "source_ref": "origin/dev @ f3f9829b3be72dcbdca8156c2ace28fdc13fdc86",
+  "suite_checks": {
+    "All_CN123.html": {
+      "cases": 57,
+      "commands": 1249,
+      "commands_match_original": true
+    },
+    "CN1.html": {
+      "cases": 23,
+      "commands": 749,
+      "commands_match_original": true
+    },
+    "CN2.html": {
+      "cases": 18,
+      "commands": 222,
+      "commands_match_original": true
+    },
+    "CN3.html": {
+      "cases": 16,
+      "commands": 278,
+      "commands_match_original": true
+    }
+  },
+  "original_bytes_preserved": true,
+  "historic_screenshots": 57,
+  "lab9_screenshots": 27,
+  "case_count": 75,
+  "scenario_count": 17,
+  "historical_results": {
+    "Pass": 50,
+    "Fail": 7,
+    "Not Run": 18
+  },
+  "lab9_status": {
+    "Deferred": 5,
+    "New": 5
+  },
+  "broken_local_markdown_links": [],
+  "live_rerun_performed": false,
+  "original_report_bytes_preserved": true,
+  "historic_screenshot_bytes_preserved": true,
+  "source_equivalence_rechecked_after_dev_merge": true
+}

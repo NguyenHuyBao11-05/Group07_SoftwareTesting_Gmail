@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>In đậm văn bản. Java Selenium via Groovy.</description>
+ <name>CN5_TC11</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>09e83848-6aec-4704-87f5-186698acb359</testCaseGuid>
+</TestCaseEntity>

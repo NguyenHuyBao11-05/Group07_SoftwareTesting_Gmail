@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Hai nháp độc lập không ghi đè. Java Selenium via Groovy.</description>
+ <name>CN6_TC05</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>7dad8839-a269-4a56-ae45-24868ab4e2bf</testCaseGuid>
+</TestCaseEntity>

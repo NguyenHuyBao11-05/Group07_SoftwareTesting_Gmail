@@ -1,0 +1,94 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_GMAIL_45,Chrome 158.0.8127.107,TS_GMAIL_45 - Run Sequential; browser reuse,,03-12-2026 23:18:40,04-12-2026 00:02:47,44m - 7.277s,PASSED
+,,,,,,,
+Test Cases/00_SETUP_GMAIL,Chrome 158.0.8127.107,Ket noi Gmail qua Chrome 9222; khong gui thu. Java Selenium via Groovy.,,03-12-2026 23:18:40,03-12-2026 23:19:01,21.500s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC01,Chrome 158.0.8127.107,Mở khung soạn đầy đủ. Java Selenium via Groovy.,,03-12-2026 23:19:01,03-12-2026 23:19:53,51.650s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC02,Chrome 158.0.8127.107,Thu nhỏ/phục hồi giữ dữ liệu. Java Selenium via Groovy.,,03-12-2026 23:19:53,03-12-2026 23:20:54,1m - 1.216s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC03,Chrome 158.0.8127.107,Phóng to/thu về giữ Subject. Java Selenium via Groovy.,,03-12-2026 23:20:54,03-12-2026 23:21:55,1m - 0.581s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC04,Chrome 158.0.8127.107,Gửi thư cơ bản tới tài khoản thử. Java Selenium via Groovy.,,03-12-2026 23:21:55,03-12-2026 23:22:29,34.692s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC05,Chrome 158.0.8127.107,Gửi thư với Cc. Java Selenium via Groovy.,,03-12-2026 23:22:29,03-12-2026 23:23:07,37.499s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC06,Chrome 158.0.8127.107,"Gửi Bcc, đối chiếu quyền riêng tư. Java Selenium via Groovy.",,03-12-2026 23:23:07,03-12-2026 23:23:46,39.230s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC07,Chrome 158.0.8127.107,"Gửi đủ To, Cc và Bcc. Java Selenium via Groovy.",,03-12-2026 23:23:46,03-12-2026 23:24:30,43.407s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC08,Chrome 158.0.8127.107,Nhiều người nhận To. Java Selenium via Groovy.,,03-12-2026 23:24:30,03-12-2026 23:25:15,45.254s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC09,Chrome 158.0.8127.107,Để trống người nhận không gửi. Java Selenium via Groovy.,,03-12-2026 23:25:15,03-12-2026 23:26:10,55.025s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC10,Chrome 158.0.8127.107,Chặn To không hợp lệ. Java Selenium via Groovy.,,03-12-2026 23:26:10,03-12-2026 23:27:19,1m - 9.412s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC11,Chrome 158.0.8127.107,Chặn Cc không hợp lệ. Java Selenium via Groovy.,,03-12-2026 23:27:19,03-12-2026 23:28:34,1m - 14.495s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC12,Chrome 158.0.8127.107,Chặn Bcc không hợp lệ. Java Selenium via Groovy.,,03-12-2026 23:28:34,03-12-2026 23:29:48,1m - 14.508s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC13,Chrome 158.0.8127.107,Cảnh báo thiếu tiêu đề – Cancel. Java Selenium via Groovy.,,03-12-2026 23:29:48,03-12-2026 23:30:16,27.241s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC14,Chrome 158.0.8127.107,Cảnh báo email trống – Cancel. Java Selenium via Groovy.,,03-12-2026 23:30:16,03-12-2026 23:30:47,30.919s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC15,Chrome 158.0.8127.107,Trộn email đúng và sai – không gửi. Java Selenium via Groovy.,,03-12-2026 23:30:47,03-12-2026 23:32:08,1m - 21.695s,PASSED
+,,,,,,,
+Test Cases/CN4_Compose_Send/CN4_TC16,Chrome 158.0.8127.107,Double-click Send – kiểm tra thư trùng. Java Selenium via Groovy.,,03-12-2026 23:32:08,03-12-2026 23:32:43,34.388s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC01,Chrome 158.0.8127.107,Tải tệp TXT từ máy tính. Java Selenium via Groovy.,,03-12-2026 23:32:43,03-12-2026 23:33:26,43.021s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC02,Chrome 158.0.8127.107,Tải tệp PDF từ máy tính. Java Selenium via Groovy.,,03-12-2026 23:33:26,03-12-2026 23:34:08,42.480s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC03,Chrome 158.0.8127.107,Tải tệp DOCX từ máy tính. Java Selenium via Groovy.,,03-12-2026 23:34:08,03-12-2026 23:34:51,42.654s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC04,Chrome 158.0.8127.107,Tải tệp ảnh PNG. Java Selenium via Groovy.,,03-12-2026 23:34:51,03-12-2026 23:35:34,42.746s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC05,Chrome 158.0.8127.107,Tải nhiều tệp không mất tệp. Java Selenium via Groovy.,,03-12-2026 23:35:34,03-12-2026 23:36:19,45.278s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC06,Chrome 158.0.8127.107,"Gỡ đúng một tệp, giữ tệp còn lại. Java Selenium via Groovy.",,03-12-2026 23:36:19,03-12-2026 23:37:21,1m - 2.002s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC07,Chrome 158.0.8127.107,Gỡ rồi đính kèm lại cùng tệp. Java Selenium via Groovy.,,03-12-2026 23:37:21,03-12-2026 23:38:09,48.169s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC08,Chrome 158.0.8127.107,Gửi thư đính kèm TXT. Java Selenium via Groovy.,,03-12-2026 23:38:09,03-12-2026 23:38:43,34.448s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC09,Chrome 158.0.8127.107,Tệp 17 MiB: ngưỡng dưới giới hạn. Java Selenium via Groovy.,,03-12-2026 23:38:43,03-12-2026 23:39:26,42.896s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC10,Chrome 158.0.8127.107,Tổng tệp >25 MB – xử lý Drive. Java Selenium via Groovy.,,03-12-2026 23:39:26,03-12-2026 23:40:10,43.448s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC11,Chrome 158.0.8127.107,In đậm văn bản. Java Selenium via Groovy.,,03-12-2026 23:40:10,03-12-2026 23:41:04,54.130s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC12,Chrome 158.0.8127.107,In nghiêng văn bản. Java Selenium via Groovy.,,03-12-2026 23:41:04,03-12-2026 23:41:58,54.033s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC13,Chrome 158.0.8127.107,Gạch chân văn bản. Java Selenium via Groovy.,,03-12-2026 23:41:58,03-12-2026 23:42:52,54.079s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC14,Chrome 158.0.8127.107,Định dạng kết hợp giữ khi lưu nháp. Java Selenium via Groovy.,,03-12-2026 23:42:52,03-12-2026 23:44:10,1m - 18.120s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC15,Chrome 158.0.8127.107,Tên tệp tiếng Việt Unicode. Java Selenium via Groovy.,,03-12-2026 23:44:10,03-12-2026 23:45:29,1m - 18.882s,PASSED
+,,,,,,,
+Test Cases/CN5_Attachments_Formatting/CN5_TC16,Chrome 158.0.8127.107,Đóng/mở nháp vẫn có tệp. Java Selenium via Groovy.,,03-12-2026 23:45:29,03-12-2026 23:46:42,1m - 13.053s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC01,Chrome 158.0.8127.107,Tự động lưu bản nháp. Java Selenium via Groovy.,,03-12-2026 23:46:42,03-12-2026 23:47:56,1m - 14.091s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC02,Chrome 158.0.8127.107,Đóng lưu và mở lại nháp. Java Selenium via Groovy.,,03-12-2026 23:47:56,03-12-2026 23:49:23,1m - 27.130s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC03,Chrome 158.0.8127.107,Nháp chỉ có tiêu đề. Java Selenium via Groovy.,,03-12-2026 23:49:23,03-12-2026 23:50:35,1m - 11.336s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC04,Chrome 158.0.8127.107,Sửa nháp – refresh không mất mới. Java Selenium via Groovy.,,03-12-2026 23:50:35,03-12-2026 23:52:19,1m - 44.766s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC05,Chrome 158.0.8127.107,Hai nháp độc lập không ghi đè. Java Selenium via Groovy.,,03-12-2026 23:52:19,03-12-2026 23:54:36,2m - 16.724s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC06,Chrome 158.0.8127.107,Gửi thư từ Drafts. Java Selenium via Groovy.,,03-12-2026 23:54:36,03-12-2026 23:55:41,1m - 5.214s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC07,Chrome 158.0.8127.107,Draft đã gửi không nằm ở Drafts. Java Selenium via Groovy.,,03-12-2026 23:55:41,03-12-2026 23:56:47,1m - 5.729s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC08,Chrome 158.0.8127.107,Xóa nháp không còn trong Drafts. Java Selenium via Groovy.,,03-12-2026 23:56:47,03-12-2026 23:57:05,17.484s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC09,Chrome 158.0.8127.107,Hủy nháp và refresh không tái xuất hiện. Java Selenium via Groovy.,,03-12-2026 23:57:05,03-12-2026 23:57:52,46.873s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC10,Chrome 158.0.8127.107,Nháp được giữ sau Refresh. Java Selenium via Groovy.,,03-12-2026 23:57:52,03-12-2026 23:59:28,1m - 36.679s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC11,Chrome 158.0.8127.107,Đóng khung rỗng không tạo nháp. Java Selenium via Groovy.,,03-12-2026 23:59:28,04-12-2026 00:00:08,39.673s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC12,Chrome 158.0.8127.107,Thu nhỏ không mất trạng thái nháp. Java Selenium via Groovy.,,04-12-2026 00:00:08,04-12-2026 00:01:31,1m - 23.344s,PASSED
+,,,,,,,
+Test Cases/CN6_Drafts_Lifecycle/CN6_TC13,Chrome 158.0.8127.107,Nháp vẫn giữ tệp TXT. Java Selenium via Groovy.,,04-12-2026 00:01:31,04-12-2026 00:02:47,1m - 15.631s,PASSED

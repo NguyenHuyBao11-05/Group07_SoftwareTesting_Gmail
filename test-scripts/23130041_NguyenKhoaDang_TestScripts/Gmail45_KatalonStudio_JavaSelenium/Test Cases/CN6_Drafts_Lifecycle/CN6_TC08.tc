@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Xóa nháp không còn trong Drafts. Java Selenium via Groovy.</description>
+ <name>CN6_TC08</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>d9eb8661-f926-4431-ae54-be85f20da195</testCaseGuid>
+</TestCaseEntity>

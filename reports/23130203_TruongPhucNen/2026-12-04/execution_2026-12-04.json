@@ -1,0 +1,760 @@
+{
+  "run_id": "2026-12-04_065924_PST",
+  "source": "Execution_2026-12-04_original.html",
+  "date": "2026-12-04",
+  "timezone": "America/Los_Angeles",
+  "start": "06:59:24 PST",
+  "end": "07:38:08 PST",
+  "elapsed_seconds": 2323.979,
+  "tool": "Katalon Recorder 7.1.0",
+  "browser": "Edge Chromium 158.0",
+  "os": "Windows 10 (reported by Recorder)",
+  "designed": 75,
+  "executed": 57,
+  "passed": 43,
+  "failed": 14,
+  "not_run": 18,
+  "results": [
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_VIS_01",
+      "title": "Kiem tra cac lua chon Density hien thi trong Quick settings",
+      "errors": [],
+      "times": [
+        1796396364375,
+        1796396369342
+      ],
+      "status": "Pass",
+      "duration_seconds": 4.967
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_VIS_02",
+      "title": "Kiem tra giao dien lua chon Inbox type",
+      "errors": [],
+      "times": [
+        1796396370001,
+        1796396379439
+      ],
+      "status": "Pass",
+      "duration_seconds": 9.438
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_VIS_03",
+      "title": "Kiem tra khu vuc Reading pane trong Quick settings",
+      "errors": [],
+      "times": [
+        1796396380164,
+        1796396387975
+      ],
+      "status": "Pass",
+      "duration_seconds": 7.811
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_VIS_04",
+      "title": "Kiem tra bo cuc danh sach thu sau khi doi Density",
+      "errors": [],
+      "times": [
+        1796396388874,
+        1796396417012
+      ],
+      "status": "Pass",
+      "duration_seconds": 28.138
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_VIS_05",
+      "title": "Kiem tra bo cuc Reading pane ben phai va phia duoi",
+      "errors": [
+        "[error] Actual value 'false' did not match 'true'"
+      ],
+      "times": [
+        1796396417856
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_VAL_01",
+      "title": "Kiem tra cac muc Density hop le (phan vung tuong duong)",
+      "errors": [],
+      "times": [
+        1796396455960,
+        1796396509359
+      ],
+      "status": "Pass",
+      "duration_seconds": 53.399
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_VAL_02",
+      "title": "Kiem tra bien giua mat do thua nhat va day nhat",
+      "errors": [],
+      "times": [
+        1796396510321,
+        1796396564809
+      ],
+      "status": "Pass",
+      "duration_seconds": 54.488
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_VAL_05",
+      "title": "Kiem tra trang thai don nhat cua Density sau khi doi nhieu lan",
+      "errors": [],
+      "times": [
+        1796396565742,
+        1796396620941
+      ],
+      "status": "Pass",
+      "duration_seconds": 55.199
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_01",
+      "title": "Doi Density sang Default",
+      "errors": [],
+      "times": [
+        1796396621647,
+        1796396653046
+      ],
+      "status": "Pass",
+      "duration_seconds": 31.399
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_02",
+      "title": "Doi Density sang Comfortable",
+      "errors": [],
+      "times": [
+        1796396653936,
+        1796396701765
+      ],
+      "status": "Pass",
+      "duration_seconds": 47.829
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_03",
+      "title": "Doi Density sang Compact",
+      "errors": [],
+      "times": [
+        1796396702670,
+        1796396747077
+      ],
+      "status": "Pass",
+      "duration_seconds": 44.407
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_04",
+      "title": "Chuyen Inbox type sang Unread first",
+      "errors": [],
+      "times": [
+        1796396747983,
+        1796396786333
+      ],
+      "status": "Pass",
+      "duration_seconds": 38.35
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_05",
+      "title": "Chuyen Inbox type sang Important first",
+      "errors": [],
+      "times": [
+        1796396787024,
+        1796396813344
+      ],
+      "status": "Pass",
+      "duration_seconds": 26.32
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_06",
+      "title": "Chuyen Inbox type sang Starred first",
+      "errors": [],
+      "times": [
+        1796396814053,
+        1796396839847
+      ],
+      "status": "Pass",
+      "duration_seconds": 25.794
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_07",
+      "title": "Chuyen Inbox type ve Default",
+      "errors": [],
+      "times": [
+        1796396840578,
+        1796396870195
+      ],
+      "status": "Pass",
+      "duration_seconds": 29.617
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_08",
+      "title": "Bat Reading pane o ben phai",
+      "errors": [],
+      "times": [
+        1796396871213,
+        1796396902266
+      ],
+      "status": "Pass",
+      "duration_seconds": 31.053
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_09",
+      "title": "Doi Reading pane tu ben phai xuong phia duoi",
+      "errors": [
+        "[error] Actual value 'false' did not match 'true'"
+      ],
+      "times": [
+        1796396903311
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_FUN_10",
+      "title": "Tat Reading pane (No split)",
+      "errors": [],
+      "times": [
+        1796396950263,
+        1796396979994
+      ],
+      "status": "Pass",
+      "duration_seconds": 29.731
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_NAV_01",
+      "title": "Kiem tra cau hinh Density duoc giu sau khi tai lai trang",
+      "errors": [],
+      "times": [
+        1796396980862,
+        1796397008851
+      ],
+      "status": "Pass",
+      "duration_seconds": 27.989
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_NAV_02",
+      "title": "Kiem tra Inbox type duoc giu sau khi tai lai trang",
+      "errors": [],
+      "times": [
+        1796397009597,
+        1796397036493
+      ],
+      "status": "Pass",
+      "duration_seconds": 26.896
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_NAV_03",
+      "title": "Kiem tra Reading pane duoc giu sau khi tai lai trang",
+      "errors": [],
+      "times": [
+        1796397037243,
+        1796397064238
+      ],
+      "status": "Pass",
+      "duration_seconds": 26.995
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_NAV_04",
+      "title": "Kiem tra cau hinh sau khi roi Gmail va mo lai",
+      "errors": [
+        "[error] Actual value 'false' did not match 'true'"
+      ],
+      "times": [
+        1796397065265
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_01_EXC_01",
+      "title": "Kiem tra tiep tuc dung Inbox sau khi thay doi nhieu cai dat lien tiep",
+      "errors": [],
+      "times": [
+        1796397114736,
+        1796397273283
+      ],
+      "status": "Pass",
+      "duration_seconds": 158.547
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_VIS_03",
+      "title": "Kiem tra giao dien cac muc chinh trong tab General",
+      "errors": [],
+      "times": [
+        1796397275431,
+        1796397295319
+      ],
+      "status": "Pass",
+      "duration_seconds": 19.888
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_VIS_04",
+      "title": "Kiem tra khung xem truoc Default text style",
+      "errors": [],
+      "times": [
+        1796397297421,
+        1796397313537
+      ],
+      "status": "Pass",
+      "duration_seconds": 16.116
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_VIS_05",
+      "title": "Kiem tra nut Save Changes va Cancel o cuoi trang Settings",
+      "errors": [],
+      "times": [
+        1796397314341,
+        1796397329301
+      ],
+      "status": "Pass",
+      "duration_seconds": 14.96
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_VAL_02",
+      "title": "Kiem tra tao chu ky voi ten rong",
+      "errors": [],
+      "times": [
+        1796397331394,
+        1796397357301
+      ],
+      "status": "Pass",
+      "duration_seconds": 25.907
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_VAL_03",
+      "title": "Kiem tra danh sach gia tri cua Maximum page size",
+      "errors": [],
+      "times": [
+        1796397359416,
+        1796397385297
+      ],
+      "status": "Pass",
+      "duration_seconds": 25.881
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_VAL_04",
+      "title": "Kiem tra danh sach gia tri cua Undo Send cancellation period",
+      "errors": [],
+      "times": [
+        1796397387421,
+        1796397409312
+      ],
+      "status": "Pass",
+      "duration_seconds": 21.891
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_FUN_01",
+      "title": "Tao chu ky moi ASM7_Test",
+      "errors": [
+        "[error] did not match",
+        "[error] did not match"
+      ],
+      "times": [
+        1796397411456
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_VIS_01",
+      "title": "Kiem tra giao dien muc Signature trong Settings &gt; General",
+      "errors": [],
+      "times": [
+        1796397470434,
+        1796397490537
+      ],
+      "status": "Pass",
+      "duration_seconds": 20.103
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_FUN_02",
+      "title": "Chinh sua noi dung chu ky da tao",
+      "errors": [
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[not(self::option) and contains(normalize-space(.),'ASM7_Test') and not(*[contains(normalize-space(.),'ASM7_Test')])])[1] not found",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[not(self::option) and contains(normalize-space(.),'ASM7_Test') and not(*[contains(normalize-space(.),'ASM7_Test')])])[1] not found",
+        "[error] did not match"
+      ],
+      "times": [
+        1796397492433
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_FUN_03",
+      "title": "Dat chu ky mac dinh cho thu moi",
+      "errors": [
+        "[error] Option with label 'ASM7_Test' not found",
+        "[error] Timed out after 30000ms",
+        "[error] did not match"
+      ],
+      "times": [
+        1796397537977
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_VIS_02",
+      "title": "Kiem tra hien thi chu ky trong cua so soan thu",
+      "errors": [
+        "[error] Timed out after 30000ms",
+        "[error] did not match",
+        "[error] did not match"
+      ],
+      "times": [
+        1796397596605
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_VAL_05",
+      "title": "Kiem tra chu ky chua tieng Viet co dau va ky tu dac biet",
+      "errors": [
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[not(self::option) and contains(normalize-space(.),'ASM7_Test') and not(*[contains(normalize-space(.),'ASM7_Test')])])[1] not found",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[not(self::option) and contains(normalize-space(.),'ASM7_Test') and not(*[contains(normalize-space(.),'ASM7_Test')])])[1] not found",
+        "[error] did not match",
+        "[error] did not match"
+      ],
+      "times": [
+        1796397646018
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_NAV_04",
+      "title": "Kiem tra cau hinh chu ky duoc giu sau khi tai lai trang",
+      "errors": [
+        "[error] did not match"
+      ],
+      "times": [
+        1796397695948
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_NAV_02",
+      "title": "Kiem tra bam Cancel khi dang sua chu ky (chua luu)",
+      "errors": [
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[not(self::option) and contains(normalize-space(.),'ASM7_Test') and not(*[contains(normalize-space(.),'ASM7_Test')])])[1] not found",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[not(self::option) and contains(normalize-space(.),'ASM7_Test') and not(*[contains(normalize-space(.),'ASM7_Test')])])[1] not found"
+      ],
+      "times": [
+        1796397716662
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_FUN_08",
+      "title": "Doi Maximum page size sang 25",
+      "errors": [],
+      "times": [
+        1796397764831,
+        1796397833064
+      ],
+      "status": "Pass",
+      "duration_seconds": 68.233
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_FUN_09",
+      "title": "Bat Undo Send voi thoi gian huy 30 giay",
+      "errors": [],
+      "times": [
+        1796397834290,
+        1796397874279
+      ],
+      "status": "Pass",
+      "duration_seconds": 39.989
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_NAV_01",
+      "title": "Kiem tra truy cap truc tiep Settings &gt; General bang URL",
+      "errors": [],
+      "times": [
+        1796397875383,
+        1796397885979
+      ],
+      "status": "Pass",
+      "duration_seconds": 10.596
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_02_FUN_10",
+      "title": "Xoa chu ky ASM7_Test",
+      "errors": [
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[not(self::option) and contains(normalize-space(.),'ASM7_Test') and not(*[contains(normalize-space(.),'ASM7_Test')])])[1] not found",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[@aria-label='Delete' or @data-tooltip='Delete' or @title='Delete' or @alt='Delete' or (normalize-space(text())='Delete' and not(self::button) and not(self::option))])[1] not found",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//button[normalize-space(.)='Delete' or normalize-space(.)='OK'])[last()] not found"
+      ],
+      "times": [
+        1796397887197
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_VIS_01",
+      "title": "Kiem tra giao dien muc Vacation responder",
+      "errors": [],
+      "times": [
+        1796397943432,
+        1796397964074
+      ],
+      "status": "Pass",
+      "duration_seconds": 20.642
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_VIS_04",
+      "title": "Kiem tra giao dien muc Templates trong tab Advanced",
+      "errors": [],
+      "times": [
+        1796397964958,
+        1796397977201
+      ],
+      "status": "Pass",
+      "duration_seconds": 12.243
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_FUN_01",
+      "title": "Bat Vacation responder voi day du thong tin",
+      "errors": [],
+      "times": [
+        1796397978414,
+        1796398018613
+      ],
+      "status": "Pass",
+      "duration_seconds": 40.199
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_VIS_03",
+      "title": "Kiem tra banner thong bao khi Vacation responder dang bat",
+      "errors": [],
+      "times": [
+        1796398019840,
+        1796398036441
+      ],
+      "status": "Pass",
+      "duration_seconds": 16.601
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_VAL_02",
+      "title": "Kiem tra bo trong Last day (truong tuy chon)",
+      "errors": [],
+      "times": [
+        1796398037625,
+        1796398069146
+      ],
+      "status": "Pass",
+      "duration_seconds": 31.521
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_VAL_05",
+      "title": "Kiem tra Subject chua tieng Viet co dau va emoji",
+      "errors": [],
+      "times": [
+        1796398070266,
+        1796398097049
+      ],
+      "status": "Pass",
+      "duration_seconds": 26.783
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_FUN_08",
+      "title": "Chinh sua Subject khi responder dang bat",
+      "errors": [],
+      "times": [
+        1796398098037,
+        1796398134506
+      ],
+      "status": "Pass",
+      "duration_seconds": 36.469
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_NAV_02",
+      "title": "Kiem tra cau hinh Vacation responder duoc giu sau khi tai lai trang",
+      "errors": [],
+      "times": [
+        1796398135334,
+        1796398154437
+      ],
+      "status": "Pass",
+      "duration_seconds": 19.103
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_NAV_01",
+      "title": "Kiem tra dieu huong giua tab General va tab Advanced",
+      "errors": [],
+      "times": [
+        1796398155646,
+        1796398170823
+      ],
+      "status": "Pass",
+      "duration_seconds": 15.177
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_FUN_09",
+      "title": "Bat tinh nang Templates",
+      "errors": [],
+      "times": [
+        1796398171739,
+        1796398206062
+      ],
+      "status": "Pass",
+      "duration_seconds": 34.323
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_FUN_10",
+      "title": "Luu thu nhap thanh template moi",
+      "errors": [
+        "[error] Element is not currently interactable and may not be manipulated",
+        "[error] Timed out after 30000ms",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[@role='menuitem'][contains(.,'Save as new template')] | //*[contains(normalize-space(.),'Save as new template') and not(*[contains(normalize-space(.),'Save as new template')])])[1] not found",
+        "[error] Element is not currently interactable and may not be manipulated",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//button[normalize-space(.)='Save'])[last()] not found"
+      ],
+      "times": [
+        1796398207456
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_VIS_05",
+      "title": "Kiem tra menu Templates trong cua so Compose khi da bat",
+      "errors": [
+        "[error] did not match"
+      ],
+      "times": [
+        1796398320161
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_FUN_05",
+      "title": "Chen template vao thu moi",
+      "errors": [
+        "[error] Timed out after 30000ms",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[@role='menuitem'][contains(.,'Insert template')] | //*[contains(normalize-space(.),'Insert template') and not(*[contains(normalize-space(.),'Insert template')])])[1] not found",
+        "[error] Cannot find element",
+        "[error] Element xpath=(//*[@role='menuitem'][contains(.,'Insert template')] | //*[contains(normalize-space(.),'Insert template') and not(*[contains(normalize-space(.),'Insert template')])])[1] not found",
+        "[error] Timed out after 30000ms",
+        "[error] Cannot find element",
+        "[error] Element xpath=//*[@role='menuitem'][contains(.,'ASM7_Template')] not found",
+        "[error] did not match"
+      ],
+      "times": [
+        1796398353297
+      ],
+      "status": "Fail",
+      "duration_seconds": null
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_NAV_03",
+      "title": "Kiem tra tat roi bat lai Templates",
+      "errors": [],
+      "times": [
+        1796398497202,
+        1796398591028
+      ],
+      "status": "Pass",
+      "duration_seconds": 93.826
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_FUN_07",
+      "title": "Ket thuc responder bang lien ket End now tren banner",
+      "errors": [],
+      "times": [
+        1796398592266,
+        1796398632708
+      ],
+      "status": "Pass",
+      "duration_seconds": 40.442
+    },
+    {
+      "suite": "All_CN123",
+      "id": "TC_GMAIL_03_FUN_06",
+      "title": "Tat Vacation responder trong Settings",
+      "errors": [],
+      "times": [
+        1796398633756,
+        1796398688354
+      ],
+      "status": "Pass",
+      "duration_seconds": 54.598
+    }
+  ],
+  "screenshots": [
+    {
+      "test_id": "TC_GMAIL_02_FUN_03",
+      "file": "failure_screenshots/TC_GMAIL_02_FUN_03_09.png"
+    }
+  ],
+  "note": "Fail describes automation result, not a confirmed Gmail product defect. Embedded screenshots exported directly by Katalon are preserved unmodified."
+}

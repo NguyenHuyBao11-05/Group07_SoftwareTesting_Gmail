@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Tải tệp PDF từ máy tính. Java Selenium via Groovy.</description>
+ <name>CN5_TC02</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>8cc8d36e-c1aa-4dbe-b57e-3db6019415fb</testCaseGuid>
+</TestCaseEntity>
