@@ -1,0 +1,176 @@
+[
+  {
+    "id": "TC_GMAIL_01_VAL_03",
+    "title": "Kiểm tra Inbox type chỉ nhận lựa chọn được cung cấp",
+    "precondition": "Quick settings khả dụng.",
+    "status": "Pass",
+    "evidence": [
+      "CN1_VAL03_fixed_inbox_type_options.png",
+      "CN1_VAL04_reading_pane_available.png"
+    ],
+    "reason": "Inbox type exposes six radio options, no editable free-text input; selected Important first and restored Default."
+  },
+  {
+    "id": "TC_GMAIL_01_VAL_04",
+    "title": "Kiểm tra tùy chọn Reading pane không khả dụng",
+    "precondition": "Tài khoản/giao diện không hiển thị Reading pane.",
+    "status": "Blocked",
+    "evidence": [
+      "CN1_VAL04_reading_pane_available.png"
+    ],
+    "reason": "Required environment without Reading pane is unavailable: this account exposes No split / Right / Below. This is unmet precondition, not product failure."
+  },
+  {
+    "id": "TC_GMAIL_02_VAL_01",
+    "title": "Kiểm tra giới hạn độ dài chữ ký (biên khoảng 10.000 ký tự)",
+    "precondition": "Đang ở Settings > tab General. Đã có 1 chữ ký để chỉnh sửa.",
+    "status": "Fail",
+    "evidence": [
+      "CN2_VAL01_10500_before_save.png",
+      "CN2_VAL01_10500_persisted.png"
+    ],
+    "reason": "10500 ASCII characters persisted; exceeds documented 10000. Lower boundaries not yet executed."
+  },
+  {
+    "id": "TC_GMAIL_02_FUN_04",
+    "title": "Kiểm tra dùng chữ ký riêng cho thư trả lời/chuyển tiếp",
+    "precondition": "Có 2 chữ ký; Inbox có 1 email để trả lời.",
+    "status": "Pending",
+    "evidence": [],
+    "reason": ""
+  },
+  {
+    "id": "TC_GMAIL_02_FUN_05",
+    "title": "Kiểm tra chèn/đổi chữ ký bằng nút Insert signature trong Compose",
+    "precondition": "Có ít nhất 2 chữ ký.",
+    "status": "Pass",
+    "evidence": [
+      "CN2_FUN05_before_switch.png",
+      "CN2_FUN05_switched_no_duplicate.png"
+    ],
+    "reason": "Switch from ASM7_Test to LAB9-CONCURRENT-A2 replaced old signature with LAB9 body A2, no duplicate."
+  },
+  {
+    "id": "TC_GMAIL_02_FUN_06",
+    "title": "Kiểm tra định dạng chữ ký (đậm, màu chữ, hyperlink)",
+    "precondition": "Đã có chữ ký 'ASM7_Test'.",
+    "status": "Pending",
+    "evidence": [],
+    "reason": ""
+  },
+  {
+    "id": "TC_GMAIL_02_FUN_07",
+    "title": "Kiểm tra chèn hình ảnh vào chữ ký",
+    "precondition": "Đã có chữ ký 'ASM7_Test'; máy có file logo.png nhỏ.",
+    "status": "Blocked",
+    "evidence": [
+      "CN2_FUN07_native_picker_blocked.png"
+    ],
+    "reason": "Upload picker opened, but Windows Open dialog was not targetable by Computer Use. File-name entry had no effect; tool reported non-target window. Upload and saved-image verification not completed."
+  },
+  {
+    "id": "TC_GMAIL_02_NAV_03",
+    "title": "Kiểm tra điều hướng Compose > Insert signature > Manage signatures",
+    "precondition": "Đang ở Hộp thư đến.",
+    "status": "Pass",
+    "evidence": [
+      "CN2_NAV03_manage_keeps_draft.png"
+    ],
+    "reason": "Compose > Insert signature > Manage signatures opened General while keeping draft and body."
+  },
+  {
+    "id": "TC_GMAIL_02_EXC_01",
+    "title": "Kiểm tra ngoại lệ: mất kết nối mạng khi bấm Save Changes",
+    "precondition": "Đã sửa nội dung chữ ký nhưng chưa lưu.",
+    "status": "Pending",
+    "evidence": [],
+    "reason": ""
+  },
+  {
+    "id": "TC_GMAIL_03_VIS_02",
+    "title": "Kiểm tra date picker của ô First day",
+    "precondition": "Đang ở Settings > tab General. Đã chọn 'Vacation responder on'.",
+    "status": "Pass",
+    "evidence": [
+      "CN3_VIS02_first_day_calendar.png",
+      "CN3_VIS02_first_day_selected.png"
+    ],
+    "reason": "Calendar displayed December 2026 with day 4 highlighted; selecting day 10 updated First day."
+  },
+  {
+    "id": "TC_GMAIL_03_VAL_01",
+    "title": "Kiểm tra bắt lỗi Last day trước First day",
+    "precondition": "Đang ở Settings > tab General. Đã chọn 'Vacation responder on'.",
+    "status": "Fail",
+    "evidence": [
+      "CN3_VIS02_first_day_selected.png",
+      "DEF01_CN3_VAL01_last_before_first_result.png"
+    ],
+    "reason": "Against existing expected rejection: First Dec10, Last selected Dec9; UI automatically adjusted both to Dec9, no warning. Product oracle for rejecting rather than normalizing not established."
+  },
+  {
+    "id": "TC_GMAIL_03_VAL_03",
+    "title": "Kiểm tra bắt lỗi để trống nội dung Message",
+    "precondition": "Đang ở Settings > tab General. Đã chọn 'Vacation responder on'.",
+    "status": "Fail",
+    "evidence": [
+      "CN3_VAL03_empty_message_before_save.png",
+      "CN3_VAL03_empty_message_persisted.png"
+    ],
+    "reason": "Against existing expected rejection: responder On with future Dec9 and empty Message saved and retained. Mandatory Message requirement not established; not a confirmed product bug."
+  },
+  {
+    "id": "TC_GMAIL_03_VAL_04",
+    "title": "Kiểm tra nhập sai định dạng ngày ở ô First day",
+    "precondition": "Đang ở Settings > tab General. Đã chọn 'Vacation responder on'.",
+    "status": "Pass",
+    "evidence": [
+      "CN3_VAL04_invalid_date_input.png",
+      "CN3_VAL04_invalid_date_after_blur.png"
+    ],
+    "reason": "invalid-date reverted to previous valid December 9, 2026 on blur; invalid value not retained."
+  },
+  {
+    "id": "TC_GMAIL_03_FUN_02",
+    "title": "Kiểm tra tự động trả lời người gửi lần đầu",
+    "precondition": "Responder đang on; có tài khoản B chưa gửi thư cho A trong 4 ngày qua.",
+    "status": "Pending",
+    "evidence": [],
+    "reason": ""
+  },
+  {
+    "id": "TC_GMAIL_03_FUN_03",
+    "title": "Kiểm tra không trả lời lặp lại cho cùng người gửi",
+    "precondition": "Tài khoản B đã nhận auto-reply từ A.",
+    "status": "Pending",
+    "evidence": [],
+    "reason": ""
+  },
+  {
+    "id": "TC_GMAIL_03_FUN_04",
+    "title": "Kiểm tra chỉ trả lời người có trong Danh bạ (Contacts)",
+    "precondition": "C có trong Contacts của A, D không có; responder đang on.",
+    "status": "Pending",
+    "evidence": [],
+    "reason": ""
+  },
+  {
+    "id": "TC_GMAIL_03_NAV_04",
+    "title": "Kiểm tra menu Templates trong Compose toàn màn hình/pop-out",
+    "precondition": "Templates đã Enable.",
+    "status": "Pass",
+    "evidence": [
+      "CN3_VIS05_NAV04_templates_menu_fullscreen.png",
+      "CN3_FUN05_template_inserted_fullscreen.png"
+    ],
+    "reason": "Manual retest: template inserted successfully in full screen compose."
+  },
+  {
+    "id": "TC_GMAIL_03_EXC_01",
+    "title": "Kiểm tra ngoại lệ: mất kết nối mạng khi lưu Vacation responder",
+    "precondition": "Đã nhập Subject và Message nhưng chưa lưu.",
+    "status": "Pending",
+    "evidence": [],
+    "reason": ""
+  }
+]

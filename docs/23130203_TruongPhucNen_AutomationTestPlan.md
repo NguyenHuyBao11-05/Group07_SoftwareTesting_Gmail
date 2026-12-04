@@ -43,3 +43,8 @@ Run lịch sử 06/11/2026: 57 đã chạy, 50 Pass, 7 Fail; 18/75 chưa chạy.
 ## Cập nhật run 04/12/2026
 
 Suite CN1–3 đã chạy lại: **57 ca, 43 Pass, 14 Fail; 18/75 Not Run**. Các phát biểu “chưa chạy lại” ở phần đóng gói bên trên mô tả thời điểm trước run này. Report 06/11 giữ làm lịch sử. [Report mới](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04/README.md) · [Ảnh kết quả](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/tree/codex/23130203-lab10-cn123/screenshots/23130203_TruongPhucNen/2026-12-04). Chưa kết luận các automation Fail là lỗi Gmail; chưa chạy tích hợp toàn nhóm.
+
+
+## Retest incremental 04/12/2026
+
+[Report retest và ảnh mới](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/codex/23130203-lab10-cn123/reports/23130203_TruongPhucNen/2026-12-04-retest/README.md). Pass: 61, Blocked: 2, Fail: 5, Not Run: 7. Manual và automation được phân biệt; 10 báo cáo Lab 9 được đánh giá lại thành 1 New/9 Deferred; thêm 1 phát hiện về giới hạn chữ ký. Công việc còn thiếu ghi trong report.

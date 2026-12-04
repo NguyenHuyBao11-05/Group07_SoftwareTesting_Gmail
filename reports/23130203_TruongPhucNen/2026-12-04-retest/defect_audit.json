@@ -1,0 +1,138 @@
+[
+  {
+    "id": "DEF_23130203_01",
+    "title": "Chọn ngày kết thúc sớm hơn làm Gmail tự đổi ngày bắt đầu",
+    "previous_status": "Deferred",
+    "reproduction": "First day và Last day cùng thành 02/12/2026, không thấy cảnh báo. Đã có cặp ảnh tái hiện ngày 03/12.",
+    "oracle_assessment": "Requires product specification or repeatable data-loss invariant; do not count as confirmed merely because expected differs from actual.",
+    "next_check": "Repeat relevant UI flow and distinguish pre-save observation from persisted state",
+    "status": "Deferred",
+    "retest": "Against existing expected rejection: First Dec10, Last selected Dec9; UI automatically adjusted both to Dec9, no warning. Product oracle for rejecting rather than normalizing not established.",
+    "evidence": [
+      "CN3_VIS02_first_day_selected.png",
+      "DEF01_CN3_VAL01_last_before_first_result.png"
+    ]
+  },
+  {
+    "id": "DEF_23130203_02",
+    "title": "Gmail chấp nhận tên chữ ký chỉ chứa ký tự vô hình",
+    "previous_status": "New",
+    "reproduction": "Hộp thoại đóng. Một dòng chữ ký trông trống xuất hiện với nút Edit signature name và Delete signature. Save Changes khả dụng.",
+    "oracle_assessment": "Reviewed existing pre-save evidence only. Zero-width name accepted visually; no verified requirement forbids such names, and persistence with nonempty body was not retested. Do not count as confirmed.",
+    "next_check": "Repeat relevant UI flow and distinguish pre-save observation from persisted state",
+    "status": "Deferred",
+    "retest": "Reviewed existing pre-save evidence only. Zero-width name accepted visually; no verified requirement forbids such names, and persistence with nonempty body was not retested. Do not count as confirmed.",
+    "evidence_source": "Previous 2026-12-03 evidence; not a new execution"
+  },
+  {
+    "id": "DEF_23130203_03",
+    "title": "Tích Last day tự chuyển Vacation responder từ Off sang On",
+    "previous_status": "Deferred",
+    "reproduction": "On được chọn tự động; Last day điền 10/12/2026 và Save Changes khả dụng. Quan sát trước khi lưu, theo ảnh DEF03_before/after.",
+    "oracle_assessment": "Requires product specification or repeatable data-loss invariant; do not count as confirmed merely because expected differs from actual.",
+    "next_check": "Repeat relevant UI flow and distinguish pre-save observation from persisted state",
+    "status": "Deferred",
+    "retest": "Off changed to On upon checking Last day, before Save. Reproduced again. Auto-enable during edit may be intentional; requirement absent.",
+    "evidence": [
+      "DEF03_off_before_checkbox.png",
+      "DEF03_after_checkbox_before_save.png"
+    ]
+  },
+  {
+    "id": "DEF_23130203_04",
+    "title": "Hai tên chữ ký tương đương Unicode được tạo thành hai mục",
+    "previous_status": "New",
+    "reproduction": "Gmail thêm hai mục chữ ký có cùng tên hiển thị. Save Changes khả dụng.",
+    "oracle_assessment": "Reviewed existing pre-save NFC/NFD evidence only. Visually equal names are different code-point sequences; no verified normalization/uniqueness requirement. Persistence not freshly retested.",
+    "next_check": "Repeat relevant UI flow and distinguish pre-save observation from persisted state",
+    "status": "Deferred",
+    "retest": "Reviewed existing pre-save NFC/NFD evidence only. Visually equal names are different code-point sequences; no verified normalization/uniqueness requirement. Persistence not freshly retested.",
+    "evidence_source": "Previous 2026-12-03 evidence; not a new execution"
+  },
+  {
+    "id": "DEF_23130203_05",
+    "title": "Hoàn tác chèn mẫu chỉ xóa phần nội dung và giữ tiêu đề",
+    "previous_status": "Deferred",
+    "reproduction": "Message Body trống nhưng Subject vẫn là LAB9-EMPTY-TEMPLATE. Kết quả tương tự khi con trỏ ở phần nội dung.",
+    "oracle_assessment": "Per-field undo behavior; requirement for transaction-wide subject/body undo not established.",
+    "next_check": "Repeat relevant UI flow and distinguish pre-save observation from persisted state",
+    "status": "Deferred",
+    "retest": "Reproduced with ASM7_Template: Ctrl+Z removes inserted body but retains template subject and pre-existing signature.",
+    "evidence": [
+      "CN3_FUN05_template_inserted_fullscreen.png",
+      "DEF05_undo_template_body_subject.png"
+    ]
+  },
+  {
+    "id": "DEF_23130203_06",
+    "title": "Bộ đếm Inbox đổi phạm vi khi chọn Important first",
+    "previous_status": "Deferred",
+    "reproduction": "Counter đổi 572 → 56 → 572 khi đổi Inbox type. Có ảnh trước/sau/phục hồi. Chưa xác nhận ý nghĩa counter ở từng loại Inbox.",
+    "oracle_assessment": "Requires product specification or repeatable data-loss invariant; do not count as confirmed merely because expected differs from actual.",
+    "next_check": "Repeat relevant UI flow and distinguish pre-save observation from persisted state",
+    "status": "Deferred",
+    "retest": "Repeated Important first: Inbox unread 572 to 56; Default restored to 572. No mailbox deletion observed. Official help says Important first splits Important and Everything else; invariant that sidebar must retain identical scope not established.",
+    "evidence": [
+      "DEF06_important_first_counter_retest.png",
+      "CN1_VAL04_reading_pane_available.png"
+    ],
+    "source": "https://support.google.com/mail/answer/18522?hl=en"
+  },
+  {
+    "id": "DEF_23130203_07",
+    "title": "Bật lại khung đọc làm mất thư đang xem",
+    "previous_status": "Deferred",
+    "reproduction": "Khung dọc trở lại nhưng hiện No conversations selected. Phải chọn lại thư.",
+    "oracle_assessment": "Reviewed previous two-toggle evidence: selection cleared when reading pane re-enabled. No verified requirement to retain selection across layout toggles; not freshly repeated in this retest.",
+    "next_check": "Repeat relevant UI flow and distinguish pre-save observation from persisted state",
+    "status": "Deferred",
+    "retest": "Reviewed previous two-toggle evidence: selection cleared when reading pane re-enabled. No verified requirement to retain selection across layout toggles; not freshly repeated in this retest.",
+    "evidence_source": "Previous 2026-12-03 evidence; not a new execution"
+  },
+  {
+    "id": "DEF_23130203_08",
+    "title": "Chấp nhận hyperlink https:// thiếu hostname trong chữ ký",
+    "previous_status": "New",
+    "reproduction": "Hộp thoại đóng và liên kết được tạo. Popup hiển thị Go to link: https://. Quan sát lặp lại 2 lần.",
+    "oracle_assessment": "Pre-save acceptance reproduced; persisted target differs. Need valid-URL requirement and precise post-save anchor handling; do not report persisted https:// as confirmed.",
+    "next_check": "Repeat relevant UI flow and distinguish pre-save observation from persisted state",
+    "status": "Deferred",
+    "retest": "https:// accepted in edit popup before Save; after Save new Compose signature remained bold/red but Go to link target was blank, so original claim https:// persists is not established.",
+    "evidence": [
+      "DEF08_invalid_link_before_apply.png",
+      "DEF08_invalid_link_popup_before_save.png",
+      "DEF08_after_save_new_compose_no_link.png"
+    ]
+  },
+  {
+    "id": "DEF_23130203_09",
+    "title": "Chữ ký có tên nhưng nội dung rỗng biến mất sau Save Changes",
+    "previous_status": "New",
+    "reproduction": "LAB9-EMPTY-VERIFY không còn. LAB9-CONCURRENT-B có nội dung vẫn tồn tại. Trước đó cũng quan sát chữ ký rỗng LAB9-CONCURRENT-A biến mất.",
+    "oracle_assessment": "Named empty signature persistence is not specified in primary help; distinguish cleanup behavior from lost nonempty data.",
+    "next_check": "Repeat relevant UI flow and distinguish pre-save observation from persisted state",
+    "status": "Deferred",
+    "retest": "Reproduced: LAB9-EMPTY-RETEST-1204 absent after saving and reopening; filled LAB9-RETEST-B-1204 retained.",
+    "evidence": [
+      "DEF09_empty_and_filled_before_save.png",
+      "DEF09_DEF10_B_after_reload.png"
+    ]
+  },
+  {
+    "id": "DEF_23130203_10",
+    "title": "Lưu General từ tab cũ làm mất chữ ký đã lưu ở tab khác",
+    "previous_status": "New",
+    "reproduction": "Sau lưu tab A, chỉ còn LAB9-CONCURRENT-A2. LAB9-CONCURRENT-B biến mất cả ở tab B sau tải lại. Không thấy cảnh báo xung đột.",
+    "oracle_assessment": "Nonempty, already-saved signature lost through independent edit in stale tab; observable lost-update defect. Server implementation cause not established.",
+    "next_check": "Repeat two-tab lost-update with isolated fixtures and before/after reload evidence",
+    "status": "New",
+    "retest": "Reproduced again with isolated fixtures: tab B saved LAB9-RETEST-B-1204 with nonempty body and reopened to confirm persistence. Stale tab A changed only ASM7_Test body and saved. Reload B: new B signature missing; original LAB9-CONCURRENT-A2 preserved. No conflict warning observed.",
+    "evidence": [
+      "DEF10_B_before_save.png",
+      "DEF09_DEF10_B_after_reload.png",
+      "DEF10_A_stale_before_save.png",
+      "DEF10_A_edited_stale.png",
+      "DEF10_B_after_A_save_reload.png"
+    ]
+  }
+]
