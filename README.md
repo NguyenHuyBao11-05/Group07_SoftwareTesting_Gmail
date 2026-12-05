@@ -109,3 +109,7 @@ Group07_SoftwareTesting_Gmail/
 2. Chỉ commit vào thư mục của mình trong `test-scripts/`, `test-data/`, `reports/`, `screenshots/`.
 3. Tạo Pull Request về `dev`, nhóm trưởng review rồi merge; `dev` ổn định thì merge vào `main`.
 4. Không commit mật khẩu, cookie hay dữ liệu tài khoản (xem `.gitignore`).
+
+## Kết quả chốt CN1–3 — 23130203
+
+75 TC: **61 Pass, 5 Fail, 9 Blocked/Skipped, 0 Not Run**. Bảy ca chưa hoàn tất được bỏ qua theo yêu cầu, có ghi lý do. [Report chốt](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/reports/23130203_TruongPhucNen/2026-12-04-retest/FINAL_SUMMARY.md) · [Defect Expected/Actual và ảnh](https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail/blob/feature/23130203_TruongPhucNen/reports/23130203_TruongPhucNen/2026-12-04-retest/Defects_Concise.md).
