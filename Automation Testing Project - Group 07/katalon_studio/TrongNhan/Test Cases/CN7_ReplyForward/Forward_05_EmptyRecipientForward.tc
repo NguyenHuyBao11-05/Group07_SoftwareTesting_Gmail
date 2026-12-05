@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Forward-5]: Nhấn [Gửi] chuyển tiếp khi bỏ trống ô [Đến]</description>
+   <name>Forward_05_EmptyRecipientForward</name>
+   <tag>CN7,Forward</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c876e028-ef9b-4898-b9bf-0887d66f51b7</testCaseGuid>
+</TestCaseEntity>

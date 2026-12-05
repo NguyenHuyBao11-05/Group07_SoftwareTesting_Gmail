@@ -1,0 +1,92 @@
+[
+  {
+    "defect_id": "DEF_23130203_01",
+    "function": "CN3 – Vacation responder",
+    "data": "First = 03/12/2026. Chọn Last = 02/12/2026.",
+    "preconditions": "Edge, Gmail > Settings > General, Vacation responder đang bật.",
+    "expected": "Giữ First day đã chọn và báo khoảng ngày không hợp lệ, hoặc yêu cầu xác nhận trước khi tự đổi.",
+    "status": "Deferred",
+    "note": "Tái hiện ghi nhận: Always (2/2 lần). Kiểm tra trên giao diện trước khi lưu. Tải lại để bỏ thay đổi. Kết quả mong đợi là giả thuyết UX, chưa có đặc tả chứng minh hành vi này sai. Không tính là defect đã xác nhận. Severity/Priority tạm tính, cần triage."
+  },
+  {
+    "defect_id": "DEF_23130203_02",
+    "function": "CN2 – Signature",
+    "data": "Một ký tự Unicode U+200B.",
+    "preconditions": "Gmail trên Edge, Settings > General > Signature.",
+    "expected": "Hiện thông báo yêu cầu tên có ký tự hiển thị và giữ hộp thoại mở.",
+    "status": "New",
+    "note": "Tái hiện ghi nhận: Quan sát 1/1 lần. Đã tải lại để bỏ thay đổi. Chưa kiểm tra sau Save Changes. Mới quan sát trước Save Changes. Severity/Priority tạm tính, cần triage. Cần xác minh quy tắc tên có ký tự vô hình; chưa phải lỗi sản phẩm đã xác nhận."
+  },
+  {
+    "defect_id": "DEF_23130203_03",
+    "function": "CN3 – Vacation responder",
+    "data": "First day 03/12/2026, Last day chưa chọn (theo ảnh).",
+    "preconditions": "Gmail Settings > General, Vacation responder off, Last day bỏ chọn.",
+    "expected": "Giữ Off khi chỉnh ngày, hoặc yêu cầu bật trước khi cho chọn ngày.",
+    "status": "Deferred",
+    "note": "Tái hiện ghi nhận: 2/2 lần. Quan sát trước khi lưu. Tải lại để bỏ thay đổi. Kết quả mong đợi là giả thuyết UX, chưa có đặc tả chứng minh hành vi này sai. Không tính là defect đã xác nhận. Severity/Priority tạm tính, cần triage."
+  },
+  {
+    "defect_id": "DEF_23130203_04",
+    "function": "CN2 – Signature",
+    "data": "Lab9 Échantillon, U+00C9 so với U+0045 U+0301.",
+    "preconditions": "Gmail trên Edge, Settings > General > Signature.",
+    "expected": "Báo trùng tên hoặc yêu cầu chọn tên khác có thể phân biệt.",
+    "status": "New",
+    "note": "Tái hiện ghi nhận: Quan sát 1/1 lần. Chỉ quan sát trước khi lưu. Tải lại để bỏ dữ liệu thử. Mới quan sát trước Save Changes. Severity/Priority tạm tính, cần triage. Cần xác minh yêu cầu chuẩn hóa Unicode/tên trùng; chưa phải lỗi sản phẩm đã xác nhận."
+  },
+  {
+    "defect_id": "DEF_23130203_05",
+    "function": "CN3 – Templates",
+    "data": "LAB9-EMPTY-TEMPLATE; body LAB9 OVERWRITE VERIFY V2.",
+    "preconditions": "Gmail web trên Edge, Templates bật, có mẫu với tiêu đề và nội dung.",
+    "expected": "Hoàn tác thao tác chèn mẫu đưa cả hai trường về giá trị trước khi chèn (kỳ vọng của bài kiểm thử).",
+    "status": "Deferred",
+    "note": "Tái hiện ghi nhận: 2 lần chèn độc lập. Quan sát đã xác minh. Chưa có đặc tả về phạm vi Ctrl+Z. Kết quả mong đợi là giả thuyết UX, chưa có đặc tả chứng minh hành vi này sai. Không tính là defect đã xác nhận. Severity/Priority tạm tính, cần triage."
+  },
+  {
+    "defect_id": "DEF_23130203_06",
+    "function": "CN1 – Inbox type",
+    "data": "Tái hiện 03/12: Default 572, Important first 56, trở về Default 572.",
+    "preconditions": "Gmail web trên Edge, Inbox Default có thư chưa đọc.",
+    "expected": "Nếu số đếm chỉ một nhóm, Gmail cần ghi rõ phạm vi cạnh Inbox hoặc trong nhãn trợ năng.",
+    "status": "Deferred",
+    "note": "Tái hiện ghi nhận: 2/2 lần. Báo cáo về nhãn bộ đếm. Chưa xác định quy tắc đếm của từng bố cục. Kết quả mong đợi là giả thuyết UX, chưa có đặc tả chứng minh hành vi này sai. Không tính là defect đã xác nhận. Severity/Priority tạm tính, cần triage."
+  },
+  {
+    "defect_id": "DEF_23130203_07",
+    "function": "CN1 – Reading pane",
+    "data": "ASM7 reply all test.",
+    "preconditions": "Edge, Gmail Inbox Primary, Vertical split, có thư thử đã đọc.",
+    "expected": "Kỳ vọng của ca kiểm thử: bật lại khung đọc trong cùng Inbox sẽ hiển thị thư vừa xem.",
+    "status": "Deferred",
+    "note": "Tái hiện ghi nhận: 2/2 lần. Kỳ vọng giữ thư đang chọn là giả định UX. Kết quả mong đợi là giả thuyết UX, chưa có đặc tả chứng minh hành vi này sai. Không tính là defect đã xác nhận. Severity/Priority tạm tính, cần triage."
+  },
+  {
+    "defect_id": "DEF_23130203_08",
+    "function": "CN2 – Signature",
+    "data": "Web address: https://",
+    "preconditions": "Đăng nhập Gmail trên Edge. General > Signature.",
+    "expected": "Từ chối URL thiếu hostname hoặc yêu cầu sửa địa chỉ trước khi tạo liên kết.",
+    "status": "New",
+    "note": "Tái hiện ghi nhận: 2/2 lần trước khi lưu. Chưa thử lưu và gửi. Không suy luận đích truy cập hoặc lỗi bảo mật. Severity/Priority tạm tính, cần triage."
+  },
+  {
+    "defect_id": "DEF_23130203_09",
+    "function": "CN2 – Signature",
+    "data": "Tên LAB9-EMPTY-VERIFY. Body rỗng.",
+    "preconditions": "General > Signature. Có thể có chữ ký đối chứng có nội dung.",
+    "expected": "Giữ mục đã tạo hoặc thông báo nội dung rỗng không được lưu trước khi bỏ mục.",
+    "status": "New",
+    "note": "Tái hiện ghi nhận: 2 chữ ký rỗng trong 2 lượt lưu. Cần đối chiếu quy tắc Gmail về chữ ký rỗng. Không khẳng định lỗi lưu dữ liệu mọi trường hợp. Severity/Priority tạm tính, cần triage."
+  },
+  {
+    "defect_id": "DEF_23130203_10",
+    "function": "CN2 – Signature",
+    "data": "Tab B: LAB9-CONCURRENT-B / LAB9 body B.  Tab A cũ: LAB9-CONCURRENT-A2 / LAB9 body A2.",
+    "preconditions": "Hai tab General cùng tài khoản. Ban đầu không có chữ ký. Chỉ dùng dữ liệu thử LAB9.",
+    "expected": "Giữ cả chữ ký mới hoặc phát hiện dữ liệu đã thay đổi và yêu cầu tải lại/xác nhận xung đột.",
+    "status": "New",
+    "note": "Tái hiện ghi nhận: Quan sát 1 chuỗi cập nhật đồng thời. Ứng viên mạnh nhất. Nguyên nhân lost update là suy luận từ hành vi, chưa có kiểm chứng phía server. Severity/Priority tạm tính, cần triage."
+  }
+]

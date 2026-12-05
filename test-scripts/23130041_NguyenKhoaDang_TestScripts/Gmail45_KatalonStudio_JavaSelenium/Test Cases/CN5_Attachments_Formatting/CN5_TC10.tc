@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Tổng tệp &gt;25 MB – xử lý Drive. Java Selenium via Groovy.</description>
+ <name>CN5_TC10</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>e387b852-4e11-47f7-a7c4-27657d4c8891</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Mở khung soạn đầy đủ. Java Selenium via Groovy.</description>
+ <name>CN4_TC01</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>6dea9833-a821-4ccd-a93a-f9b458024bf5</testCaseGuid>
+</TestCaseEntity>

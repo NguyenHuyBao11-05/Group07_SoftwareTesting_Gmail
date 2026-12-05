@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-11]: Gán nhiều nhãn cùng lúc cho 1 email</description>
+   <name>ManageLabels_11_AssignMultipleLabelsToEmail</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ab153443-9f7e-4245-b84b-fd8e2595ac18</testCaseGuid>
+</TestCaseEntity>

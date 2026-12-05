@@ -1,0 +1,19 @@
+GROUP 07 - SOFTWARE TESTING PROJECT - GOOGLE GMAIL
+
+Website under test : https://mail.google.com/
+GitHub repository  : https://github.com/NguyenHuyBao11-05/Group07_SoftwareTesting_Gmail
+Main / dev branch  : main (release), dev (integration)
+
+ONLINE DOCUMENTS
+1. Test Cases (Analysis, Scenarios, Test Cases) : https://docs.google.com/spreadsheets/d/1pM-0IZnca__uhKEb8nrjPIXkC_q_9t1VSebCcljOaYY
+2. Task Assignment & Progress                  : https://docs.google.com/spreadsheets/d/1ed1MG6_--MUsovviUByx4OHmY0zFPSaAp9Zsn1yvEAo
+3. Defect List                                 : https://docs.google.com/spreadsheets/d/1wmWB8tYODP51e1WdpFdwN6TeZJd7z30eOemS1JLfMDI
+4. Presentation (Google Slides)                : https://docs.google.com/presentation/d/1F9jnPhM2nq99Q5G8oRTdVEhkm5vy0l3Em3mZy3iF_t0
+5. Evidence (Google Drive)                     : https://drive.google.com/drive/folders/1BuKbuCOMBJVwb_SPHsa8eaiWwUdTrTAP
+
+MEMBERS
+| No | Student ID | Full name          | GitHub username   | Branch                               | Functions                                  |
+| 1  | 23130022   | Nguyen Huy Bao     | NguyenHuyBao11-05 | feature/23130022_NguyenHuyBao        | CN10 Star/Snooze/Bulk, CN11 Filters, CN12 Spam/Trash |
+| 2  | 23130041   | Nguyen Khoa Dang   | KhoaDang0702      | feature/23130041_NguyenKhoaDang      | CN4 Compose/Send, CN5 Attachment & Format, CN6 Drafts |
+| 3  | 23130217   | Truong Trong Nhan  | TrgTrongNhan      | feature/23130217_TruongTrongNhan     | CN7 Reply/Forward, CN8 Advanced Search, CN9 Labels |
+| 4  | 23130203   | Truong Phuc Nen    | 0836098040        | feature/23130203_TruongPhucNen       | CN1 Inbox layout, CN2 Signature, CN3 Vacation responder/Templates |

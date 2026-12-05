@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-5]: Tìm kiếm với từ khóa không tồn tại</description>
+   <name>SearchMail_05_SearchNonExistentKeyword</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>094118d7-5e77-4a4d-82c4-e59f868ddb28</testCaseGuid>
+</TestCaseEntity>

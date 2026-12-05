@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-6]: Hủy thao tác tạo nhãn mới</description>
+   <name>ManageLabels_06_CancelCreateLabel</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8b947cb7-741c-4370-baae-7e1bf88be29e</testCaseGuid>
+</TestCaseEntity>

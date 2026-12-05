@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ReplyAll-4]: Trả lời tất cả có đính kèm tệp từ máy tính (tailieu.pdf)</description>
+   <name>ReplyAll_04_ReplyAllWithAttachment</name>
+   <tag>CN7,ReplyAll</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c76b62d2-318f-4568-91dc-bb5a638889fa</testCaseGuid>
+</TestCaseEntity>

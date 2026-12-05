@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[ManageLabels-23]: Xóa màu sắc tùy chỉnh của nhãn (Khôi phục mặc định)</description>
+   <name>ManageLabels_23_RemoveLabelColor</name>
+   <tag>CN9,ManageLabels</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>56cc0e9a-32d2-47b5-b341-c8279cebc48f</testCaseGuid>
+</TestCaseEntity>

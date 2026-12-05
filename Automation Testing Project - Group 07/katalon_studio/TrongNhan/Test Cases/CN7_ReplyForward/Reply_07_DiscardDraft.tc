@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[Reply-7]: Hủy bỏ thư nháp đang trả lời</description>
+   <name>Reply_07_DiscardDraft</name>
+   <tag>CN7,Reply</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4d31c565-18ac-41ce-ba93-f53c9ca9fd7c</testCaseGuid>
+</TestCaseEntity>

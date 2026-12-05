@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Đóng/mở nháp vẫn có tệp. Java Selenium via Groovy.</description>
+ <name>CN5_TC16</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>05e09a67-57b1-4f3f-b84a-3de4109ad0c0</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-17]: Lọc theo trường [Có các từ] (Has the words)</description>
+   <name>SearchMail_17_FilterByHasWords</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>466a9036-da60-4349-a2e6-ec9d144bb115</testCaseGuid>
+</TestCaseEntity>

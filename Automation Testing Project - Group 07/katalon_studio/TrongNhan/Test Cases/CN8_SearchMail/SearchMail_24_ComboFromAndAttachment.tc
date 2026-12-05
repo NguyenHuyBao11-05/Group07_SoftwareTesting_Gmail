@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>[SearchMail-24]: Lọc kết hợp [Từ] + [Có tệp đính kèm]</description>
+   <name>SearchMail_24_ComboFromAndAttachment</name>
+   <tag>CN8,SearchMail</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>11f44789-1043-4085-8afc-8e8517b4e754</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_CN6" time="990.537" tests="14" passed="14" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_CN6" tests="14" passed="14" failures="0" errors="0" incompleted="0" skipped="0" time="990.537" timestamp="2026-12-03T15:59:45.715Z" hostname="Admin - MSI" id="Test Suites/TS_CN6" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942"/>
+         <property name="logFiles" value="C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\console0.log, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\execution0.log"/>
+         <property name="attachments" value="C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313597858.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313643899.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313730700.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313802862.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313908545.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314045753.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314138540.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314205867.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314223572.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314275873.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314339837.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314406799.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314462452.png, C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314538805.png"/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Admin - MSI"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 158.0.0.0"/>
+         <property name="userFullName" value="Đăng Nguyễn Khoa"/>
+         <property name="hostAddress" value="192.168.1.7"/>
+         <property name="sessionId" value="64c0d6063de24d2918b4f156cff6224b"/>
+         <property name="projectName" value="Gmail45_KatalonStudio_JavaSelenium"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/00_SETUP_GMAIL" time="22.664" classname="Test Cases/00_SETUP_GMAIL" status="PASSED">
+         <system-out><![CDATA[03-12-2026T22:59:45 - [TEST_CASE][PASSED] - Test Cases/00_SETUP_GMAIL: Test Cases/00_SETUP_GMAIL
+
+03-12-2026T22:59:46 - [TEST_STEP][WARNING] - driver = GmailUi.ready(): Action delay is set to 0 milliseconds
+
+03-12-2026T22:59:46 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+03-12-2026T22:59:46 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+03-12-2026T22:59:57 - [TEST_STEP][PASSED] - println("PASS - 00_SETUP_GMAIL: " + driver.getCurrentUrl()): null
+
+03-12-2026T22:59:57 - [TEST_STEP][PASSED] - GmailUi.screenshot(): Taking screenshot successfully
+
+03-12-2026T23:00:08 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313597858.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC01" time="73.317" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC01" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:00:08 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC01: Test Cases/CN6_Drafts_Lifecycle/CN6_TC01
+
+03-12-2026T23:00:08 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC01"): Taking screenshot successfully
+
+03-12-2026T23:00:54 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313643899.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC02" time="86.939" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC02" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:01:21 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC02: Test Cases/CN6_Drafts_Lifecycle/CN6_TC02
+
+03-12-2026T23:01:21 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC02"): Taking screenshot successfully
+
+03-12-2026T23:02:21 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313730700.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC03" time="72.087" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC03" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:02:48 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC03: Test Cases/CN6_Drafts_Lifecycle/CN6_TC03
+
+03-12-2026T23:02:48 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC03"): Taking screenshot successfully
+
+03-12-2026T23:03:33 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313802862.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC04" time="105.779" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC04" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:04:00 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC04: Test Cases/CN6_Drafts_Lifecycle/CN6_TC04
+
+03-12-2026T23:04:00 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC04"): Taking screenshot successfully
+
+03-12-2026T23:05:19 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796313908545.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC05" time="136.872" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC05" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:05:46 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC05: Test Cases/CN6_Drafts_Lifecycle/CN6_TC05
+
+03-12-2026T23:05:46 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC05"): Taking screenshot successfully
+
+03-12-2026T23:07:36 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314045753.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC06" time="65.977" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC06" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:08:03 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC06: Test Cases/CN6_Drafts_Lifecycle/CN6_TC06
+
+03-12-2026T23:08:03 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC06"): Taking screenshot successfully
+
+03-12-2026T23:09:09 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314138540.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC07" time="67.263" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC07" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:09:09 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC07: Test Cases/CN6_Drafts_Lifecycle/CN6_TC07
+
+03-12-2026T23:09:09 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC07"): Taking screenshot successfully
+
+03-12-2026T23:10:16 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314205867.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC08" time="17.577" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC08" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:10:16 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC08: Test Cases/CN6_Drafts_Lifecycle/CN6_TC08
+
+03-12-2026T23:10:16 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC08"): Taking screenshot successfully
+
+03-12-2026T23:10:33 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314223572.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC09" time="53.423" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC09" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:10:34 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC09: Test Cases/CN6_Drafts_Lifecycle/CN6_TC09
+
+03-12-2026T23:10:34 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC09"): Taking screenshot successfully
+
+03-12-2026T23:11:27 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314275873.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC10" time="90.173" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC10" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:11:27 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC10: Test Cases/CN6_Drafts_Lifecycle/CN6_TC10
+
+03-12-2026T23:11:27 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC10"): Taking screenshot successfully
+
+03-12-2026T23:12:30 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314339837.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC11" time="39.902" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC11" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:12:57 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC11: Test Cases/CN6_Drafts_Lifecycle/CN6_TC11
+
+03-12-2026T23:12:58 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC11"): Taking screenshot successfully
+
+03-12-2026T23:13:26 - [MESSAGE][WARNING] - CAN DOI CHIEU THU CONG: Doi chieu muc Drafts truoc/sau: khong sinh nhap rong, khong xoa nhap cu
+
+03-12-2026T23:13:37 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314406799.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC12" time="82.393" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC12" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:13:37 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC12: Test Cases/CN6_Drafts_Lifecycle/CN6_TC12
+
+03-12-2026T23:13:37 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC12"): Taking screenshot successfully
+
+03-12-2026T23:14:32 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314462452.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/CN6_Drafts_Lifecycle/CN6_TC13" time="75.963" classname="Test Cases/CN6_Drafts_Lifecycle/CN6_TC13" status="PASSED">
+         <system-out><![CDATA[03-12-2026T23:15:00 - [TEST_CASE][PASSED] - Test Cases/CN6_Drafts_Lifecycle/CN6_TC13: Test Cases/CN6_Drafts_Lifecycle/CN6_TC13
+
+03-12-2026T23:15:00 - [TEST_STEP][PASSED] - GmailCases().execute("CN6_TC13"): Taking screenshot successfully
+
+03-12-2026T23:15:49 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\KatalonProject\\Gmail45_KatalonStudio_JavaSelenium\\Reports\\20261203_225942\\TS_CN6\\20261203_225942\\1796314538805.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[03-12-2026T22:59:45 - [TEST_SUITE][PASSED] - TS_CN6: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

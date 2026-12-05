@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Gửi Bcc, đối chiếu quyền riêng tư. Java Selenium via Groovy.</description>
+ <name>CN4_TC06</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>2c0ca7d7-3b00-48fe-afaa-c4f1d23223e4</testCaseGuid>
+</TestCaseEntity>

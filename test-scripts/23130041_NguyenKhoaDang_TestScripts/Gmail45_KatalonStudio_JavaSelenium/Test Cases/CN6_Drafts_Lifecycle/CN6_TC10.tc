@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+ <description>Nháp được giữ sau Refresh. Java Selenium via Groovy.</description>
+ <name>CN6_TC10</name>
+ <tag></tag><comment></comment>
+ <testCaseGuid>9361522c-ddef-4f0a-b5b3-da79bfb78299</testCaseGuid>
+</TestCaseEntity>
