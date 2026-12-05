@@ -19,10 +19,10 @@ Mọi liên kết tài liệu trực tuyến (Sheets, Slides, Drive) nằm trong
 
 |STT|Thành viên|MSSV|GitHub|Chức năng phụ trách|Thư mục script|
 |:-:|-|:-:|-|-|-|
-|1|Nguyễn Huy Bảo (nhóm trưởng)|23130022|`NguyenHuyBao11-05`|CN10 Star/Important/Snooze & Bulk · CN11 Filters & Rules · CN12 Spam, Trash & Recovery|`test-scripts/23130022_NguyenHuyBao_TestScripts/`|
+|1|Trương Phúc Nên (nhóm trưởng)|23130203|`0836098040`|CN1 Tùy chỉnh Hộp thư · CN2 Chữ ký · CN3 Trả lời tự động & Mẫu thư|`test-scripts/23130203_TruongPhucNen_TestScripts/`|
 |2|Nguyễn Khoa Đăng|23130041|`KhoaDang0702`|CN4 Soạn/Gửi thư · CN5 Đính kèm & Định dạng · CN6 Thư nháp|`test-scripts/23130041_NguyenKhoaDang_TestScripts/`|
 |3|Trương Trọng Nhân|23130217|`TrgTrongNhan`|CN7 Reply/Forward · CN8 Tìm kiếm nâng cao · CN9 Quản lý nhãn|`test-scripts/23130217_TruongTrongNhan_TestScripts/`|
-|4|Trương Phúc Nên|23130203|`0836098040`|CN1 Tùy chỉnh Hộp thư · CN2 Chữ ký · CN3 Trả lời tự động & Mẫu thư|`test-scripts/23130203_TruongPhucNen_TestScripts/`|
+|4|Nguyễn Huy Bảo|23130022|`NguyenHuyBao11-05`|CN10 Star/Important/Snooze & Bulk · CN11 Filters & Rules · CN12 Spam, Trash & Recovery|`test-scripts/23130022_NguyenHuyBao_TestScripts/`|
 
 ## 4. Công nghệ và công cụ
 
